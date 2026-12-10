@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://landon-king.com/sitemap.xml
