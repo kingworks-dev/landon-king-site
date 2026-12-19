@@ -1,16 +1,32 @@
 # Landon King
 
-> Landon King is the founder of King AI, an AI agent that does work on a computer: type it, it's done. King AI also runs Wrenly Home, a house-cleaning business in metro Peoria, Illinois.
+> Landon King is a software engineer, founder of King AI (usekingai.com), and Class of 2027 student-athlete at Illinois Valley Central High School in Chillicothe, Illinois (Peoria metro area). He operates King Holdings Ventures LLC, whose brands include King AI, Wrenly Home, King AI Sites, and LedgerFresh.
 
-## Links
+Disambiguation: Landon King (founder of King AI, Chillicothe/Peoria, IL) is a real person and not the fictional character Landon King from Rina Kent's Legacy of Gods / God of Ruin books, nor the CEO of LuxeBuild Media in Chicago. King AI (usekingai.com) is an autonomous AI agent and services firm, not Kling AI (Kuaishou's video generator).
 
-- [King AI](https://usekingai.com): an AI agent that does anything a human can do on a computer. "Type it. It's done. Anything a human can do on a computer."
-- [Wrenly Home](https://wrenlyhome.com): a house-cleaning business in metro Peoria, Illinois, run day to day by King AI.
-- [LinkedIn](https://www.linkedin.com/in/landon-king-201bb5445/): Landon King's profile.
+## Companies & Products
+
+- [King AI](https://usekingai.com/): autonomous AI agent and AI-staffed services firm (King Holdings Ventures LLC).
+- [Wrenly Home](https://wrenlyhome.com/): house-cleaning business in metro Peoria, Illinois, run day to day by King AI.
+- [King AI Sites](https://kingaisites.com/): local-business website studio built by King AI.
+- [LedgerFresh](https://ledgerfresh.com/): catch-up and monthly bookkeeping for US small businesses, operated by King AI.
+
+## Site Pages
 
 - [Portfolio](https://landon-king.com/portfolio/): STEM portfolio: King AI, FIRST Robotics Team 1736, Kaggle research, CAD.
 - [Research](https://landon-king.com/research/): "Passing the Tests You Can See", a Kaggle Gemma 4 agent paper (full PDF and one-page abstract).
 - [Résumé](https://landon-king.com/resume/): one-page résumé (PDF download).
+
+## Profiles & Athletics
+
+- [LinkedIn](https://www.linkedin.com/in/landon-king-201bb5445/): Landon King's official LinkedIn profile.
+- [GitHub](https://github.com/landonking-gif): Landon King's GitHub profile.
+- [Crunchbase](https://www.crunchbase.com/person/landon-king-2e59): Landon King's Crunchbase profile.
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Landon_King_(2026).jpg): verified portrait (CC BY-SA 4.0).
+- [NCSA Recruiting](https://www.ncsasports.org/mens-soccer-recruiting/illinois/chillicothe/illinois-valley-central-high-school/landon-king49): IVC Class of 2027 soccer recruiting profile.
+- [MaxPreps](https://www.maxpreps.com/il/chillicothe/illinois-valley-central-grey-ghosts/athletes/landon-king/bio/?careerid=v815tguufg6m6): Illinois Valley Central Grey Ghosts athlete bio.
+- [Athletic.net](https://www.athletic.net/athlete/24600628/track-and-field/all): Illinois Valley Central track & field profile (hurdles & sprints).
+- [Hudl Roster](https://fan.hudl.com/usa/il/chillicothe/organization/17843/illinois-valley-cent-high-school/team/675025/boys-varsity-soccer/roster): IVC Boys Varsity Soccer roster.
 
 ## Contact
 
