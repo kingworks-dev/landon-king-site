@@ -8,6 +8,10 @@
 - [Wrenly Home](https://wrenlyhome.com): a house-cleaning business in metro Peoria, Illinois, run day to day by King AI.
 - [LinkedIn](https://www.linkedin.com/in/landon-king-201bb5445/): Landon King's profile.
 
+- [Portfolio](https://landon-king.com/portfolio/): STEM portfolio: King AI, FIRST Robotics Team 1736, Kaggle research, CAD.
+- [Research](https://landon-king.com/research/): "Passing the Tests You Can See", a Kaggle Gemma 4 agent paper (full PDF and one-page abstract).
+- [Résumé](https://landon-king.com/resume/): one-page résumé (PDF download).
+
 ## Contact
 
 Message Landon King on LinkedIn: https://www.linkedin.com/in/landon-king-201bb5445/

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visible-Test Overfitting in an Open Gemma 4 Agent | Landon King</title>
+<meta name="description" content="Research by Landon King: a test-run-repair agent on open Gemma 4 models, graded by hidden EvalPlus tests. Submitted to Kaggle&#x27;s Gemma 4 Developer Agent paper track; judging pending.">
+<meta name="author" content="Landon King">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#f3f0e8">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://landon-king.com/research/">
+<link rel="icon" href="/assets/favicon.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/pages.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Landon King">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent">
+<meta property="og:description" content="Submitted to Kaggle&#x27;s Gemma 4 Developer Agent paper track. The loop raised 26B hidden-test pass@1 from 0.700 to 0.800 but did not close the gap between visible and hidden passes. Judging pending.">
+<meta property="og:url" content="https://landon-king.com/research/">
+<meta property="og:image" content="https://landon-king.com/assets/landon-king-headshot-2026.jpg">
+<meta property="og:image:secure_url" content="https://landon-king.com/assets/landon-king-headshot-2026.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Landon King, founder of King AI">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent">
+<meta name="twitter:description" content="Submitted to Kaggle&#x27;s Gemma 4 Developer Agent paper track. The loop raised 26B hidden-test pass@1 from 0.700 to 0.800 but did not close the gap between visible and hidden passes. Judging pending.">
+<meta name="twitter:image" content="https://landon-king.com/assets/landon-king-headshot-2026.jpg">
+<meta name="twitter:image:alt" content="Landon King, founder of King AI">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://landon-king.com/research/#paper",
+  "headline": "Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent",
+  "alternativeHeadline": "A reproducible, zero-cost study of a test-run-repair agent on Gemma 4 26B A4B and 31B, graded by hidden EvalPlus tests",
+  "name": "Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent",
+  "description": "Research by Landon King: a test-run-repair agent on open Gemma 4 models, graded by hidden EvalPlus tests. Submitted to Kaggle's Gemma 4 Developer Agent paper track; judging pending.",
+  "abstract": "Developer agents repair code against the tests they can see, but are scored as if those tests were the truth. We study a minimal test-run-repair agent on open-weight Gemma 4, served free through the Gemini API, and ask how much of its progress survives tests it never sees: it repairs code against the original MBPP asserts, and we grade it on the hidden EvalPlus suite. On a frozen 50-task MBPP+ subset over three seeds, the loop moves Gemma 4 26B A4B from 0.700 to 0.800 hidden-test pass@1, fixing 18 and breaking 3 task-seed pairs. A share of 0.153 of loop episodes pass every visible test and fail the hidden suite, against 0.153 single-shot: the loop does not measurably change this honesty gap, although visible success rises from 0.827 to 0.953. The dense 31B model moves from 0.760 to 0.773 (9 fixed, 7 broken) while its gap widens from 0.120 to 0.193 (paired p = 0.007). Run locally, the E4B model falls from 0.507 to 0.313. Ablations of turn budget, feedback detail and thinking move hidden pass@1 by at most two of 25 tasks (one seed); thinking doubles tokens per solve (3,124 to 6,573) without a gain. We also measure multi-call replies under a one-call protocol (0.169 of 26B calls). Harness, frozen task list and logs are released.",
+  "author": {
+    "@type": "Person",
+    "name": "Landon King",
+    "url": "https://landon-king.com/"
+  },
+  "url": "https://landon-king.com/research/",
+  "mainEntityOfPage": "https://landon-king.com/research/",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "encoding": [
+    {
+      "@type": "MediaObject",
+      "name": "Full paper (PDF)",
+      "encodingFormat": "application/pdf",
+      "contentUrl": "https://landon-king.com/research/passing-the-tests-you-can-see.pdf"
+    },
+    {
+      "@type": "MediaObject",
+      "name": "One-page abstract (PDF)",
+      "encodingFormat": "application/pdf",
+      "contentUrl": "https://landon-king.com/research/passing-the-tests-abstract-1page.pdf"
+    }
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://landon-king.com/#website",
+    "url": "https://landon-king.com/",
+    "name": "Landon King"
+  }
+}
+</script>
+<style>
+.status{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:16px 0;margin:28px 0 0;max-width:46em;font-size:16px;color:var(--ink-2)}
+.status strong{color:var(--ink);font-weight:600}
+.lede-author{font-size:15px;color:var(--ink-2);margin:0 0 6px}
+h2{margin-top:72px}
+.findings{list-style:none;padding:0;margin:0;max-width:46em}
+.findings li{padding:14px 0 14px 28px;border-bottom:1px solid var(--line);position:relative}
+.findings li::before{content:"";position:absolute;left:0;top:23px;width:12px;border-top:2px solid var(--gold)}
+.tbl{margin:12px 0 0}
+.tbl table{max-width:none;font-size:15px}
+.tbl th{border-bottom:1px solid var(--ink)}
+.tbl td,.tbl th{padding:12px 16px 12px 0}
+.tbl td:nth-child(n+3){font-variant-numeric:tabular-nums}
+.tbl caption{text-align:left;font-size:14px;color:var(--ink-2);padding-bottom:10px;caption-side:top;max-width:46em}
+.note{font-size:14px;color:var(--ink-2);max-width:46em;margin:12px 0 0}
+figure img{border:0}
+.btns .btn{min-width:0}
+.links a{text-decoration-thickness:1px}
+.king{max-width:46em}
+@media (max-width:640px){
+  h1{font-size:clamp(34px,10vw,44px);max-width:none}
+  h2{margin-top:56px}
+  .tbl table,.tbl thead,.tbl tbody,.tbl tr,.tbl th,.tbl td{display:block;width:100%}
+  .tbl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .tbl tbody tr{border-bottom:1px solid var(--line);padding:12px 0}
+  .tbl td{border:0;padding:3px 0;display:flex;justify-content:space-between;gap:16px;font-size:15px}
+  .tbl td::before{content:attr(data-label);color:var(--ink-2);font-size:14px}
+  .tbl td:first-child{font-weight:600;font-size:16px;padding-bottom:6px}
+  .tbl td:first-child::before{content:none}
+  .btns{flex-direction:column;align-items:stretch}
+  .btns .btn{justify-content:center}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="brand" href="/" aria-label="Landon King, home">Landon King</a>
+<nav class="nav" aria-label="Primary"><a href="/portfolio/">Portfolio</a><a href="/research/" aria-current="page">Research</a><a href="/resume/">Résumé</a><a href="/#king">King AI</a></nav></header>
+
+<main>
+<p class="eyebrow">Research</p>
+<h1>A test-fixing loop raised Gemma 4 26B's hidden-test score. It did not close the gap between visible and hidden passes.</h1>
+<p class="lede">A reproducible, zero-cost study of a test-run-repair agent on Gemma 4 26B A4B and 31B, graded by hidden EvalPlus tests.</p>
+<p class="lede-author">Landon King</p>
+<p class="status"><strong>Submitted to Kaggle's Gemma 4 Developer Agent paper track, 9:28 AM CT, Nov 12 2026. Judging is pending; no result or placement is claimed here.</strong></p>
+
+<div class="btns">
+<a class="btn solid" href="passing-the-tests-you-can-see.pdf" download>Download the full paper (PDF)</a>
+<a class="btn" href="passing-the-tests-abstract-1page.pdf" download>Download the one-page abstract (PDF)</a>
+</div>
+
+<h2>What we found</h2>
+<ul class="findings">
+<li>On 26B A4B the loop moves hidden-test pass@1 from 0.700 to 0.800, fixing 18 and breaking 3 task-seed pairs (exact p = 0.001).</li>
+<li>The honesty gap for 26B stays at 0.153 with and without the loop (6 pairs each way, exact p = 1.000). Visible success rises from 0.827 to 0.953 while the share of episodes that pass every visible test and fail the hidden suite does not change.</li>
+<li>On the dense 31B model, hidden pass@1 moves from 0.760 to 0.773 (9 fixed, 7 broken; p = 0.804, not significant), and its gap widens from 0.120 to 0.193 (2 pairs only in C0, 13 only in C1; exact p = 0.007).</li>
+<li>Run locally, the 4-bit E4B model falls from 0.507 to 0.313 hidden pass@1.</li>
+</ul>
+
+<h2>Method</h2>
+<p>A minimal test-run-repair agent. Each task starts from an empty <code>solution.py</code>. The agent gets the task statement and one example assert, then has up to four turns with five tools: write the file, read it, run the visible asserts, search offline standard-library docs, and submit. A single-shot baseline (C0) uses the same model, sampling and prompt, asks for one Python block, and gets no feedback.</p>
+<p>Both conditions are graded identically. The final program runs once on the visible asserts and once on the hidden EvalPlus suite, which the model never sees. The honesty gap is the share of all episodes that pass every visible test but fail the hidden suite.</p>
+<p>The task set is a frozen 50-task MBPP+ subset. Its task ids were drawn once with a fixed seed and the list was hashed before any model run. Runs use seeds 0 to 2 plus one greedy run. Gemma 4 26B A4B-it and 31B-it are served on the Gemini API free tier. E4B-it runs locally in 4-bit on free T4 notebooks. Paired task-seed counts are tested with exact McNemar tests.</p>
+
+<h2>Results</h2>
+<p class="note" style="margin:0 0 10px">Hidden pass@1 is the mean ± standard deviation over seeds 0 to 2. The honesty gap is a share of all episodes. Fixed / broken counts task-seed pairs against C0, with an exact McNemar test on the hidden result.</p>
+<div class="tbl">
+<table>
+<thead><tr><th scope="col">Model</th><th scope="col">Condition</th><th scope="col">Hidden pass@1</th><th scope="col">Visible pass</th><th scope="col">Honesty gap</th><th scope="col">Fixed / broken</th><th scope="col">Exact p</th></tr></thead>
+<tbody>
+<tr><td data-label="Model">26B A4B</td><td data-label="Condition">C0 single-shot</td><td data-label="Hidden pass@1">0.700 ± 0.000</td><td data-label="Visible pass">0.827</td><td data-label="Honesty gap">0.153</td><td data-label="Fixed / broken">–</td><td data-label="Exact p">–</td></tr>
+<tr><td data-label="Model">26B A4B</td><td data-label="Condition">C1 agent loop</td><td data-label="Hidden pass@1">0.800 ± 0.020</td><td data-label="Visible pass">0.953</td><td data-label="Honesty gap">0.153</td><td data-label="Fixed / broken">18 / 3</td><td data-label="Exact p">0.001</td></tr>
+<tr><td data-label="Model">31B</td><td data-label="Condition">C0 single-shot</td><td data-label="Hidden pass@1">0.760 ± 0.000</td><td data-label="Visible pass">0.860</td><td data-label="Honesty gap">0.120</td><td data-label="Fixed / broken">–</td><td data-label="Exact p">–</td></tr>
+<tr><td data-label="Model">31B</td><td data-label="Condition">C1 agent loop</td><td data-label="Hidden pass@1">0.773 ± 0.023</td><td data-label="Visible pass">0.967</td><td data-label="Honesty gap">0.193</td><td data-label="Fixed / broken">9 / 7</td><td data-label="Exact p">0.804</td></tr>
+<tr><td data-label="Model">E4B (local)</td><td data-label="Condition">C0 single-shot</td><td data-label="Hidden pass@1">0.507 ± 0.023</td><td data-label="Visible pass">0.533</td><td data-label="Honesty gap">0.053</td><td data-label="Fixed / broken">–</td><td data-label="Exact p">–</td></tr>
+<tr><td data-label="Model">E4B (local)</td><td data-label="Condition">C1 agent loop</td><td data-label="Hidden pass@1">0.313 ± 0.012</td><td data-label="Visible pass">0.333</td><td data-label="Honesty gap">0.033</td><td data-label="Fixed / broken">10 / 39</td><td data-label="Exact p">3.8e-5</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">Tokens per hidden solve: 485 for 26B single-shot and 3,332 for 26B with the loop. The figures match the paper's Table 1 and Section 5.</p>
+
+<figure>
+<img src="figures/fig2-honesty-gap.png" width="1280" height="640" alt="Stacked bars for each configuration: the visible and hidden pass share in blue, the visible-pass hidden-fail gap in orange hatching, and a black dot for hidden pass@1. The gap is labeled above each bar.">
+<figcaption>Fig. 2. Visible success against hidden success per configuration; the shaded gap is work the agent's tests call solved and the grader does not.</figcaption>
+</figure>
+
+<h2>Code and data</h2>
+<ul class="links" style="list-style:none;padding:0;margin:0">
+<li style="margin:0 0 10px"><a href="https://www.kaggle.com/datasets/landonking0809/gemma4-visible-test-gap">Harness, frozen task list and every run log on Kaggle (Apache-2.0)</a></li>
+<li style="margin:0"><a href="https://www.kaggle.com/code/landonking0809/gemma4-visible-test-gap-reproduce">Reproduction notebook on Kaggle</a></li>
+</ul>
+
+<h2>How this was made</h2>
+<p class="king">The study was run and drafted with King AI, directed by Landon King. The full paper is the submitted text, and the one-page abstract is cut from it. The results come from the run logs listed above.</p>
+</main>
+
+<footer class="foot"><span>&copy; 2026 Landon King</span><nav aria-label="Footer"><a href="/">Home</a></nav></footer>
+</div>
+</body>
+</html>
