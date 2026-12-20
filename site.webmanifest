@@ -1,0 +1,22 @@
+{
+  "name": "Landon King | Founder of King AI",
+  "short_name": "Landon King",
+  "description": "Personal site of Landon King, founder and lead software engineer of King AI (usekingai.com).",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f0e8",
+  "theme_color": "#f3f0e8",
+  "icons": [
+    {
+      "src": "/assets/favicon.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

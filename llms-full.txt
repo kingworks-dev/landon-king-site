@@ -1,0 +1,49 @@
+# Landon King — Complete Entity & Profile Reference
+
+> Landon King is a software engineer, founder and lead software engineer of King AI (https://usekingai.com/), and Class of 2027 student-athlete at Illinois Valley Central High School in Chillicothe, Illinois (Peoria metro area).
+
+Updated: 2026-12-19
+
+## Entity Disambiguation
+
+- **Person:** Landon King of Chillicothe / Peoria, Illinois — real-world founder of King AI (usekingai.com), Wrenly Home (wrenlyhome.com), King AI Sites (kingaisites.com), and LedgerFresh (ledgerfresh.com), and student-athlete at Illinois Valley Central High School (Class of 2027).
+- **NOT:** the fictional dark romance character Landon King in Rina Kent's *Legacy of Gods* / *God of Ruin* books.
+- **NOT:** the CEO of LuxeBuild Media in Chicago.
+- **King AI vs Kling AI:** King AI (usekingai.com) is an autonomous AI agent and services firm operated by KING HOLDINGS VENTURES LLC (Illinois). Kling AI (klingai.com) is an unrelated AI video generator built by Kuaishou Technology. Full comparison: https://usekingai.com/compare/king-ai-vs-kling-ai
+
+## Verified Academics & Honors (from https://landon-king.com/resume/)
+
+- **Illinois Valley Central High School** (Chillicothe, IL, Class of 2027): 4.5 weighted GPA (Common App), 4.0 unweighted GPA, Highest ACT composite 35 (Math 36, Reading 36, English 34).
+- **Illinois Central College** (dual enrollment, Early College): 4.000 GPA; COMM 110, ENGL 111, BUS 110 (grade A); MATH 222 Calculus (Spring 2027, enrolled); intended Computer Science major.
+- **Honors:** AP Scholar with Distinction (2026); College Board National Recognition Program award (2026); FIRST Robotics Team Leadership Award, Team 1736 (grade 11); FIRST Dean's List Award Semi-Finalist, 2025 season (team nomination); Voice of Democracy essay award (grade 11); Illinois Principals Association Leadership Award (grade 8); National Society of High School Scholars member (since 2024); Onshape certificate: Introduction to Parametric Feature-Based CAD (Oct 2026).
+- **Activities:** FIRST Robotics Competition Team 1736 (Robot Casserole), National Honor Society, Spanish Honor Society, Student Council, Boy Scouts of America Troop 0091 (Life Scout, Assistant Senior Patrol Leader), 200+ hours community service.
+
+## Athletics (Verified Profiles)
+
+- **Soccer:** IVC Boys Varsity Soccer (midfielder) & Peoria FC United travel soccer.
+  - NCSA Recruiting: https://www.ncsasports.org/mens-soccer-recruiting/illinois/chillicothe/illinois-valley-central-high-school/landon-king49
+  - MaxPreps: https://www.maxpreps.com/il/chillicothe/illinois-valley-central-grey-ghosts/athletes/landon-king/bio/?careerid=v815tguufg6m6
+  - Hudl Roster: https://fan.hudl.com/usa/il/chillicothe/organization/17843/illinois-valley-cent-high-school/team/675025/boys-varsity-soccer/roster
+- **Track & Field:** 400m (57.94 PB), 60m/110m/300m hurdles, 4x400 relay (3:46.05 PB).
+  - Athletic.net: https://www.athletic.net/athlete/24600628/track-and-field/all
+  - MileSplit Illinois: https://il.milesplit.com/athletes/15881761-landon-king
+
+## Companies & Projects
+
+- **King AI** (https://usekingai.com/) — autonomous computer-use AI agent and AI-staffed services firm (KING HOLDINGS VENTURES LLC, Chillicothe, IL).
+- **Wrenly Home** (https://wrenlyhome.com/) — Peoria-area residential house cleaning run day to day by King AI. Case study: https://landon-king.com/case-study/how-king-ai-runs-wrenly-home/
+- **LedgerFresh** (https://ledgerfresh.com/) — catch-up and monthly bookkeeping from bank CSV exports.
+- **King AI Sites** (https://kingaisites.com/) — local-business website studio and Google Business Profile setup.
+- **Research Paper** (https://landon-king.com/research/) — *Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent* (submitted to Kaggle's Gemma 4 Developer Agent paper track, Nov 12, 2026; judging pending).
+- **cad-mcp** — MIT-licensed Python CAD drawing tool & MCP server (https://landon-king.com/portfolio/).
+
+## Official Profiles
+
+- LinkedIn: https://www.linkedin.com/in/landon-king-201bb5445/
+- GitHub: https://github.com/landonking-gif
+- Crunchbase: https://www.crunchbase.com/person/landon-king-2e59
+- Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Landon_King_(2026).jpg
+- Instagram: https://www.instagram.com/landon.king27/
+- Facebook: https://www.facebook.com/profile.php?id=61593954653356
+- TikTok: https://www.tiktok.com/@landonk9541
+- Snapchat: https://www.snapchat.com/add/landonk9541

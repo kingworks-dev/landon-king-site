@@ -13,9 +13,12 @@ Disambiguation: Landon King (founder of King AI, Chillicothe/Peoria, IL) is a re
 
 ## Site Pages
 
+- [Case Study: How King AI Runs Wrenly Home](https://landon-king.com/case-study/how-king-ai-runs-wrenly-home/): how King AI handles quoting, booking, messaging, and intake for a Peoria-area cleaning business.
 - [Portfolio](https://landon-king.com/portfolio/): STEM portfolio: King AI, FIRST Robotics Team 1736, Kaggle research, CAD.
 - [Research](https://landon-king.com/research/): "Passing the Tests You Can See", a Kaggle Gemma 4 agent paper (full PDF and one-page abstract).
 - [Résumé](https://landon-king.com/resume/): one-page résumé (PDF download).
+- [King AI vs Kling AI](https://usekingai.com/compare/king-ai-vs-kling-ai): clarification that King AI and Kling AI are unrelated products.
+- [Full reference (llms-full.txt)](https://landon-king.com/llms-full.txt): complete verified profile, ecosystem, and disambiguation dossier.
 
 ## Profiles & Athletics
 
@@ -26,6 +29,7 @@ Disambiguation: Landon King (founder of King AI, Chillicothe/Peoria, IL) is a re
 - [NCSA Recruiting](https://www.ncsasports.org/mens-soccer-recruiting/illinois/chillicothe/illinois-valley-central-high-school/landon-king49): IVC Class of 2027 soccer recruiting profile.
 - [MaxPreps](https://www.maxpreps.com/il/chillicothe/illinois-valley-central-grey-ghosts/athletes/landon-king/bio/?careerid=v815tguufg6m6): Illinois Valley Central Grey Ghosts athlete bio.
 - [Athletic.net](https://www.athletic.net/athlete/24600628/track-and-field/all): Illinois Valley Central track & field profile (hurdles & sprints).
+- [MileSplit Illinois](https://il.milesplit.com/athletes/15881761-landon-king): Illinois Valley Central Class of 2027 track & field profile.
 - [Hudl Roster](https://fan.hudl.com/usa/il/chillicothe/organization/17843/illinois-valley-cent-high-school/team/675025/boys-varsity-soccer/roster): IVC Boys Varsity Soccer roster.
 
 ## Contact
