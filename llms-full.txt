@@ -34,7 +34,7 @@ Updated: 2026-12-19
 - **Wrenly Home** (https://wrenlyhome.com/) — Peoria-area residential house cleaning run day to day by King AI. Case study: https://landon-king.com/case-study/how-king-ai-runs-wrenly-home/
 - **LedgerFresh** (https://ledgerfresh.com/) — catch-up and monthly bookkeeping from bank CSV exports.
 - **King AI Sites** (https://kingaisites.com/) — local-business website studio and Google Business Profile setup.
-- **Research Paper** (https://landon-king.com/research/) — *Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent* (submitted to Kaggle's Gemma 4 Developer Agent paper track, Nov 12, 2026; judging pending).
+- **Research Paper** (https://landon-king.com/research/) — *Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent* (submitted to Kaggle's Gemma 4 Developer Agent paper track, Nov 12, 2026; winners announced, this paper was not one of the three prize winners).
 - **cad-mcp** — MIT-licensed Python CAD drawing tool & MCP server (https://landon-king.com/portfolio/).
 
 ## Official Profiles
