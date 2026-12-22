@@ -14,7 +14,7 @@ Disambiguation: Landon King (founder of King AI, Chillicothe/Peoria, IL) is a re
 ## Site Pages
 
 - [Case Study: How King AI Runs Wrenly Home](https://landon-king.com/case-study/how-king-ai-runs-wrenly-home/): how King AI handles quoting, booking, messaging, and intake for a Peoria-area cleaning business.
-- [Portfolio](https://landon-king.com/portfolio/): STEM portfolio: King AI, FIRST Robotics Team 1736, Kaggle research, CAD.
+- [Portfolio](https://landon-king.com/portfolio/): Landon King's projects and his part in each: King AI, FIRST Robotics Team 1736, Passing Period, Wrenly Home, the Gemma 4 study, and three tools King AI made.
 - [Research](https://landon-king.com/research/): "Passing the Tests You Can See", a Kaggle Gemma 4 agent paper (full PDF and one-page abstract).
 - [Résumé](https://landon-king.com/resume/): one-page résumé (PDF download).
 - [King AI vs Kling AI](https://usekingai.com/compare/king-ai-vs-kling-ai): clarification that King AI and Kling AI are unrelated products.
