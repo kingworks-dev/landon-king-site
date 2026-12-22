@@ -252,7 +252,8 @@ h1, h2, h3, p { margin: 0; }
 }
 .hero-window { margin: 0; border-radius: 12px; overflow: hidden; background: #131210; box-shadow: 0 46px 90px -34px rgba(0, 0, 0, .95), 0 0 0 1px rgba(224, 169, 76, .26), 0 0 0 9px rgba(224, 169, 76, .04); transform: rotate(-.7deg); will-change: transform; }
 .hero-window img { display: block; width: 100%; height: auto; }
-.hero-row { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 8fr); gap: clamp(24px, 4vw, 60px); align-items: end; }
+/* the top margin keeps the turned picture clear of the tail of the g, pointer drift included */
+.hero-row { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 8fr); gap: clamp(24px, 4vw, 60px); align-items: end; margin-top: min(1.7vw + 16px, 42px); }
 .hero-copy { padding-bottom: 10px; }
 .hero-top { position: absolute; top: 0; left: 0; right: 0; z-index: 3; }
 .hero .brand { color: var(--dark-ink); }
