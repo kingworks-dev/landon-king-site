@@ -2,7 +2,7 @@
 
 > Landon King is a software engineer, founder and lead software engineer of King AI (https://usekingai.com/), and Class of 2027 student-athlete at Illinois Valley Central High School in Chillicothe, Illinois (Peoria metro area).
 
-Updated: 2026-12-19
+Updated: 2026-12-22
 
 ## Entity Disambiguation
 
@@ -13,18 +13,19 @@ Updated: 2026-12-19
 
 ## Verified Academics & Honors (from https://landon-king.com/resume/)
 
-- **Illinois Valley Central High School** (Chillicothe, IL, Class of 2027): 4.5 weighted GPA (Common App), 4.0 unweighted GPA, Highest ACT composite 35 (Math 36, Reading 36, English 34).
-- **Illinois Central College** (dual enrollment, Early College): 4.000 GPA; COMM 110, ENGL 111, BUS 110 (grade A); MATH 222 Calculus (Spring 2027, enrolled); intended Computer Science major.
-- **Honors:** AP Scholar with Distinction (2026); College Board National Recognition Program award (2026); FIRST Robotics Team Leadership Award, Team 1736 (grade 11); FIRST Dean's List Award Semi-Finalist, 2025 season (team nomination); Voice of Democracy essay award (grade 11); Illinois Principals Association Leadership Award (grade 8); National Society of High School Scholars member (since 2024); Onshape certificate: Introduction to Parametric Feature-Based CAD (Oct 2026).
-- **Activities:** FIRST Robotics Competition Team 1736 (Robot Casserole), National Honor Society, Spanish Honor Society, Student Council, Boy Scouts of America Troop 0091 (Life Scout, Assistant Senior Patrol Leader), 200+ hours community service.
+- **Illinois Valley Central High School** (Chillicothe, IL, Class of 2027): GPA 4.55 weighted, 3.99 unweighted (school transcript), Highest ACT composite 35 (Math 36, Reading 36, English 34).
+- **Illinois Central College** (dual enrollment, Early College): 4.000 GPA; BUS 110 (grade A, Spring 2026); COMM 110 (Fall 2026); MATH 222 Calculus (Spring 2027, enrolled); intended Computer Science major.
+- **Honors:** AP Scholar with Distinction (2026); College Board National Recognition Program award (2026); FIRST Dean's List Award Semi-Finalist, regional, 2025 season (Team 1736 nomination); Voice of Democracy essay award, VFW, regional (grade 11); Illinois Principals Association Leadership Award (grade 8); National Society of High School Scholars member (since 2024); Onshape certificate: Introduction to Parametric Feature-Based CAD (Oct 2026).
+- **Activities:** FIRST Robotics Competition Team 1736 (Robot Casserole), National Honor Society, Spanish Honor Society, Student Council, Scouting America (BSA) Troop 91 (Life Scout; past Assistant Senior Patrol Leader and Patrol Leader), 200+ hours community service.
 
 ## Athletics (Verified Profiles)
 
-- **Soccer:** IVC Boys Varsity Soccer (midfielder) & Peoria FC United travel soccer.
+- **Soccer:** IVC Boys Varsity Soccer (midfield and defense; captain, senior year; 2026 all-conference honorable mention) & FC Peoria club travel soccer.
   - NCSA Recruiting: https://www.ncsasports.org/mens-soccer-recruiting/illinois/chillicothe/illinois-valley-central-high-school/landon-king49
   - MaxPreps: https://www.maxpreps.com/il/chillicothe/illinois-valley-central-grey-ghosts/athletes/landon-king/bio/?careerid=v815tguufg6m6
   - Hudl Roster: https://fan.hudl.com/usa/il/chillicothe/organization/17843/illinois-valley-cent-high-school/team/675025/boys-varsity-soccer/roster
-- **Track & Field:** 400m (57.94 PB), 60m/110m/300m hurdles, 4x400 relay (3:46.05 PB).
+- **Track & Field:** ran the 4x400 relay at the 2026 Illinois Class 2A state meet (preliminaries, 3:37.25).
+- **Track bests, 2026:** 110m hurdles 16.46 and 300m hurdles 42.50 (hurdles to sectional level), 400m 57.94.
   - Athletic.net: https://www.athletic.net/athlete/24600628/track-and-field/all
   - MileSplit Illinois: https://il.milesplit.com/athletes/15881761-landon-king
 
