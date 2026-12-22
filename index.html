@@ -371,7 +371,7 @@ h1 {
 .g-two .frame { border-radius: 10px; box-shadow: 0 30px 60px -34px rgba(0, 0, 0, .65), inset 0 0 0 1px rgba(255, 255, 255, .10); }
 .g-two figure:nth-child(1) { transform: rotate(-1.1deg); margin-left: -2%; }
 .g-two figure:nth-child(2) { transform: rotate(1.1deg); margin-right: -2%; }
-.g-home-icon { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--green-2); }
+.g-home-icon { display: inline-flex; align-items: center; gap: 10px; margin: 0 8px 0 0; vertical-align: -5px; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--green-2); }
 .g-home-icon svg { width: 26px; height: 26px; color: var(--gold-hi); }
 .g-number { display: block; font-family: var(--display); font-size: clamp(64px, 8vw, 132px); line-height: .9; letter-spacing: -.04em; margin-top: 26px; color: var(--green-ink); }
 .g-note .g-number, .g-note .g-number span { font-family: var(--sans); }
@@ -436,7 +436,7 @@ body { animation: pagein .7s ease both; }
 @media (max-width: 1040px) {
   .nav { gap: 20px; }
   .sec-head { grid-template-columns: minmax(0, 1fr); align-items: start; }
-  .hero-row { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .hero-row { grid-template-columns: minmax(0, 1fr); gap: 26px; margin-top: 30px; }
   .hero-window { transform: none; margin-left: calc(-1 * var(--gutter)); margin-right: calc(-1 * var(--gutter)); border-radius: 0; box-shadow: 0 0 0 0 transparent, 0 0 0 1px rgba(224, 169, 76, .18); }
   .hero { padding-bottom: 40px; }
   .hero-note { max-width: none; }
@@ -462,10 +462,12 @@ body { animation: pagein .7s ease both; }
   .track > figure, .track-card { flex: 1 1 100%; }
   .pin-step { font-size: 0; gap: 0; opacity: .7; }
   .pin-step svg { width: 26px; height: 26px; }
-  .track-count { display: block; margin-top: 10px; }
+  .track-count { display: none; }
   .pin-scene { height: auto; }
   .pin-sticky { position: static; height: auto; padding: clamp(52px, 9vh, 80px) 0 0; }
-  .track { flex-wrap: wrap; padding: 0; }
+  .track { flex-wrap: wrap; padding: 0; transform: none !important; }
+  .track > figure > .cap { padding: 0 var(--gutter); }
+  .pin-payoff { padding-top: 26px; }
   .track .frame { box-shadow: none; }
   .track-card { padding: 0 var(--gutter); }
   .pin-bar { display: none; }
@@ -570,13 +572,13 @@ body { animation: pagein .7s ease both; }
           <p class="sec-intro"><span class="g-home-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4v-9z"/><path d="M9 20v-6h6v6"/></svg></span>A house-cleaning business in metro Peoria, Illinois. King AI runs it day to day, as a live test of the agent. <a href="https://wrenlyhome.com">wrenlyhome.com</a></p>
         </div>
         <figure class="wide g-hero reveal">
-          <div class="frame r1610"><img class="par" src="assets/real-wrenly-desktop.webp" width="1600" height="1000" alt="The wrenlyhome.com front page on a desktop, with the headline A cleaner home, on repeat." loading="lazy" decoding="async"></div>
+          <div class="frame r1610"><img src="assets/wrenly-front-page.webp" width="1600" height="1000" alt="The wrenlyhome.com front page on a desktop, with the headline A cleaner home, on repeat." loading="lazy" decoding="async"></div>
           <figcaption class="cap">wrenlyhome.com, the front page.</figcaption>
         </figure>
         <div class="g-two">
           <figure class="wide reveal tilt">
-            <div class="frame r1610"><img src="assets/real-wrenly-peoria.webp" width="1440" height="900" alt="The wrenlyhome.com Peoria area page, showing recurring cleaning from $142 a visit" loading="lazy" decoding="async"></div>
-            <figcaption class="cap">The Peoria area page: recurring cleaning from $142 a visit.</figcaption>
+            <div class="frame r1610"><img src="assets/wrenly-peoria-page.webp" width="1440" height="900" alt="The wrenlyhome.com Peoria page, headed House cleaning in Peoria, IL" loading="lazy" decoding="async"></div>
+            <figcaption class="cap">The Peoria page. Each of the 11 towns in the service area has its own.</figcaption>
           </figure>
           <figure class="wide reveal tilt">
             <div class="frame r1610"><img src="assets/real-wrenly-guarantee.webp" width="1440" height="900" alt="The wrenlyhome.com guarantee page, headed Our 48-hour re-clean guarantee" loading="lazy" decoding="async"></div>
@@ -585,11 +587,11 @@ body { animation: pagein .7s ease both; }
         </div>
         <div class="g-two">
           <figure class="wide reveal">
-            <div class="frame r1610"><img src="assets/real-wrenly-faq.webp" width="1440" height="900" alt="The wrenlyhome.com FAQ page, headed Frequently asked questions" loading="lazy" decoding="async"></div>
+            <div class="frame r1610"><img src="assets/wrenly-faq-page.webp" width="1440" height="900" alt="The wrenlyhome.com FAQ page, headed Frequently asked questions" loading="lazy" decoding="async"></div>
             <figcaption class="cap">The FAQ, with the prices and the first-visit question answered.</figcaption>
           </figure>
           <figure class="wide reveal">
-            <div class="frame r1610"><img src="assets/real-wrenly-deep-cleaning.webp" width="1440" height="900" alt="The wrenlyhome.com deep cleaning page for Peoria, Illinois, with a short answer and a price table" loading="lazy" decoding="async"></div>
+            <div class="frame r1610"><img src="assets/wrenly-deep-cleaning-page.webp" width="1440" height="900" alt="The wrenlyhome.com deep cleaning page for Peoria, Illinois, with a short answer and a price table" loading="lazy" decoding="async"></div>
             <figcaption class="cap">The deep-cleaning page: one-time prices by home size.</figcaption>
           </figure>
         </div>
@@ -600,7 +602,7 @@ body { animation: pagein .7s ease both; }
           </figure>
           <div class="g-note">
             <p>Same prices, same guarantee, same phone number. The agent quotes, books and follows up, and a person still does the cleaning. <a href="/case-study/how-king-ai-runs-wrenly-home/">Read the case study</a></p>
-            <p class="g-number">$142<span>recurring cleaning, a visit</span></p>
+            <p class="g-number">11<span>towns in the service area</span></p>
             <p class="g-fact">A <b>48-hour re-clean guarantee</b>, and a price table by home size for one-time deep cleans.</p>
           </div>
         </div>
@@ -708,7 +710,7 @@ body { animation: pagein .7s ease both; }
   const hero = document.querySelector(".hero");
   const heroWin = document.querySelector(".hero-window");
   const heroName = hero && hero.querySelector("h1");
-  if (hero && heroWin && heroName && !reduce && matchMedia("(pointer: fine)").matches) {
+  if (hero && heroWin && heroName && !reduce && matchMedia("(pointer: fine) and (min-width: 1041px)").matches) {
     let raf = 0;
     hero.addEventListener("pointermove", (e) => {
       if (raf) return;
