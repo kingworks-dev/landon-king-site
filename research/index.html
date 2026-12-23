@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Visible-Test Overfitting in Gemma 4 | Landon King</title>
-<meta name="description" content="A study of visible-test overfitting in open Gemma 4 agents, run and written by King AI, the AI agent Landon King designs. Graded by hidden tests.">
+<meta name="description" content="A study of visible-test overfitting in open Gemma 4 agents, planned, run and drafted by King AI, the harness Landon King built. Graded by hidden tests.">
 <meta name="author" content="Landon King">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#f3f0e8">
@@ -17,7 +17,7 @@
 <meta property="og:site_name" content="Landon King">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent">
-<meta property="og:description" content="A study of visible-test overfitting in open Gemma 4 agents, run and written by King AI, the AI agent Landon King designs. Graded by hidden tests.">
+<meta property="og:description" content="A study of visible-test overfitting in open Gemma 4 agents, planned, run and drafted by King AI, the harness Landon King built. Graded by hidden tests.">
 <meta property="og:url" content="https://landon-king.com/research/">
 <meta property="og:image" content="https://landon-king.com/assets/landon-king-headshot-2026.jpg">
 <meta property="og:image:secure_url" content="https://landon-king.com/assets/landon-king-headshot-2026.jpg">
@@ -27,7 +27,7 @@
 <meta property="og:image:alt" content="Landon King, founder of King AI. Photo by Jenna Kathleen Portraits.">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent">
-<meta name="twitter:description" content="A study of visible-test overfitting in open Gemma 4 agents, run and written by King AI, the AI agent Landon King designs. Graded by hidden tests.">
+<meta name="twitter:description" content="A study of visible-test overfitting in open Gemma 4 agents, planned, run and drafted by King AI, the harness Landon King built. Graded by hidden tests.">
 <meta name="twitter:image" content="https://landon-king.com/assets/landon-king-headshot-2026.jpg">
 <meta name="twitter:image:alt" content="Landon King, founder of King AI. Photo by Jenna Kathleen Portraits.">
 <script type="application/ld+json">
@@ -40,7 +40,7 @@
       "headline": "Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent",
       "alternativeHeadline": "A reproducible, zero-cost study of a test-run-repair agent on Gemma 4 26B A4B and 31B, graded by hidden EvalPlus tests",
       "name": "Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent",
-      "description": "A study planned, run and written by King AI, the AI agent Landon King designs: a test-run-repair agent on open Gemma 4 models, graded by hidden EvalPlus tests. Submitted to Kaggle's Gemma 4 Developer Agent paper track; winners were announced, and this paper was not one of the three prize winners.",
+      "description": "A study planned, run and drafted by King AI, the harness Landon King built: a test-run-repair agent on open Gemma 4 models, graded by hidden EvalPlus tests. Submitted to Kaggle's Gemma 4 Developer Agent paper track; winners were announced, and this paper was not one of the three prize winners.",
       "abstract": "Developer agents repair code against the tests they can see, but are scored as if those tests were the truth. We study a minimal test-run-repair agent on open-weight Gemma 4, served free through the Gemini API, and ask how much of its progress survives tests it never sees: it repairs code against the original MBPP asserts, and we grade it on the hidden EvalPlus suite. On a frozen 50-task MBPP+ subset over three seeds, the loop moves Gemma 4 26B A4B from 0.700 to 0.800 hidden-test pass@1, fixing 18 and breaking 3 task-seed pairs. A share of 0.153 of loop episodes pass every visible test and fail the hidden suite, against 0.153 single-shot: the loop does not measurably change this honesty gap, although visible success rises from 0.827 to 0.953. The dense 31B model moves from 0.760 to 0.773 (9 fixed, 7 broken) while its gap widens from 0.120 to 0.193 (paired p = 0.007). Run locally, the E4B model falls from 0.507 to 0.313. Ablations of turn budget, feedback detail and thinking move hidden pass@1 by at most two of 25 tasks (one seed); thinking doubles tokens per solve (3,124 to 6,573) without a gain. We also measure multi-call replies under a one-call protocol (0.169 of 26B calls). Harness, frozen task list and logs are released.",
       "author": {
         "@id": "https://usekingai.com/#organization"
@@ -220,12 +220,12 @@ figure img{border:0}
 <p class="eyebrow">Research</p>
 <h1>A test-fixing loop raised Gemma 4 26B's hidden-test score. It did not close the gap between visible and hidden passes.</h1>
 <p class="lede">A reproducible, zero-cost study of a test-run-repair agent on Gemma 4 26B A4B and 31B, graded by hidden EvalPlus tests.</p>
-<p class="lede-author">Planned, run and written by King AI, the AI agent <a href="/">Landon King</a> designs.</p>
+<p class="lede-author">Planned, run and drafted by King AI, the harness <a href="/">Landon King</a> built. The study is the proof that it can conduct good research autonomously.</p>
 <p class="status"><strong>Submitted to Kaggle's Gemma 4 Developer Agent paper track, 9:28 AM CT, Nov 12 2026. Winners were announced; this paper is not one of the three prize winners. No prize or placement is claimed here.</strong></p>
 
 <div class="btns">
 <a class="btn solid" href="passing-the-tests-you-can-see.pdf" download>Download the full paper (PDF)</a>
-<a class="btn" href="passing-the-tests-abstract-1page.pdf" download>Download the one-page abstract (PDF)</a>
+<a class="btn" href="passing-the-tests-abstract-1page.pdf?v=20261223c" download>Download the one-page abstract (PDF)</a>
 </div>
 
 <h2>What the study found</h2>
