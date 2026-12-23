@@ -120,7 +120,7 @@
           "description": "Quotes a cleaning, takes the payment and pays the crew, in demo mode. Built by King AI."
         }
       ],
-      "dateModified": "2026-12-22"
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "Person",
@@ -194,6 +194,28 @@
       ]
     },
     {
+      "@type": "VideoObject",
+      "@id": "https://landon-king.com/portfolio/#king-ai-demo-video",
+      "name": "King AI in one minute",
+      "description": "A one-minute film about King AI. One typed sentence, and two short follow-ups, came back as a working map of every Illinois bridge rated poor, searchable by town. It also shows the Wrenly Home website King AI made and says what Landon King does on the project.",
+      "thumbnailUrl": "https://landon-king.com/portfolio/video/king-ai-demo-poster.jpg",
+      "uploadDate": "2026-12-23T11:32:19-06:00",
+      "duration": "PT1M4S",
+      "contentUrl": "https://landon-king.com/portfolio/video/king-ai-demo.mp4",
+      "url": "https://landon-king.com/portfolio/#demo",
+      "inLanguage": "en-US",
+      "transcript": "King AI built this map. It started as one sentence: every bridge in Illinois that's rated poor, how many cars cross each one a day, and a way to search it by town. Most AI tools answer a question and stop. King AI takes the job and finishes it. By lunchtime, the map was done. More than twenty-five hundred bridges, from federal records. Type a town, and there they are. Tap one, and you see what it crosses, when it was built, and how many vehicles go over it every day. The busiest, in Chicago, carries more than two hundred forty-five thousand. And it isn't only maps. Asked for a remote cleaning business, it made Wrenly Home: the website, the instant quotes, and the online checkout. Landon King, a high school senior in Illinois, designs King AI, writes its rules, and checks that the work is right. The goal: an agent that can do anything a person can do from a computer. King AI. Type it. It's done.",
+      "about": {
+        "@id": "https://usekingai.com/#organization"
+      },
+      "creator": {
+        "@id": "https://usekingai.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://usekingai.com/#organization"
+      }
+    },
+    {
       "@type": "Organization",
       "@id": "https://usekingai.com/#organization",
       "name": "King AI",
@@ -231,6 +253,10 @@
 .row a{text-decoration-thickness:1px}
 .wide{margin:40px 0 0}
 .wide img,.pair img{width:100%;height:auto;display:block;border:1px solid var(--line);background:#fff}
+.wide video{width:100%;height:auto;aspect-ratio:16/9;display:block;border:1px solid var(--line);background:#06070a}
+.wide figcaption p{margin:0 0 6px;max-width:none}
+.wide details{margin-top:4px}
+.wide summary{cursor:pointer;padding:8px 0;color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .wide figcaption,.pair figcaption{font-size:14px;color:var(--ink-2);margin-top:10px;max-width:46em}
 .pair{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px;margin:36px 0 0;align-items:start}
 .pair figure{margin:0}
@@ -317,6 +343,22 @@
   <span class="sec-num">01 · King AI</span>
   <h2 id="king-ai-title">An AI agent that does work on a computer</h2>
   <p class="lede">King AI takes a task on a computer and carries it through. It is the largest thing I have worked on, and it is not finished.</p>
+
+  <figure class="wide" id="demo">
+    <video controls playsinline preload="none" width="1920" height="1080" poster="/portfolio/video/king-ai-demo-poster.jpg" aria-label="King AI in one minute, a film with captions">
+      <source src="/portfolio/video/king-ai-demo.mp4" type="video/mp4">
+      <a href="/portfolio/video/king-ai-demo.mp4">Watch King AI in one minute (MP4, 30 MB)</a>
+    </video>
+    <figcaption>
+      <p>King AI in one minute, with captions. King AI made this film, and the voice is computer-generated.</p>
+      <p>The request was typed for this film at 7:15 AM on Dec 22, 2026. The first reply was not a finished map, so two more messages followed: start right away and, later, keep the look it has and open it. The finished map came back at 12:15 PM. &ldquo;Poor&rdquo; is a federal condition rating and does not by itself mean a bridge is unsafe.</p>
+      <p>Bridges: U.S. DOT National Bridge Inventory, June 2025. Map: U.S. Census Bureau, OpenFreeMap, &copy; OpenMapTiles, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Aerial photos: USDA and USGS. Headshot: <a href="https://jennakathleenportraits.com/">Jenna Kathleen Portraits</a>.</p>
+      <details>
+        <summary>Read what the film says</summary>
+        <p>King AI built this map. It started as one sentence: every bridge in Illinois that&rsquo;s rated poor, how many cars cross each one a day, and a way to search it by town. Most AI tools answer a question and stop. King AI takes the job and finishes it. By lunchtime, the map was done. More than twenty-five hundred bridges, from federal records. Type a town, and there they are. Tap one, and you see what it crosses, when it was built, and how many vehicles go over it every day. The busiest, in Chicago, carries more than two hundred forty-five thousand. And it isn&rsquo;t only maps. Asked for a remote cleaning business, it made Wrenly Home: the website, the instant quotes, and the online checkout. Landon King, a high school senior in Illinois, designs King AI, writes its rules, and checks that the work is right. The goal: an agent that can do anything a person can do from a computer. King AI. Type it. It&rsquo;s done.</p>
+      </details>
+    </figcaption>
+  </figure>
 
   <figure class="wide">
     <img src="/assets/real-king-ai-desktop.webp" width="1280" height="764" loading="eager" alt="King AI's desktop: a chat answers the question what is on my calendar today, with Notes and Calendar windows open beside it.">
@@ -590,11 +632,12 @@
 
 <section class="sec" id="files" aria-labelledby="files-title">
   <h2 id="files-title">Files</h2>
-  <p>Each one opens in the browser and can be printed or saved.</p>
+  <p>Each one opens in the browser and can be saved.</p>
   <div class="btns">
     <a class="btn" href="/portfolio/landon-king-projects.pdf?v=20261222c">Projects (PDF, 9 pages)</a>
     <a class="btn" href="/research/passing-the-tests-you-can-see.pdf">Paper (PDF, 7 pages)</a>
     <a class="btn" href="/research/passing-the-tests-abstract-1page.pdf">Abstract (PDF, 1 page)</a>
+    <a class="btn" href="/portfolio/video/king-ai-demo.mp4">King AI demo (video)</a>
     <a class="btn" href="/resume/">Résumé</a>
   </div>
 </section>
