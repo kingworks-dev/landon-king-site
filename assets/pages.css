@@ -26,4 +26,6 @@ th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--lin
 figure{margin:28px 0}figure img{max-width:100%;height:auto;display:block;border:1px solid var(--line)}figcaption{font-size:14px;color:var(--ink-2);margin-top:8px;max-width:46em}
 .foot{display:flex;justify-content:space-between;gap:12px 28px;flex-wrap:wrap;padding:24px var(--gutter) 40px;margin-top:80px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
 @media (max-width:640px){body{font-size:16px}.nav{gap:6px 18px}.top{flex-wrap:wrap}}
+/* One row on phones. The name links home, where King AI comes first, so that link can go. */
+@media (max-width:520px){.top{gap:4px 14px}.brand{font-size:18px}.nav{gap:4px 14px;font-size:14px}.nav a[href="/#king"]{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
