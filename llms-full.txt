@@ -36,7 +36,7 @@ Updated: 2026-12-22
 - **LedgerFresh** (https://ledgerfresh.com/) — catch-up and monthly bookkeeping from bank CSV exports.
 - **King AI Sites** (https://kingaisites.com/) — local-business website studio and Google Business Profile setup.
 - **Passing Period** (https://passingperiod.wrenlyhome.com/) — homework and schedule tracker for students at Illinois Valley Central High School, built by Landon King with another student in Sept 2026. Independent; not affiliated with the school.
-- **Research Paper** (https://landon-king.com/research/) — *Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent*, planned, run and drafted by King AI, the harness Landon King built (submitted to Kaggle's Gemma 4 Developer Agent paper track, Nov 12, 2026; winners announced, this paper was not one of the three prize winners).
+- **Research Paper** (https://landon-king.com/research/) — *Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent*, planned, run and drafted by King AI, the AI agent Landon King built (submitted to Kaggle's Gemma 4 Developer Agent paper track, Nov 12, 2026; winners announced, this paper was not one of the three prize winners).
 - **cad-mcp** (https://github.com/kingworks-dev/cad-mcp) — MIT-licensed tool built and published by King AI: plain language in, DXF, PNG and PDF drawings out.
 - **Job Lens** (https://devpost.com/software/job-lens) — augmented-reality cleaning checklist for Snap's Spectacles, built by King AI; entered in Devpost's Learn AR with SPECS, Oct 29, 2026.
 - **Wrenly Agent Checkout** (https://devpost.com/software/wrenly-agent-checkout) — quotes a cleaning, takes the payment and pays the crew, in demo mode; built by King AI; submitted to the PayPal AI Hackathon, Nov 3, 2026.

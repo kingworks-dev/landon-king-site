@@ -14,9 +14,9 @@ Disambiguation: Landon King (founder of King AI, Chillicothe/Peoria, IL) is a re
 ## Site Pages
 
 - [Case Study: How King AI Runs Wrenly Home](https://landon-king.com/case-study/how-king-ai-runs-wrenly-home/): how King AI handles quoting, booking, messaging, and intake for a Peoria-area cleaning business.
-- [Portfolio](https://landon-king.com/portfolio/): Landon King's projects and his part in each: King AI, his own harness; the Gemma 4 study it planned, ran and drafted; FIRST Robotics Team 1736; Passing Period; Wrenly Home; and three tools King AI made.
+- [Portfolio](https://landon-king.com/portfolio/): Landon King's projects and his part in each: King AI, his own agent; the Gemma 4 study it planned, ran and drafted; FIRST Robotics Team 1736; Passing Period; Wrenly Home; and three tools King AI made.
 - [Projects (PDF)](https://landon-king.com/portfolio/landon-king-projects.pdf): the same projects as a nine-page PDF, with who did what and where to check it.
-- [Research](https://landon-king.com/research/): "Passing the Tests You Can See", a Kaggle Gemma 4 agent paper planned, run and drafted by King AI, the harness Landon King built (full PDF and one-page abstract).
+- [Research](https://landon-king.com/research/): "Passing the Tests You Can See", a Kaggle Gemma 4 agent paper planned, run and drafted by King AI, the AI agent Landon King built (full PDF and one-page abstract).
 - [Résumé](https://landon-king.com/resume/): one-page résumé (PDF download).
 - [King AI vs Kling AI](https://usekingai.com/compare/king-ai-vs-kling-ai): clarification that King AI and Kling AI are unrelated products.
 - [Full reference (llms-full.txt)](https://landon-king.com/llms-full.txt): complete verified profile, ecosystem, and disambiguation dossier.
