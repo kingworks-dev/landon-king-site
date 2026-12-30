@@ -57,7 +57,7 @@
       "about": { "@id": "https://landon-king.com/#person" },
       "inLanguage": "en-US",
       "datePublished": "2026-12-11",
-      "dateModified": "2026-12-22"
+      "dateModified": "2026-12-30"
     },
     {
       "@type": "Person",
@@ -232,7 +232,6 @@ h1, h2, h3, p { margin: 0; }
 .nav { display: flex; gap: 30px; font-size: 15px; }
 .nav a { text-decoration: none; color: var(--ink-2); padding: 6px 0; }
 .nav a:hover, .nav a:focus-visible { color: var(--ink); }
-.nav-m { display: none; font-size: 15px; text-decoration: none; padding: 10px 0; }
 
 /* ---------------------------------------------------------------- hero: the whole first screen */
 .hero {
@@ -259,7 +258,6 @@ h1, h2, h3, p { margin: 0; }
 .hero .brand { color: var(--dark-ink); }
 .hero .nav a { color: var(--dark-2); }
 .hero .nav a:hover, .hero .nav a:focus-visible { color: var(--dark-ink); }
-.hero .nav-m { color: var(--gold-hi); }
 .hero-in { position: relative; z-index: 2; width: 100%; }
 .eyebrow {
   font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-hi);
@@ -443,8 +441,10 @@ body { animation: pagein .7s ease both; }
 }
 @media (max-width: 760px) {
   body { font-size: 17px; }
-  .nav { display: none; }
-  .nav-m { display: inline-block; }
+  .top { gap: 14px; }
+  .nav { gap: 14px; font-size: 14px; }
+  .nav a { padding: 12px 0; }
+  .nav a[href^="#"] { display: none; }
   h1 { font-size: clamp(64px, 20vw, 128px); }
   .ln { display: block; padding-right: 0; margin-right: 0; }
   .ln + .ln { margin-left: 0; }
@@ -479,6 +479,8 @@ body { animation: pagein .7s ease both; }
   .closing a { font-size: clamp(36px, 11.5vw, 64px); }
   .foot { justify-content: flex-start; }
 }
+@media (max-width: 520px) { .brand { font-size: 18px; white-space: nowrap; } }
+@media (max-width: 350px) { .top, .nav { gap: 10px; } .nav { font-size: 13px; } .brand { font-size: 17px; } }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .js .reveal { opacity: 1; transform: none; }
@@ -507,7 +509,6 @@ body { animation: pagein .7s ease both; }
           <a href="#wrenly">Wrenly Home</a>
           <a href="#find">Elsewhere</a>
         </nav>
-        <a class="nav-m" href="/portfolio/">Portfolio</a>
       </header></div>
       <div class="wrap-inner hero-in">
         <p class="eyebrow">Founder and Lead Software Engineer, King AI</p>
@@ -652,7 +653,7 @@ body { animation: pagein .7s ease both; }
           </a>
         </p>
         <footer class="foot">
-          <span>&copy; 2026 Landon King &middot; Updated Dec 22, 2026</span>
+          <span>&copy; 2026 Landon King &middot; Updated Dec 30, 2026</span>
           <nav aria-label="Footer"><a href="/portfolio/">Portfolio</a> &middot; <a href="/research/">Research</a> &middot; <a href="/resume/">Résumé</a> &middot; <a href="/case-study/how-king-ai-runs-wrenly-home/">Case study</a> &middot; <a href="#top">Back to top</a></nav>
         </footer>
       </div>

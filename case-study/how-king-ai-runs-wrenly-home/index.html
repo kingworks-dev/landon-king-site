@@ -50,7 +50,7 @@
       "headline": "How King AI Runs Wrenly Home in Peoria, Illinois",
       "description": "How King AI operates Wrenly Home (wrenlyhome.com), a residential house-cleaning business in metro Peoria, Illinois: instant online pricing, scheduling, messages, phone intake, and independent local subcontractors.",
       "datePublished": "2026-12-19",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-30",
       "inLanguage": "en-US",
       "url": "https://landon-king.com/case-study/how-king-ai-runs-wrenly-home/",
       "mainEntityOfPage": "https://landon-king.com/case-study/how-king-ai-runs-wrenly-home/",
@@ -117,6 +117,16 @@
 .tbl table{width:100%;border-collapse:collapse;font-size:15px}
 .tbl th,.tbl td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--line)}
 .tbl th{border-bottom:1px solid var(--ink);font-weight:600}
+@media (max-width:640px){
+.tbl table,.tbl tbody,.tbl tr,.tbl td{display:block}
+.tbl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.tbl tr{padding:16px 0;border-bottom:1px solid var(--line)}
+.tbl tr:first-child{border-top:1px solid var(--ink)}
+.tbl td{padding:0;border:0}
+.tbl td:first-child{font-size:17px;font-weight:600}
+.tbl td:nth-child(2)::before{content:"Handled by: "}
+.tbl td:nth-child(3){margin-top:6px}
+}
 h2{margin-top:56px}
 .answer{border-left:2px solid var(--gold);padding:4px 0 4px 18px;max-width:44em;font-size:19px;line-height:1.6;margin:20px 0}
 </style>
@@ -130,7 +140,7 @@ h2{margin-top:56px}
 <nav class="nav" aria-label="Primary"><a href="/portfolio/">Portfolio</a><a href="/research/">Research</a><a href="/resume/">Résumé</a><a href="/#king">King AI</a></nav></header>
 
 <main>
-<p class="eyebrow">Case Study &middot; Updated Dec 22, 2026</p>
+<p class="eyebrow">Case Study &middot; Updated Dec 30, 2026</p>
 <h1>How King AI runs Wrenly Home in Peoria, Illinois</h1>
 <p class="answer"><strong>Wrenly Home</strong> (<a href="https://wrenlyhome.com/">wrenlyhome.com</a>) is a residential house-cleaning business serving 11 towns in metro Peoria, Illinois, operated under King Holdings Ventures LLC. Day-to-day software operations — instant pricing, online booking, scheduling, customer messages, and missed-call intake — are run by <a href="https://usekingai.com/">King AI</a>, while independent, insured local cleaning subcontractors perform the physical cleans.</p>
 
@@ -139,15 +149,15 @@ h2{margin-top:56px}
 
 <h2>What King AI handles vs. what humans handle</h2>
 <div class="tbl">
-<table>
-<thead><tr><th>Function</th><th>Handled by</th><th>How it works</th></tr></thead>
-<tbody>
-<tr><td>Instant online quotes</td><td>King AI / website software</td><td>Published flat prices by home size (studio/1 bed through 5 bed), extra bathrooms, and service type (weekly, biweekly, monthly, deep, move-out).</td></tr>
-<tr><td>Booking &amp; payments</td><td>King AI / Stripe</td><td>Customers book online with card payment before a job is offered to a cleaning crew.</td></tr>
-<tr><td>Messages &amp; email drafts</td><td>King AI</td><td>Handles scheduling coordination, quote follow-ups, and email/message workflows against published policies.</td></tr>
-<tr><td>Missed-call intake</td><td>Virtual phone assistant</td><td>When a call isn't answered live, the assistant records details and passes them along for follow-up.</td></tr>
-<tr><td>Physical house cleaning</td><td>Independent local subcontractors</td><td>Vetted with two references (or one plus prior client/work photos), an inspected paid trial clean, liability insurance (COI on file), W-9, and signed agreement.</td></tr>
-<tr><td>Pricing &amp; guarantees</td><td>Owner-set policy</td><td>Prices, the 48-hour re-clean guarantee, and cancellation terms are fixed policies — not improvised by software.</td></tr>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader">Function</th><th role="columnheader">Handled by</th><th role="columnheader">How it works</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell">Instant online quotes</td><td role="cell">King AI / website software</td><td role="cell">Published flat prices by home size (studio/1 bed through 5 bed), extra bathrooms, and service type (weekly, biweekly, monthly, deep, move-out).</td></tr>
+<tr role="row"><td role="cell">Booking &amp; payments</td><td role="cell">King AI / Stripe</td><td role="cell">Customers book online with card payment before a job is offered to a cleaning crew.</td></tr>
+<tr role="row"><td role="cell">Messages &amp; email drafts</td><td role="cell">King AI</td><td role="cell">Handles scheduling coordination, quote follow-ups, and email/message workflows against published policies.</td></tr>
+<tr role="row"><td role="cell">Missed-call intake</td><td role="cell">Virtual phone assistant</td><td role="cell">When a call isn't answered live, the assistant records details and passes them along for follow-up.</td></tr>
+<tr role="row"><td role="cell">Physical house cleaning</td><td role="cell">Independent local subcontractors</td><td role="cell">Vetted with two references (or one plus prior client/work photos), an inspected paid trial clean, liability insurance (COI on file), W-9, and signed agreement.</td></tr>
+<tr role="row"><td role="cell">Pricing &amp; guarantees</td><td role="cell">Owner-set policy</td><td role="cell">Prices, the 48-hour re-clean guarantee, and cancellation terms are fixed policies — not improvised by software.</td></tr>
 </tbody>
 </table>
 </div>
@@ -167,7 +177,7 @@ h2{margin-top:56px}
 </main>
 
 <footer class="foot">
-<span>&copy; 2026 Landon King &middot; Updated Dec 22, 2026</span>
+<span>&copy; 2026 Landon King &middot; Updated Dec 30, 2026</span>
 <nav aria-label="Footer"><a href="/">Home</a> &middot; <a href="/portfolio/">Portfolio</a> &middot; <a href="/research/">Research</a> &middot; <a href="/resume/">Résumé</a></nav>
 </footer>
 </div>
