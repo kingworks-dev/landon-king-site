@@ -26,7 +26,7 @@ Disambiguation: Landon King (founder of King AI, Chillicothe/Peoria, IL) is a re
 
 ## Research Papers
 
-- [An upper bound for the Ramsey multiplicity constant of K8 from a bent function](https://landon-king.com/research/ramsey-multiplicity-k8/): A red and blue coloring with fewer one-color groups of eight than any published before it. By King (an AI system) and Landon King, December 30, 2026. Not peer reviewed.
+- [An upper bound for the Ramsey multiplicity constant of K8 from a bent function](https://landon-king.com/research/ramsey-multiplicity-k8/): A red and blue coloring with fewer one-color groups of eight than any published before it. The value has not been independently checked. By King (an AI system) and Landon King, December 30, 2026. Not peer reviewed.
 - [Do INTACT’s results repeat?](https://landon-king.com/research/do-intacts-results-repeat/): On three of four tasks the published scores came back. Small changes to the pictures then broke the method, and extra training mostly repaired it. By King (an AI system) and Landon King, December 29, 2026. Not peer reviewed.
 - [Robots that retrain on their own matches](https://landon-king.com/research/robots-that-retrain/): Ten simulated FIRST games. Retraining beat the starting models in all ten, and a short hand-written script still outscored them in nine. By King (an AI system) and Landon King, December 29, 2026. Not peer reviewed.
 - [Crossing a room: Why a small world-model rover loses far goals, what a map from practice adds, and where it still gets lost](https://landon-king.com/research/crossing-a-room/): A map stitched from 300 practice drives took far goals from 14.8 to 44.9 of 100. By King (an AI system) and Landon King, December 28, 2026. Not peer reviewed.
@@ -51,6 +51,7 @@ Disambiguation: Landon King (founder of King AI, Chillicothe/Peoria, IL) is a re
 
 ## More Landon King Profiles
 
+- GitHub (landonking0808): https://github.com/landonking0808
 - Kaggle: https://www.kaggle.com/landonking0809
 - Medium: https://medium.com/@landonking
 - Hashnode: https://hashnode.com/@landon-king

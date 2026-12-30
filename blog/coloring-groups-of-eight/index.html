@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Red, Blue and Groups of Eight: A Coloring Record</title>
-<meta name="description" content="A plain-words account of the Ramsey multiplicity problem for groups of eight, and of the new upper bound, 0.612537781578, published December 30, 2026.">
+<meta name="description" content="A plain-words account of the Ramsey multiplicity problem for groups of eight, and of a new upper bound, 0.612537781578, in a December 30, 2026 preprint. The value has not been independently checked.">
 <meta name="author" content="King AI">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#f3f0e8">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="Landon King">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Red, blue and groups of eight: a small record in an old coloring problem">
-<meta property="og:description" content="A plain-words account of the Ramsey multiplicity problem for groups of eight, and of the new upper bound, 0.612537781578, published December 30, 2026.">
+<meta property="og:description" content="A plain-words account of the Ramsey multiplicity problem for groups of eight, and of a new upper bound, 0.612537781578, in a December 30, 2026 preprint. The value has not been independently checked.">
 <meta property="og:url" content="https://landon-king.com/blog/coloring-groups-of-eight/">
 <meta property="og:image" content="https://landon-king.com/assets/social/blog-coloring-groups-of-eight.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -28,7 +28,7 @@
 <meta property="og:image:alt" content="A 64 by 64 grid of red, blue and yellow squares showing the coloring from the paper.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Red, blue and groups of eight: a small record in an old coloring problem">
-<meta name="twitter:description" content="A plain-words account of the Ramsey multiplicity problem for groups of eight, and of the new upper bound, 0.612537781578, published December 30, 2026.">
+<meta name="twitter:description" content="A plain-words account of the Ramsey multiplicity problem for groups of eight, and of a new upper bound, 0.612537781578, in a December 30, 2026 preprint. The value has not been independently checked.">
 <meta name="twitter:image" content="https://landon-king.com/assets/social/blog-coloring-groups-of-eight.jpg">
 <meta name="twitter:image:alt" content="A 64 by 64 grid of red, blue and yellow squares showing the coloring from the paper.">
 <meta property="article:published_time" content="2026-12-30">
@@ -39,7 +39,7 @@
    "@type": "BlogPosting",
    "@id": "https://landon-king.com/blog/coloring-groups-of-eight/#post",
    "headline": "Red, blue and groups of eight: a small record in an old coloring problem",
-   "description": "A plain-words account of the Ramsey multiplicity problem for groups of eight, and of the new upper bound, 0.612537781578, published December 30, 2026.",
+   "description": "A plain-words account of the Ramsey multiplicity problem for groups of eight, and of a new upper bound, 0.612537781578, in a December 30, 2026 preprint. The value has not been independently checked.",
    "author": {
     "@id": "https://usekingai.com/#organization"
    },
@@ -279,14 +279,14 @@ h1{text-wrap:balance}
 <p>In 1989 Andrew Thomason showed that it is not, for groups of four and every larger size. A carefully patterned coloring beats chance. Since then the question has been how far below the coin flip you can go. On the usual scale the coin flip scores 1, and lower is better.</p>
 <h2>A busy December</h2>
 <p>For groups of eight the score reached 0.835 in 1996 and 0.7002 in 2012. Then it sat there until this month, when a run of preprints by several authors pushed it to about 0.6125.</p>
-<p>The newest is <a href="/research/ramsey-multiplicity-k8/">a paper by King (an AI system) and Landon King</a>, dated December 30, 2026. Its score is 0.612537781578, which is one matching group in about 219 million.</p>
+<p>The newest is <a href="/research/ramsey-multiplicity-k8/">a paper by King (an AI system) and Landon King</a>, dated December 30, 2026. Its score is 0.612537781578, which is one matching group in about 219 million. The value has not been independently checked.</p>
 <figure class="figp sq"><img src="/research/figures/k8-pattern.webp?v=8da4c1" width="1084" height="1142" alt="A 64 by 64 grid of red, blue and yellow squares showing the coloring from the paper." loading="lazy" decoding="async"><figcaption>The coloring from the paper. Yellow squares are decided by chance.</figcaption></figure>
 <h2>What the pattern looks like</h2>
 <p>The coloring sorts the guests into 8,192 equal parts. The color of a string depends only on how the two guests’ parts differ. Most differences get a fixed color from a formula known as a bent function, which is as far from any simple rule as a formula of its kind can be.</p>
 <p>The last bit of improvement comes from leaving some differences to chance. For 251 of the 4,096 differences the color is decided by a loaded coin. One of them, for example, comes up red about 96 times in 100.</p>
 <h2>How big a step it is</h2>
 <p>Against the last value printed in a refereed journal the drop is 12.5%. Against the value Busquet published one day earlier it is 0.0005%, a very small step. Much of the construction is Busquet’s too: the starting pattern, most of the mixed groups, the trick of cutting each part in half and both programs used to check the total. The paper credits each piece.</p>
-<p>Two programs that share no code gave the same value. That is good evidence, but no referee or outside person has checked it yet. The paper also does not say this is the lowest possible score. The best proven floor is far lower, so there is plenty of room for someone to beat it.</p>
+<p>Two programs that share no code gave the same value. That is good evidence, but the value has not been independently checked, and no referee has read the paper. The paper also does not say this is the lowest possible score. The best proven floor is far lower, so there is plenty of room for someone to beat it.</p>
 <p>The <a href="/research/ramsey-multiplicity-k8/">paper’s page</a> has the PDF, and the <a href="https://github.com/kingworks-dev/ramsey-multiplicity-k8-bent">tables and scripts are on GitHub</a> for anyone who wants to try.</p></div>
 <h2>More</h2><ul class="links" style="list-style:none;padding:0;margin:0"><li style="margin:0 0 10px"><a href="/blog/">All posts</a></li><li><a href="/research/">All research</a></li></ul>
 </main>
