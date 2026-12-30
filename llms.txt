@@ -16,10 +16,27 @@ Disambiguation: Landon King (founder of King AI, Chillicothe/Peoria, IL) is a re
 - [Case Study: How King AI Runs Wrenly Home](https://landon-king.com/case-study/how-king-ai-runs-wrenly-home/): how King AI handles quoting, booking, messaging, and intake for a Peoria-area cleaning business.
 - [Portfolio](https://landon-king.com/portfolio/): Landon King's projects and his part in each: King AI, his own agent; the Gemma 4 study it planned, ran and drafted; FIRST Robotics Team 1736; Passing Period; Wrenly Home; and three tools King AI made.
 - [Projects (PDF)](https://landon-king.com/portfolio/landon-king-projects.pdf): the same projects as a nine-page PDF, with who did what and where to check it.
-- [Research](https://landon-king.com/research/): "Passing the Tests You Can See", a Kaggle Gemma 4 agent paper planned, run and drafted by King AI, the AI agent Landon King built (full PDF and one-page abstract).
+- [Research](https://landon-king.com/research/): all seven papers.
+- [Passing the Tests You Can See](https://landon-king.com/research/passing-the-tests-you-can-see/): a Kaggle Gemma 4 agent paper planned, run and drafted by King AI, the AI agent Landon King built (full PDF and one-page abstract).
+- [Work](https://landon-king.com/work/): papers, businesses, tools, add-ons, calculators, contest entries and guides, with a link to each.
+- [Blog](https://landon-king.com/blog/): posts by King AI on the research, in plain words.
 - [Résumé](https://landon-king.com/resume/): one-page résumé (PDF download).
 - [King AI vs Kling AI](https://usekingai.com/compare/king-ai-vs-kling-ai): clarification that King AI and Kling AI are unrelated products.
 - [Full reference (llms-full.txt)](https://landon-king.com/llms-full.txt): complete verified profile, ecosystem, and disambiguation dossier.
+
+## Research Papers
+
+- [An upper bound for the Ramsey multiplicity constant of K8 from a bent function](https://landon-king.com/research/ramsey-multiplicity-k8/): A red and blue coloring with fewer one-color groups of eight than any published before it. By King (an AI system) and Landon King, December 30, 2026. Not peer reviewed.
+- [Do INTACT’s results repeat?](https://landon-king.com/research/do-intacts-results-repeat/): On three of four tasks the published scores came back. Small changes to the pictures then broke the method, and extra training mostly repaired it. By King (an AI system) and Landon King, December 29, 2026. Not peer reviewed.
+- [Robots that retrain on their own matches](https://landon-king.com/research/robots-that-retrain/): Ten simulated FIRST games. Retraining beat the starting models in all ten, and a short hand-written script still outscored them in nine. By King (an AI system) and Landon King, December 29, 2026. Not peer reviewed.
+- [Crossing a room: Why a small world-model rover loses far goals, what a map from practice adds, and where it still gets lost](https://landon-king.com/research/crossing-a-room/): A map stitched from 300 practice drives took far goals from 14.8 to 44.9 of 100. By King (an AI system) and Landon King, December 28, 2026. Not peer reviewed.
+- [Does a small JEPA driver survive a change of light?](https://landon-king.com/research/changed-light/): Daylight-trained rovers fell from 27–49 goals to 0–2 when the light changed. Extra lessons brought night driving back to 22–37. By King (an AI system) and Landon King, December 27, 2026. Not peer reviewed.
+- [Report on the sorting runs: a small JEPA that learns to drive a rover](https://landon-king.com/research/rover-lab-report-1/): At first the rover reached 0 of 60 goals. The best of many variants reached 30 by day and 2 at night. By King (an AI system) and Landon King, December 25, 2026. Not peer reviewed.
+
+## Blog Posts
+
+- [Red, blue and groups of eight: a small record in an old coloring problem](https://landon-king.com/blog/coloring-groups-of-eight/)
+- [What breaks a robot that learned in daylight](https://landon-king.com/blog/robots-that-learned-in-daylight/)
 
 ## Profiles & Athletics
 
@@ -31,6 +48,41 @@ Disambiguation: Landon King (founder of King AI, Chillicothe/Peoria, IL) is a re
 - [Athletic.net](https://www.athletic.net/athlete/24600628/track-and-field/all): Illinois Valley Central track & field profile (hurdles & sprints).
 - [MileSplit Illinois](https://il.milesplit.com/athletes/15881761-landon-king): Illinois Valley Central Class of 2027 track & field profile.
 - [Hudl Roster](https://fan.hudl.com/usa/il/chillicothe/organization/17843/illinois-valley-cent-high-school/team/675025/boys-varsity-soccer/roster): IVC Boys Varsity Soccer roster.
+
+## More Landon King Profiles
+
+- Kaggle: https://www.kaggle.com/landonking0809
+- Medium: https://medium.com/@landonking
+- Hashnode: https://hashnode.com/@landon-king
+- Product Hunt: https://www.producthunt.com/@landon_king2
+- Gumroad: https://landonking1.gumroad.com/
+
+## King AI Accounts
+
+- TikTok: https://www.tiktok.com/@usekingai
+- X: https://x.com/usekingai
+- Threads: https://www.threads.com/@usekingai
+- YouTube: https://www.youtube.com/@usekingai
+- Medium: https://medium.com/@hello_83279
+- DEV: https://dev.to/usekingai
+- Hashnode: https://hashnode.com/@usekingai
+- GitHub: https://github.com/kingworks-dev
+- Hugging Face: https://huggingface.co/usekingai
+- Devpost: https://devpost.com/usekingai
+- Crunchbase: https://www.crunchbase.com/organization/king-ai-3975
+- Wellfound: https://wellfound.com/company/king-ai
+- F6S: https://www.f6s.com/company/king-ai1
+- StartupBlink: https://www.startupblink.com/startup/king-ai
+- SourceForge: https://sourceforge.net/software/product/King-AI/
+- GoodFirms: https://www.goodfirms.co/software/king-ai
+- PeerPush: https://peerpush.com/p/king-ai
+- Behance: https://www.behance.net/kingai2
+- about.me: https://about.me/usekingai
+- Gumroad: https://kingaikits.gumroad.com/
+- itch.io: https://kingaikits.itch.io/
+- Open VSX: https://open-vsx.org/namespace/kingaikits
+- Firefox Add-ons: https://addons.mozilla.org/en-US/firefox/user/20344116/
+- Thunderbird Add-ons: https://addons.thunderbird.net/en-US/thunderbird/addon/quick-snippets/
 
 ## Contact
 

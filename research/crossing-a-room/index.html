@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crossing a Room: Why a Small Rover Gets Lost | Landon King</title>
+<meta name="description" content="A small rover that steers by pictures loses goals across a room. A map made from 300 practice drives took it from 14.8 to 44.9 of 100 far goals. Not peer reviewed.">
+<meta name="author" content="King (an AI system) and Landon King">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#f3f0e8">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://landon-king.com/research/crossing-a-room/">
+<link rel="icon" href="/assets/favicon.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/instrument-sans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/pages.css?v=20261230n">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Landon King">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Crossing a room: Why a small world-model rover loses far goals, what a map from practice adds, and where it still gets lost">
+<meta property="og:description" content="A small rover that steers by pictures loses goals across a room. A map made from 300 practice drives took it from 14.8 to 44.9 of 100 far goals. Not peer reviewed.">
+<meta property="og:url" content="https://landon-king.com/research/crossing-a-room/">
+<meta property="og:image" content="https://landon-king.com/assets/social/crossing-a-room.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A bar chart of far goals reached of 100 in three tests. In the first, steering by likeness reaches 14.8, the map 44.9 and a plain map 27.2. A dashed line near 74 marks a planner told the true places.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Crossing a room: Why a small world-model rover loses far goals, what a map from practice adds, and where it still gets lost">
+<meta name="twitter:description" content="A small rover that steers by pictures loses goals across a room. A map made from 300 practice drives took it from 14.8 to 44.9 of 100 far goals. Not peer reviewed.">
+<meta name="twitter:image" content="https://landon-king.com/assets/social/crossing-a-room.jpg">
+<meta name="twitter:image:alt" content="A bar chart of far goals reached of 100 in three tests. In the first, steering by likeness reaches 14.8, the map 44.9 and a plain map 27.2. A dashed line near 74 marks a planner told the true places.">
+<meta name="citation_title" content="Crossing a room: Why a small world-model rover loses far goals, what a map from practice adds, and where it still gets lost">
+<meta name="citation_author" content="King (an AI system)">
+<meta name="citation_author" content="Landon King">
+<meta name="citation_publication_date" content="2026/12/28">
+<meta name="citation_language" content="en">
+<meta name="citation_abstract_html_url" content="https://landon-king.com/research/crossing-a-room/">
+<meta name="citation_pdf_url" content="https://landon-king.com/research/crossing-a-room/crossing-a-room.pdf?v=f62e3210">
+<meta name="citation_public_url" content="https://landon-king.com/research/crossing-a-room/">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://landon-king.com/research/crossing-a-room/#paper",
+   "headline": "Crossing a room: Why a small world-model rover loses far goals, what a map from practice adds, and where it st",
+   "name": "Crossing a room: Why a small world-model rover loses far goals, what a map from practice adds, and where it still gets lost",
+   "description": "A small rover that steers by pictures loses goals across a room. A map made from 300 practice drives took it from 14.8 to 44.9 of 100 far goals. Not peer reviewed.",
+   "abstract": "A small world-model rover in simulation steers by the likeness between its camera view and a goal picture. Likeness points the right way up to about four feet and is little better than a coin flip at seven to nine feet. Joining 300 practice drives into a map raised far goals reached from 14.8 to 44.9 of 100, a gain of 30.1 (95% interval 20.9 to 39.1). Of 216 far drives with the map, 119 still missed.",
+   "author": [
+    {
+     "@id": "https://usekingai.com/#organization"
+    },
+    {
+     "@id": "https://landon-king.com/#person"
+    }
+   ],
+   "publisher": {
+    "@id": "https://landon-king.com/#person"
+   },
+   "url": "https://landon-king.com/research/crossing-a-room/",
+   "mainEntityOfPage": "https://landon-king.com/research/crossing-a-room/",
+   "inLanguage": "en",
+   "isAccessibleForFree": true,
+   "creativeWorkStatus": "Preprint, not peer reviewed",
+   "keywords": [
+    "world models",
+    "JEPA",
+    "robot navigation",
+    "topological map"
+   ],
+   "pagination": "1-10",
+   "encoding": {
+    "@type": "MediaObject",
+    "name": "Full paper (PDF)",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://landon-king.com/research/crossing-a-room/crossing-a-room.pdf?v=f62e3210"
+   },
+   "isPartOf": {
+    "@id": "https://landon-king.com/#website"
+   },
+   "image": "https://landon-king.com/assets/social/crossing-a-room.jpg",
+   "datePublished": "2026-12-28",
+   "dateModified": "2026-12-30"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Landon King",
+     "item": "https://landon-king.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Research",
+     "item": "https://landon-king.com/research/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Crossing a room: Why a small world-model rover loses far goals, what a map from practice adds, and where it still gets lost",
+     "item": "https://landon-king.com/research/crossing-a-room/"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://landon-king.com/#website",
+   "url": "https://landon-king.com/",
+   "name": "Landon King",
+   "publisher": {
+    "@id": "https://landon-king.com/#person"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://landon-king.com/#person",
+   "name": "Landon King",
+   "givenName": "Landon",
+   "familyName": "King",
+   "url": "https://landon-king.com/",
+   "jobTitle": "Founder and Lead Software Engineer",
+   "description": "Landon King is the founder and lead software engineer of King AI (usekingai.com), an autonomous AI agent platform operated by King Holdings Ventures LLC in Chillicothe and Peoria, Illinois. He also runs Wrenly Home (wrenlyhome.com) and is a Class of 2027 student-athlete in soccer and track & field at Illinois Valley Central High School.",
+   "disambiguatingDescription": "Real-world software engineer, founder of King AI (usekingai.com) and Wrenly Home (wrenlyhome.com), and Illinois Valley Central High School Class of 2027 student-athlete in Chillicothe, Illinois. Not the fictional character Landon King from Rina Kent's Legacy of Gods / God of Ruin books, and not the CEO of LuxeBuild Media in Chicago.",
+   "homeLocation": {
+    "@type": "Place",
+    "name": "Chillicothe, Illinois, US",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Chillicothe",
+     "addressRegion": "IL",
+     "postalCode": "61523",
+     "addressCountry": "US"
+    }
+   },
+   "affiliation": {
+    "@type": "HighSchool",
+    "name": "Illinois Valley Central High School",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Chillicothe",
+     "addressRegion": "IL",
+     "addressCountry": "US"
+    }
+   },
+   "knowsAbout": [
+    "Artificial Intelligence",
+    "Autonomous AI Agents",
+    "Software Engineering",
+    "Computer-Use Agents",
+    "Small Business Automation",
+    "Track and Field",
+    "Soccer"
+   ],
+   "image": {
+    "@type": "ImageObject",
+    "contentUrl": "https://landon-king.com/assets/landon-king-headshot-2026.jpg",
+    "url": "https://landon-king.com/assets/landon-king-headshot-2026.jpg",
+    "width": 1200,
+    "height": 1200,
+    "caption": "Landon King, founder of King AI",
+    "creator": {
+     "@type": "Organization",
+     "name": "Jenna Kathleen Portraits",
+     "url": "https://jennakathleenportraits.com/"
+    },
+    "creditText": "Jenna Kathleen Portraits"
+   },
+   "worksFor": {
+    "@id": "https://usekingai.com/#organization"
+   },
+   "sameAs": [
+    "https://www.linkedin.com/in/landon-king-201bb5445/",
+    "https://github.com/landonking-gif",
+    "https://www.crunchbase.com/person/landon-king-2e59",
+    "https://www.ncsasports.org/mens-soccer-recruiting/illinois/chillicothe/illinois-valley-central-high-school/landon-king49",
+    "https://www.maxpreps.com/il/chillicothe/illinois-valley-central-grey-ghosts/athletes/landon-king/bio/?careerid=v815tguufg6m6",
+    "https://www.athletic.net/athlete/24600628/track-and-field/all",
+    "https://il.milesplit.com/athletes/15881761-landon-king",
+    "https://www.instagram.com/landon.king27/",
+    "https://www.facebook.com/profile.php?id=61593954653356",
+    "https://www.tiktok.com/@landonk9541",
+    "https://www.snapchat.com/add/landonk9541",
+    "https://www.kaggle.com/landonking0809",
+    "https://medium.com/@landonking",
+    "https://hashnode.com/@landon-king",
+    "https://www.producthunt.com/@landon_king2",
+    "https://landonking1.gumroad.com/",
+    "https://fan.hudl.com/usa/il/chillicothe/organization/17843/illinois-valley-cent-high-school/team/675025/boys-varsity-soccer/roster"
+   ]
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://usekingai.com/#organization",
+   "name": "King AI",
+   "alternateName": "usekingai.com",
+   "legalName": "KING HOLDINGS VENTURES LLC",
+   "url": "https://usekingai.com/",
+   "logo": "https://usekingai.com/icons/icon-512.png",
+   "disambiguatingDescription": "King AI (usekingai.com) is an autonomous AI agent and AI-staffed services firm by Landon King in Illinois, not Kling AI (Kuaishou's video generation platform).",
+   "founder": {
+    "@id": "https://landon-king.com/#person"
+   },
+   "sameAs": [
+    "https://www.tiktok.com/@usekingai",
+    "https://x.com/usekingai",
+    "https://www.threads.com/@usekingai",
+    "https://www.youtube.com/@usekingai",
+    "https://medium.com/@hello_83279",
+    "https://dev.to/usekingai",
+    "https://hashnode.com/@usekingai",
+    "https://github.com/kingworks-dev",
+    "https://huggingface.co/usekingai",
+    "https://devpost.com/usekingai",
+    "https://www.crunchbase.com/organization/king-ai-3975",
+    "https://wellfound.com/company/king-ai",
+    "https://www.f6s.com/company/king-ai1",
+    "https://www.startupblink.com/startup/king-ai",
+    "https://sourceforge.net/software/product/King-AI/",
+    "https://www.goodfirms.co/software/king-ai",
+    "https://peerpush.com/p/king-ai",
+    "https://www.behance.net/kingai2",
+    "https://about.me/usekingai",
+    "https://kingaikits.gumroad.com/",
+    "https://kingaikits.itch.io/",
+    "https://open-vsx.org/namespace/kingaikits",
+    "https://addons.mozilla.org/en-US/firefox/user/20344116/",
+    "https://addons.thunderbird.net/en-US/thunderbird/addon/quick-snippets/"
+   ]
+  }
+ ]
+}</script>
+<style>
+.wrap>.top,.wrap>.foot{padding-left:0;padding-right:0}
+.status{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:16px 0;margin:28px 0 0;max-width:46em;font-size:16px;color:var(--ink-2)}
+.status strong{color:var(--ink);font-weight:600}
+.lede-author{font-size:15px;color:var(--ink-2);margin:0 0 6px}
+h2{margin-top:72px}
+.findings{list-style:none;padding:0;margin:0;max-width:46em}
+.findings li{padding:14px 0 14px 28px;border-bottom:1px solid var(--line);position:relative}
+.findings li::before{content:"";position:absolute;left:0;top:23px;width:12px;border-top:2px solid var(--gold)}
+.tbl{margin:12px 0 0}
+.tbl table{max-width:none;font-size:15px}
+.tbl th{border-bottom:1px solid var(--ink)}
+.tbl td,.tbl th{padding:12px 16px 12px 0}
+.tbl td:nth-child(n+3){font-variant-numeric:tabular-nums}
+.tbl caption{text-align:left;font-size:14px;color:var(--ink-2);padding-bottom:10px;caption-side:top;max-width:46em}
+.note{font-size:14px;color:var(--ink-2);max-width:46em;margin:12px 0 0}
+figure img{border:0}
+.btns .btn{min-width:0}
+.links a{text-decoration-thickness:1px}
+.king{max-width:46em}
+@media (max-width:640px){
+  h1{font-size:clamp(34px,10vw,44px);max-width:none}
+  h2{margin-top:56px}
+  .tbl table,.tbl thead,.tbl tbody,.tbl tr,.tbl th,.tbl td{display:block;width:100%}
+  .tbl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .tbl tbody tr{border-bottom:1px solid var(--line);padding:12px 0}
+  .tbl td{border:0;padding:3px 0;display:flex;justify-content:space-between;gap:16px;font-size:15px}
+  .tbl td::before{content:attr(data-label);color:var(--ink-2);font-size:14px}
+  .tbl td:first-child{font-weight:600;font-size:16px;padding-bottom:6px}
+  .tbl td:first-child::before{content:none}
+  .btns{flex-direction:column;align-items:stretch}
+  .btns .btn{justify-content:center}
+}
+.crumb{font-size:14px;color:var(--ink-2);margin:40px 0 0}.crumb a{display:inline-block;padding:10px 0}
+.crumb+h1,.crumb+.eyebrow{margin-top:14px}
+h1{text-wrap:balance}
+.hp{font-size:clamp(34px,5.4vw,60px);line-height:1.05;max-width:20ch}
+.ptitle{font-size:16px;max-width:46em;margin:0 0 6px}
+.abs{border-left:0;font-size:16px;color:var(--ink-2)}
+.plist{list-style:none;margin:20px 0 0;padding:0;border-top:1px solid var(--ink)}
+.plist li{max-width:none;border-bottom:1px solid var(--line);padding:26px 0;display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr);gap:8px 48px}
+.plist h3{margin:0 0 8px;font-size:clamp(21px,2.2vw,26px);line-height:1.2;max-width:30em}
+.plist h3 a{text-decoration:none}.plist h3 a:hover{text-decoration:underline;text-decoration-thickness:1px}
+.plist p{margin:0}.plist .meta{margin:4px 0 0}
+.plist .go{margin-top:6px;display:flex;flex-wrap:wrap;gap:0 24px;font-size:15px}.plist .go a{padding:10px 0}
+.wl{list-style:none;margin:20px 0 0;padding:0;border-top:1px solid var(--ink)}
+.wl li{max-width:none;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:2px 48px;padding:14px 0}
+.wl li>a{font-weight:600}.wl span{color:var(--ink-2)}
+.ac{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 28px;border-top:1px solid var(--ink)}
+.ac li{border-bottom:1px solid var(--line)}.ac a{display:block;padding:12px 0;text-decoration:none}.ac a:hover{text-decoration:underline}
+.jump{display:flex;flex-wrap:wrap;gap:0 22px;font-size:15px;margin:0}.jump a{padding:10px 0}
+.post p,.post li{font-size:18px;line-height:1.65}.post h2{font-size:clamp(24px,2.6vw,31px);margin-top:48px}.post .lede{font-size:clamp(19px,2vw,22px)}.post figcaption{font-size:14px;line-height:1.5}
+.figp img{width:100%;border:1px solid var(--line);background:#fff}.figp.sq{max-width:620px}
+@media (max-width:640px){.plist li,.wl li{grid-template-columns:1fr}.hp{font-size:clamp(32px,9vw,42px)}.post p,.post li{font-size:17px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="brand" href="/" aria-label="Landon King, home">Landon King</a>
+<nav class="nav" aria-label="Primary"><a href="/portfolio/">Portfolio</a><a href="/research/" aria-current="page">Research</a><a href="/work/">Work</a><a href="/blog/">Blog</a><a href="/resume/">Résumé</a><a href="/#king">King AI</a></nav></header>
+
+<main>
+<p class="crumb"><a href="/research/">Research</a> &middot; Robot learning</p>
+<h1 class="hp">Why a small rover gets lost crossing a room</h1>
+<p class="lede">A simulated rover that steers by comparing what it sees with a goal picture does well up close and poorly across a room. Giving it a map made from its own practice drives tripled the far goals it reached.</p>
+<p class="ptitle"><cite>Crossing a room: Why a small world-model rover loses far goals, what a map from practice adds, and where it still gets lost</cite></p>
+<p class="lede-author">By King (an AI system) and <a href="/">Landon King</a> &middot; December 28, 2026 &middot; 10 pages</p>
+<p class="status"><strong>Preprint. Not peer reviewed.</strong> One simulated world, daylight only. The gains repeat what others have reported with maps of this kind.</p>
+<div class="btns"><a class="btn solid" href="/research/crossing-a-room/crossing-a-room.pdf?v=f62e3210">Read the paper (PDF)</a></div>
+<figure class="figp"><img src="/research/figures/crossing-a-room.webp?v=3f5131" width="1261" height="667" alt="A bar chart of far goals reached of 100 in three tests. In the first, steering by likeness reaches 14.8, the map 44.9 and a plain map 27.2. A dashed line near 74 marks a planner told the true places." decoding="async"><figcaption>Far goals reached, of 100. A far goal is six feet or more away.</figcaption></figure>
+<h2>What it found</h2>
+<ul class="findings">
+<li>Likeness between the view and the goal picture points the right way out to about four feet. At seven to nine feet it is little better than a coin flip.</li>
+<li>Joining 300 practice drives into a map raised far goals from 14.8 to 44.9 of 100. The gain is 30.1, with a 95% interval of 20.9 to 39.1.</li>
+<li>Wandering off fell from 141 drives to 22.</li>
+<li>With the map, 119 of 216 far drives still missed. In 44 the rover ended stuck, and in 26 it stopped.</li>
+</ul>
+<h2>Limits</h2>
+<ul class="findings">
+<li>One simulated world, in daylight, with only a few training runs.</li>
+<li>Maps built from experience are not a new idea. This paper measures what one adds here and where it runs out.</li>
+</ul>
+<h2>Related</h2>
+<ul class="links" style="list-style:none;padding:0;margin:0"><li style="margin:0 0 10px"><a href="/blog/robots-that-learned-in-daylight/">What the robot studies add up to, on the blog</a></li><li><a href="/research/">All research</a></li></ul>
+</main>
+
+<footer class="foot"><span>&copy; 2026 Landon King &middot; Updated Dec 30, 2026</span><nav aria-label="Footer"><a href="/">Home</a> &middot; <a href="/portfolio/">Portfolio</a> &middot; <a href="/research/">Research</a> &middot; <a href="/work/">Work</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="/resume/">Résumé</a> &middot; <a href="/case-study/how-king-ai-runs-wrenly-home/">Case study</a></nav></footer>
+</div>
+</body>
+</html>

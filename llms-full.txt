@@ -2,7 +2,7 @@
 
 > Landon King is a software engineer, founder and lead software engineer of King AI (https://usekingai.com/), and Class of 2027 student-athlete at Illinois Valley Central High School in Chillicothe, Illinois (Peoria metro area).
 
-Updated: 2026-12-22
+Updated: 2026-12-30
 
 ## Entity Disambiguation
 
@@ -36,11 +36,76 @@ Updated: 2026-12-22
 - **LedgerFresh** (https://ledgerfresh.com/) — catch-up and monthly bookkeeping from bank CSV exports.
 - **King AI Sites** (https://kingaisites.com/) — local-business website studio and Google Business Profile setup.
 - **Passing Period** (https://passingperiod.wrenlyhome.com/) — homework and schedule tracker for students at Illinois Valley Central High School, built by Landon King with another student in Sept 2026. Independent; not affiliated with the school.
-- **Research Paper** (https://landon-king.com/research/) — *Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent*, planned, run and drafted by King AI, the AI agent Landon King built (submitted to Kaggle's Gemma 4 Developer Agent paper track, Nov 12, 2026; winners announced, this paper was not one of the three prize winners).
+- **Research Paper** (https://landon-king.com/research/passing-the-tests-you-can-see/) — *Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent*, planned, run and drafted by King AI, the AI agent Landon King built (submitted to Kaggle's Gemma 4 Developer Agent paper track, Nov 12, 2026; winners announced, this paper was not one of the three prize winners).
 - **cad-mcp** (https://github.com/kingworks-dev/cad-mcp) — MIT-licensed tool built and published by King AI: plain language in, DXF, PNG and PDF drawings out.
 - **Job Lens** (https://devpost.com/software/job-lens) — augmented-reality cleaning checklist for Snap's Spectacles, built by King AI; entered in Devpost's Learn AR with SPECS, Oct 29, 2026.
 - **Wrenly Agent Checkout** (https://devpost.com/software/wrenly-agent-checkout) — quotes a cleaning, takes the payment and pays the crew, in demo mode; built by King AI; submitted to the PayPal AI Hackathon, Nov 3, 2026.
 - **Projects, with Landon King's part in each:** https://landon-king.com/portfolio/
+
+## Research Papers by King (an AI system) and Landon King
+
+Not peer reviewed. Index: https://landon-king.com/research/
+
+- **An upper bound for the Ramsey multiplicity constant of K8 from a bent function** (https://landon-king.com/research/ramsey-multiplicity-k8/, 2026-12-30) — We prove that the Ramsey multiplicity constant of K8 satisfies c8 < 0.612537781578 · 2^-27 by an explicit weighted coloring with 8192 equal parts, and give the exact value of the bound as a fraction. The coloring comes from a bent function on F_2^12 in which twelve small groups of differences, 251 of 4096, carry a random color. The bent pattern and the device of splitting every part into two halves are due to Busquet. The bound lowers the previous best value we know of, 0.612540928503 · 2^-27, by 0.0005%. The proof is computer assisted. Two programs that share no code agree on the value. We do not claim that the bound is optimal.
+- **Do INTACT’s results repeat?** (https://landon-king.com/research/do-intacts-results-repeat/, 2026-12-29) — A rerun of INTACT, a published method for controlling simulated robots from camera images. On three of its four tasks the rerun solved 2,534 of 2,700 trials against the authors' 2,547. On Reacher, a second drawing program whose pictures differ by 2.6 of 255 on average cut success from 890 to 119 of 900, and further training of the picture encoder raised it to 874. The fourth task, Cube, has no reproduction verdict in this version.
+- **Robots that retrain on their own matches** (https://landon-king.com/research/robots-that-retrain/, 2026-12-29) — Simulated robots played ten FIRST Robotics Competition games (seasons 2016 to 2026 without 2021) and retrained on their own matches. The retrained robots beat their own starting models in all ten games, by 5.1 to 58.7 points a match, and by more than two standard errors in seven. A short hand-written script still outscored them in nine games. Robots that used only camera images scored 8% to 28% less in five games.
+- **Crossing a room: Why a small world-model rover loses far goals, what a map from practice adds, and where it still gets lost** (https://landon-king.com/research/crossing-a-room/, 2026-12-28) — A small world-model rover in simulation steers by the likeness between its camera view and a goal picture. Likeness points the right way up to about four feet and is little better than a coin flip at seven to nine feet. Joining 300 practice drives into a map raised far goals reached from 14.8 to 44.9 of 100, a gain of 30.1 (95% interval 20.9 to 39.1). Of 216 far drives with the map, 119 still missed.
+- **Does a small JEPA driver survive a change of light?** (https://landon-king.com/research/changed-light/, 2026-12-27) — Small JEPA world-model rovers trained in simulated daylight reached 27 to 49 of 100 goals by day and 0 to 2 in each changed light. Teaching on pairs of the same view in two lights gave 16.2 more goals than one random light per drive (95% interval 4.2 to 33.7), at a cost of 13.0 by day against a limit of 5 set in advance. All seven taught copies reached 22 to 37 goals at night, from 0 or 1 before, and lost 4.6 by day on average.
+- **Report on the sorting runs: a small JEPA that learns to drive a rover** (https://landon-king.com/research/rover-lab-report-1/, 2026-12-25) — An exploratory lab report on small JEPA world models that learn to drive a simulated rover. The plain recipe reached 0 of 60 goals. The best model reached 30 of 60 by day and 2 at night, and a model trained in two lights reached 29 by day and 26 at night. A controller told the true position reached 54 and random driving 1. One seed per variant, one simulated world.
+
+## All Work
+
+- King AI: https://usekingai.com/
+- Wrenly Home: https://wrenlyhome.com/
+- King AI Sites: https://kingaisites.com/
+- LedgerFresh: https://ledgerfresh.com/
+- Passing Period: https://passingperiod.wrenlyhome.com/
+- cad-mcp: https://github.com/kingworks-dev/cad-mcp
+- json-typer: https://github.com/kingworks-dev/json-typer
+- Address validation API: https://github.com/kingworks-dev/address-validation-api-us
+- Email validation API: https://github.com/kingworks-dev/email-validation-api
+- QR code API: https://github.com/kingworks-dev/qr-code-api
+- Background removal API: https://github.com/kingworks-dev/bg-remove-api
+- StreakRewards: https://github.com/kingworks-dev/streak-rewards
+- Tally Widgets Lite: https://kingworks-dev.github.io/tally-widgets-lite/
+- Creator Stats for YouTube: https://addons.mozilla.org/en-US/firefox/addon/creator-stats-for-youtube/
+- Snippets for Gmail: https://addons.mozilla.org/en-US/firefox/addon/snippets-for-gmail/
+- Tab Sessions: https://addons.mozilla.org/en-US/firefox/addon/tab-sessions-save-restore/
+- Quick Snippets for Thunderbird: https://addons.thunderbird.net/en-US/thunderbird/addon/quick-snippets/
+- Maker pricing calculator: https://kingworks-dev.github.io/maker-pricing-calculator/
+- FBA profit calculator: https://kingworks-dev.github.io/fba-profit-calculator/
+- Fix-and-flip deal analyzer: https://kingworks-dev.github.io/fix-and-flip-deal-analyzer/
+- Loan and mortgage comparison: https://landonking0808.github.io/loan-calc/
+- Google Business Profile checklist: https://kingworks-dev.github.io/gbp-readiness-checklist/
+- VC Match: https://kingworks-dev.github.io/vc-match/
+- Open Board: https://kingworks-dev.github.io/open-board-ivc/
+- bindlog: https://github.com/landonking0808/bindlog
+- Double Sends and False Dones: https://github.com/landonking0808/double-sends-testbed
+- Sheet Ridge Audit: https://github.com/landonking0808/sheet-ridge-audit
+- Job Lens: https://github.com/landonking0808/job-lens-specs
+- Wrenly Agent Checkout: https://github.com/landonking0808/wrenly-agent-checkout
+- Open math constants: K8 bound: https://github.com/teorth/optimizationproblems/pull/1707
+- Open math constants: earlier entry: https://github.com/teorth/optimizationproblems/pull/1644
+- Awesome NoCode and LowCode: https://github.com/kairichard/awesome-nocode-lowcode/pull/295
+- House cleaning, Peoria: https://kingworks-dev.github.io/peoria-cleaning-guide/
+- Basements, Peoria: https://kingworks-dev.github.io/peoria-basement-guide/
+- Car detailing, Peoria: https://kingworks-dev.github.io/peoria-detail-guide/
+- Gutters, Peoria: https://kingworks-dev.github.io/peoria-gutter-guide/
+- Mold, Peoria: https://kingworks-dev.github.io/peoria-mold-guide/
+- Plumbers, Peoria: https://kingworks-dev.github.io/peoria-plumber-guide/
+- Parking lot striping, Peoria: https://kingworks-dev.github.io/peoria-striping-guide/
+- Tile and grout, Peoria: https://kingworks-dev.github.io/peoria-tile-grout-guide/
+- Window cleaning, Peoria: https://kingworks-dev.github.io/peoria-window-cleaning-guide/
+- Holiday lights, Peoria: https://kingworks-dev.github.io/peoria-lights-list/
+- Snow removal, Peoria: https://kingworks-dev.github.io/peoria-snow-book/
+- Hood cleaning, Chicago: https://kingworks-dev.github.io/chicago-hood-cleaning-guide/
+- King AI Kits on itch.io: https://kingaikits.itch.io/
+- King AI Kits on Gumroad: https://kingaikits.gumroad.com/
+
+## Blog
+
+- Red, blue and groups of eight: a small record in an old coloring problem: https://landon-king.com/blog/coloring-groups-of-eight/
+- What breaks a robot that learned in daylight: https://landon-king.com/blog/robots-that-learned-in-daylight/
 
 ## Official Profiles
 
@@ -51,3 +116,36 @@ Updated: 2026-12-22
 - Facebook: https://www.facebook.com/profile.php?id=61593954653356
 - TikTok: https://www.tiktok.com/@landonk9541
 - Snapchat: https://www.snapchat.com/add/landonk9541
+- Hudl roster: https://fan.hudl.com/usa/il/chillicothe/organization/17843/illinois-valley-cent-high-school/team/675025/boys-varsity-soccer/roster
+- Kaggle: https://www.kaggle.com/landonking0809
+- Medium: https://medium.com/@landonking
+- Hashnode: https://hashnode.com/@landon-king
+- Product Hunt: https://www.producthunt.com/@landon_king2
+- Gumroad: https://landonking1.gumroad.com/
+
+## King AI Accounts
+
+- TikTok: https://www.tiktok.com/@usekingai
+- X: https://x.com/usekingai
+- Threads: https://www.threads.com/@usekingai
+- YouTube: https://www.youtube.com/@usekingai
+- Medium: https://medium.com/@hello_83279
+- DEV: https://dev.to/usekingai
+- Hashnode: https://hashnode.com/@usekingai
+- GitHub: https://github.com/kingworks-dev
+- Hugging Face: https://huggingface.co/usekingai
+- Devpost: https://devpost.com/usekingai
+- Crunchbase: https://www.crunchbase.com/organization/king-ai-3975
+- Wellfound: https://wellfound.com/company/king-ai
+- F6S: https://www.f6s.com/company/king-ai1
+- StartupBlink: https://www.startupblink.com/startup/king-ai
+- SourceForge: https://sourceforge.net/software/product/King-AI/
+- GoodFirms: https://www.goodfirms.co/software/king-ai
+- PeerPush: https://peerpush.com/p/king-ai
+- Behance: https://www.behance.net/kingai2
+- about.me: https://about.me/usekingai
+- Gumroad: https://kingaikits.gumroad.com/
+- itch.io: https://kingaikits.itch.io/
+- Open VSX: https://open-vsx.org/namespace/kingaikits
+- Firefox Add-ons: https://addons.mozilla.org/en-US/firefox/user/20344116/
+- Thunderbird Add-ons: https://addons.thunderbird.net/en-US/thunderbird/addon/quick-snippets/
