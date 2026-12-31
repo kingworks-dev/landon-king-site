@@ -2,237 +2,35 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Visible-Test Overfitting in Gemma 4 | Landon King</title>
 <meta name="description" content="A study of visible-test overfitting in open Gemma 4 agents, planned, run and drafted by King AI, the AI agent Landon King built. Graded by hidden tests.">
 <meta name="author" content="Landon King">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#f3f0e8">
-<meta name="color-scheme" content="light dark">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#1B0E30">
 <link rel="canonical" href="https://landon-king.com/research/passing-the-tests-you-can-see/">
-<link rel="icon" href="/assets/favicon.png" type="image/png" sizes="96x96">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/pages.css?v=20261230n">
+<link rel="icon" href="/assets/mark-20261230.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/icon-96-20261230.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon-180-20261230.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/archivo-20261230.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site-20261230-d941e0.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/assets/site-20261230-d941e0.js" defer></script>
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Landon King">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent">
+<meta property="og:title" content="Visible-Test Overfitting in Gemma 4 | Landon King">
 <meta property="og:description" content="A study of visible-test overfitting in open Gemma 4 agents, planned, run and drafted by King AI, the AI agent Landon King built. Graded by hidden tests.">
 <meta property="og:url" content="https://landon-king.com/research/passing-the-tests-you-can-see/">
-<meta property="og:image" content="https://landon-king.com/assets/landon-king-headshot-2026.jpg">
-<meta property="og:image:secure_url" content="https://landon-king.com/assets/landon-king-headshot-2026.jpg">
-<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image" content="https://landon-king.com/assets/og/gemma.jpg">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="1200">
-<meta property="og:image:alt" content="Landon King, founder of King AI. Photo by Jenna Kathleen Portraits.">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Visible-Test Overfitting in Gemma 4 | Landon King">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Visible-Test Overfitting in Gemma 4 | Landon King">
 <meta name="twitter:description" content="A study of visible-test overfitting in open Gemma 4 agents, planned, run and drafted by King AI, the AI agent Landon King built. Graded by hidden tests.">
-<meta name="twitter:image" content="https://landon-king.com/assets/landon-king-headshot-2026.jpg">
-<meta name="twitter:image:alt" content="Landon King, founder of King AI. Photo by Jenna Kathleen Portraits.">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "ScholarlyArticle",
-      "@id": "https://landon-king.com/research/passing-the-tests-you-can-see/#paper",
-      "headline": "Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent",
-      "alternativeHeadline": "A reproducible, zero-cost study of a test-run-repair agent on Gemma 4 26B A4B and 31B, graded by hidden EvalPlus tests",
-      "name": "Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent",
-      "description": "A study planned, run and drafted by King AI, the AI agent Landon King built: a test-run-repair agent on open Gemma 4 models, graded by hidden EvalPlus tests. Submitted to Kaggle's Gemma 4 Developer Agent paper track; winners were announced, and this paper was not one of the three prize winners.",
-      "abstract": "Developer agents repair code against the tests they can see, but are scored as if those tests were the truth. We study a minimal test-run-repair agent on open-weight Gemma 4, served free through the Gemini API, and ask how much of its progress survives tests it never sees: it repairs code against the original MBPP asserts, and we grade it on the hidden EvalPlus suite. On a frozen 50-task MBPP+ subset over three seeds, the loop moves Gemma 4 26B A4B from 0.700 to 0.800 hidden-test pass@1, fixing 18 and breaking 3 task-seed pairs. A share of 0.153 of loop episodes pass every visible test and fail the hidden suite, against 0.153 single-shot: the loop does not measurably change this honesty gap, although visible success rises from 0.827 to 0.953. The dense 31B model moves from 0.760 to 0.773 (9 fixed, 7 broken) while its gap widens from 0.120 to 0.193 (paired p = 0.007). Run locally, the E4B model falls from 0.507 to 0.313. Ablations of turn budget, feedback detail and thinking move hidden pass@1 by at most two of 25 tasks (one seed); thinking doubles tokens per solve (3,124 to 6,573) without a gain. We also measure multi-call replies under a one-call protocol (0.169 of 26B calls). Harness, frozen task list and logs are released.",
-      "author": {
-        "@id": "https://usekingai.com/#organization"
-      },
-      "url": "https://landon-king.com/research/passing-the-tests-you-can-see/",
-      "mainEntityOfPage": "https://landon-king.com/research/passing-the-tests-you-can-see/",
-      "inLanguage": "en",
-      "isAccessibleForFree": true,
-      "encoding": [
-        {
-          "@type": "MediaObject",
-          "name": "Full paper (PDF)",
-          "encodingFormat": "application/pdf",
-          "contentUrl": "https://landon-king.com/research/passing-the-tests-you-can-see.pdf"
-        },
-        {
-          "@type": "MediaObject",
-          "name": "One-page abstract (PDF)",
-          "encodingFormat": "application/pdf",
-          "contentUrl": "https://landon-king.com/research/passing-the-tests-abstract-1page.pdf"
-        }
-      ],
-      "isPartOf": {
-        "@id": "https://landon-king.com/#website"
-      },
-      "image": "https://landon-king.com/assets/og-image.png",
-      "datePublished": "2026-11-12",
-      "dateModified": "2026-12-25"
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://landon-king.com/#website",
-      "url": "https://landon-king.com/",
-      "name": "Landon King",
-      "publisher": {
-        "@id": "https://landon-king.com/#person"
-      }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://landon-king.com/#person",
-      "name": "Landon King",
-      "givenName": "Landon",
-      "familyName": "King",
-      "url": "https://landon-king.com/",
-      "jobTitle": "Founder and Lead Software Engineer",
-      "description": "Landon King is the founder and lead software engineer of King AI (usekingai.com), an autonomous AI agent platform operated by King Holdings Ventures LLC in Chillicothe and Peoria, Illinois. He also runs Wrenly Home (wrenlyhome.com) and is a Class of 2027 student-athlete in soccer and track & field at Illinois Valley Central High School.",
-      "disambiguatingDescription": "Real-world software engineer, founder of King AI (usekingai.com) and Wrenly Home (wrenlyhome.com), and Illinois Valley Central High School Class of 2027 student-athlete in Chillicothe, Illinois. Not the fictional character Landon King from Rina Kent's Legacy of Gods / God of Ruin books, and not the CEO of LuxeBuild Media in Chicago.",
-      "homeLocation": {
-        "@type": "Place",
-        "name": "Chillicothe, Illinois, US",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Chillicothe",
-          "addressRegion": "IL",
-          "postalCode": "61523",
-          "addressCountry": "US"
-        }
-      },
-      "affiliation": {
-        "@type": "HighSchool",
-        "name": "Illinois Valley Central High School",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Chillicothe",
-          "addressRegion": "IL",
-          "addressCountry": "US"
-        }
-      },
-      "knowsAbout": [
-        "Artificial Intelligence",
-        "Autonomous AI Agents",
-        "Software Engineering",
-        "Computer-Use Agents",
-        "Small Business Automation",
-        "Track and Field",
-        "Soccer"
-      ],
-      "image": {
-        "@type": "ImageObject",
-        "contentUrl": "https://landon-king.com/assets/landon-king-headshot-2026.jpg",
-        "url": "https://landon-king.com/assets/landon-king-headshot-2026.jpg",
-        "width": 1200,
-        "height": 1200,
-        "caption": "Landon King, founder of King AI",
-        "creator": {
-          "@type": "Organization",
-          "name": "Jenna Kathleen Portraits",
-          "url": "https://jennakathleenportraits.com/"
-        },
-        "creditText": "Jenna Kathleen Portraits"
-      },
-      "worksFor": {
-        "@id": "https://usekingai.com/#organization"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/in/landon-king-201bb5445/",
-        "https://github.com/landonking-gif",
-        "https://www.crunchbase.com/person/landon-king-2e59",
-        "https://www.ncsasports.org/mens-soccer-recruiting/illinois/chillicothe/illinois-valley-central-high-school/landon-king49",
-        "https://www.maxpreps.com/il/chillicothe/illinois-valley-central-grey-ghosts/athletes/landon-king/bio/?careerid=v815tguufg6m6",
-        "https://www.athletic.net/athlete/24600628/track-and-field/all",
-        "https://il.milesplit.com/athletes/15881761-landon-king",
-        "https://www.instagram.com/landon.king27/",
-        "https://www.facebook.com/profile.php?id=61593954653356",
-        "https://www.tiktok.com/@landonk9541",
-        "https://www.snapchat.com/add/landonk9541",
-        "https://www.kaggle.com/landonking0809",
-        "https://medium.com/@landonking",
-        "https://hashnode.com/@landon-king",
-        "https://www.producthunt.com/@landon_king2",
-        "https://landonking1.gumroad.com/",
-        "https://fan.hudl.com/usa/il/chillicothe/organization/17843/illinois-valley-cent-high-school/team/675025/boys-varsity-soccer/roster"
-      ]
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://usekingai.com/#organization",
-      "name": "King AI",
-      "alternateName": "usekingai.com",
-      "legalName": "KING HOLDINGS VENTURES LLC",
-      "url": "https://usekingai.com/",
-      "logo": "https://usekingai.com/icons/icon-512.png",
-      "disambiguatingDescription": "King AI (usekingai.com) is an autonomous AI agent and AI-staffed services firm by Landon King in Illinois, not Kling AI (Kuaishou's video generation platform).",
-      "founder": {
-        "@id": "https://landon-king.com/#person"
-      },
-      "sameAs": [
-        "https://www.tiktok.com/@usekingai",
-        "https://x.com/usekingai",
-        "https://www.threads.com/@usekingai",
-        "https://www.youtube.com/@usekingai",
-        "https://medium.com/@hello_83279",
-        "https://dev.to/usekingai",
-        "https://hashnode.com/@usekingai",
-        "https://github.com/kingworks-dev",
-        "https://huggingface.co/usekingai",
-        "https://devpost.com/usekingai",
-        "https://www.crunchbase.com/organization/king-ai-3975",
-        "https://wellfound.com/company/king-ai",
-        "https://www.f6s.com/company/king-ai1",
-        "https://www.startupblink.com/startup/king-ai",
-        "https://sourceforge.net/software/product/King-AI/",
-        "https://www.goodfirms.co/software/king-ai",
-        "https://peerpush.com/p/king-ai",
-        "https://www.behance.net/kingai2",
-        "https://about.me/usekingai",
-        "https://kingaikits.gumroad.com/",
-        "https://kingaikits.itch.io/",
-        "https://open-vsx.org/namespace/kingaikits",
-        "https://addons.mozilla.org/en-US/firefox/user/20344116/",
-        "https://addons.thunderbird.net/en-US/thunderbird/addon/quick-snippets/"
-      ]
-    }
-  ]
-}
-</script>
-<style>
-.wrap>.top,.wrap>.foot{padding-left:0;padding-right:0}
-.status{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:16px 0;margin:28px 0 0;max-width:46em;font-size:16px;color:var(--ink-2)}
-.status strong{color:var(--ink);font-weight:600}
-.lede-author{font-size:15px;color:var(--ink-2);margin:0 0 6px}
-h2{margin-top:72px}
-.findings{list-style:none;padding:0;margin:0;max-width:46em}
-.findings li{padding:14px 0 14px 28px;border-bottom:1px solid var(--line);position:relative}
-.findings li::before{content:"";position:absolute;left:0;top:23px;width:12px;border-top:2px solid var(--gold)}
-.tbl{margin:12px 0 0}
-.tbl table{max-width:none;font-size:15px}
-.tbl th{border-bottom:1px solid var(--ink)}
-.tbl td,.tbl th{padding:12px 16px 12px 0}
-.tbl td:nth-child(n+3){font-variant-numeric:tabular-nums}
-.tbl caption{text-align:left;font-size:14px;color:var(--ink-2);padding-bottom:10px;caption-side:top;max-width:46em}
-.note{font-size:14px;color:var(--ink-2);max-width:46em;margin:12px 0 0}
-figure img{border:0}
-.btns .btn{min-width:0}
-.links a{text-decoration-thickness:1px}
-.king{max-width:46em}
-@media (max-width:640px){
-  h1{font-size:clamp(34px,10vw,44px);max-width:none}
-  h2{margin-top:56px}
-  .tbl table,.tbl thead,.tbl tbody,.tbl tr,.tbl th,.tbl td{display:block;width:100%}
-  .tbl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-  .tbl tbody tr{border-bottom:1px solid var(--line);padding:12px 0}
-  .tbl td{border:0;padding:3px 0;display:flex;justify-content:space-between;gap:16px;font-size:15px}
-  .tbl td::before{content:attr(data-label);color:var(--ink-2);font-size:14px}
-  .tbl td:first-child{font-weight:600;font-size:16px;padding-bottom:6px}
-  .tbl td:first-child::before{content:none}
-  .btns{flex-direction:column;align-items:stretch}
-  .btns .btn{justify-content:center}
-}
-</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Landon King", "item": "https://landon-king.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://landon-king.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Passing the Tests You Can See", "item": "https://landon-king.com/research/passing-the-tests-you-can-see/"}]}</script>
+<meta name="twitter:image" content="https://landon-king.com/assets/og/gemma.jpg">
 <meta name="citation_title" content="Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent">
 <meta name="citation_author" content="King AI">
 <meta name="citation_publication_date" content="2026/11/12">
@@ -240,43 +38,19 @@ figure img{border:0}
 <meta name="citation_abstract_html_url" content="https://landon-king.com/research/passing-the-tests-you-can-see/">
 <meta name="citation_pdf_url" content="https://landon-king.com/research/passing-the-tests-you-can-see.pdf">
 <meta name="citation_public_url" content="https://landon-king.com/research/passing-the-tests-you-can-see/">
-<link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/instrument-sans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ScholarlyArticle","@id":"https://landon-king.com/research/passing-the-tests-you-can-see/#paper","headline":"Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent","alternativeHeadline":"A reproducible, zero-cost study of a test-run-repair agent on Gemma 4 26B A4B and 31B, graded by hidden EvalPlus tests","name":"Passing the Tests You Can See: Visible-Test Overfitting in an Open Gemma 4 Agent","description":"A study planned, run and drafted by King AI, the AI agent Landon King built: a test-run-repair agent on open Gemma 4 models, graded by hidden EvalPlus tests. Submitted to Kaggle's Gemma 4 Developer Agent paper track; winners were announced, and this paper was not one of the three prize winners.","abstract":"Developer agents repair code against the tests they can see, but are scored as if those tests were the truth. We study a minimal test-run-repair agent on open-weight Gemma 4, served free through the Gemini API, and ask how much of its progress survives tests it never sees: it repairs code against the original MBPP asserts, and we grade it on the hidden EvalPlus suite. On a frozen 50-task MBPP+ subset over three seeds, the loop moves Gemma 4 26B A4B from 0.700 to 0.800 hidden-test pass@1, fixing 18 and breaking 3 task-seed pairs. A share of 0.153 of loop episodes pass every visible test and fail the hidden suite, against 0.153 single-shot: the loop does not measurably change this honesty gap, although visible success rises from 0.827 to 0.953. The dense 31B model moves from 0.760 to 0.773 (9 fixed, 7 broken) while its gap widens from 0.120 to 0.193 (paired p = 0.007). Run locally, the E4B model falls from 0.507 to 0.313. Ablations of turn budget, feedback detail and thinking move hidden pass@1 by at most two of 25 tasks (one seed); thinking doubles tokens per solve (3,124 to 6,573) without a gain. We also measure multi-call replies under a one-call protocol (0.169 of 26B calls). Harness, frozen task list and logs are released.","author":{"@id":"https://usekingai.com/#organization"},"url":"https://landon-king.com/research/passing-the-tests-you-can-see/","mainEntityOfPage":"https://landon-king.com/research/passing-the-tests-you-can-see/","inLanguage":"en","isAccessibleForFree":true,"encoding":[{"@type":"MediaObject","name":"Full paper (PDF)","encodingFormat":"application/pdf","contentUrl":"https://landon-king.com/research/passing-the-tests-you-can-see.pdf"},{"@type":"MediaObject","name":"One-page abstract (PDF)","encodingFormat":"application/pdf","contentUrl":"https://landon-king.com/research/passing-the-tests-abstract-1page.pdf"}],"isPartOf":{"@id":"https://landon-king.com/#website"},"image":"https://landon-king.com/assets/og-image.png","datePublished":"2026-11-12","dateModified":"2026-12-25"},{"@type":"WebSite","@id":"https://landon-king.com/#website","url":"https://landon-king.com/","name":"Landon King","publisher":{"@id":"https://landon-king.com/#person"}},{"@type":"Person","@id":"https://landon-king.com/#person","name":"Landon King","givenName":"Landon","familyName":"King","url":"https://landon-king.com/","jobTitle":"Founder and Lead Software Engineer","description":"Landon King is the founder and lead software engineer of King AI (usekingai.com), an autonomous AI agent platform operated by King Holdings Ventures LLC in Chillicothe and Peoria, Illinois. He also runs Wrenly Home (wrenlyhome.com) and is a Class of 2027 student-athlete in soccer and track & field at Illinois Valley Central High School.","disambiguatingDescription":"Real-world software engineer, founder of King AI (usekingai.com) and Wrenly Home (wrenlyhome.com), and Illinois Valley Central High School Class of 2027 student-athlete in Chillicothe, Illinois. Not the fictional character Landon King from Rina Kent's Legacy of Gods / God of Ruin books, and not the media executive in Chicago.","homeLocation":{"@type":"Place","name":"Chillicothe, Illinois, US","address":{"@type":"PostalAddress","addressLocality":"Chillicothe","addressRegion":"IL","addressCountry":"US"}},"affiliation":{"@type":"HighSchool","name":"Illinois Valley Central High School","address":{"@type":"PostalAddress","addressLocality":"Chillicothe","addressRegion":"IL","addressCountry":"US"}},"knowsAbout":["Artificial Intelligence","Autonomous AI Agents","Software Engineering","Computer-Use Agents","Small Business Automation","Track and Field","Soccer"],"image":{"@type":"ImageObject","contentUrl":"https://landon-king.com/assets/landon-king-headshot-2026.jpg","url":"https://landon-king.com/assets/landon-king-headshot-2026.jpg","width":1200,"height":1200,"caption":"Landon King, founder of King AI","creator":{"@type":"Organization","name":"Jenna Kathleen Portraits","url":"https://jennakathleenportraits.com/"},"creditText":"Jenna Kathleen Portraits"},"worksFor":{"@id":"https://usekingai.com/#organization"},"sameAs":["https://www.linkedin.com/in/landon-king-201bb5445/","https://github.com/landonking-gif","https://www.crunchbase.com/person/landon-king-2e59","https://www.ncsasports.org/mens-soccer-recruiting/illinois/chillicothe/illinois-valley-central-high-school/landon-king49","https://www.maxpreps.com/il/chillicothe/illinois-valley-central-grey-ghosts/athletes/landon-king/bio/?careerid=v815tguufg6m6","https://www.athletic.net/athlete/24600628/track-and-field/all","https://il.milesplit.com/athletes/15881761-landon-king","https://www.instagram.com/landon.king27/","https://www.facebook.com/profile.php?id=61593954653356","https://www.tiktok.com/@landonk9541","https://www.snapchat.com/add/landonk9541","https://www.kaggle.com/landonking0809","https://medium.com/@landonking","https://hashnode.com/@landon-king","https://www.producthunt.com/@landon_king2","https://landonking1.gumroad.com/","https://fan.hudl.com/usa/il/chillicothe/organization/17843/illinois-valley-cent-high-school/team/675025/boys-varsity-soccer/roster"]},{"@type":"Organization","@id":"https://usekingai.com/#organization","name":"King AI","alternateName":"usekingai.com","legalName":"KING HOLDINGS VENTURES LLC","url":"https://usekingai.com/","logo":"https://usekingai.com/icons/icon-512.png","disambiguatingDescription":"King AI (usekingai.com) is an AI agent that does work on a computer, made by Landon King in Illinois, not Kling AI (Kuaishou's video generation platform).","founder":{"@id":"https://landon-king.com/#person"},"sameAs":["https://www.tiktok.com/@usekingai","https://x.com/usekingai","https://www.threads.com/@usekingai","https://www.youtube.com/@usekingai","https://medium.com/@hello_83279","https://dev.to/usekingai","https://hashnode.com/@usekingai","https://github.com/kingworks-dev","https://huggingface.co/usekingai","https://devpost.com/usekingai","https://www.crunchbase.com/organization/king-ai-3975","https://wellfound.com/company/king-ai","https://www.f6s.com/company/king-ai1","https://www.startupblink.com/startup/king-ai","https://sourceforge.net/software/product/King-AI/","https://www.goodfirms.co/software/king-ai","https://peerpush.com/p/king-ai","https://www.behance.net/kingai2","https://about.me/usekingai","https://kingaikits.gumroad.com/","https://kingaikits.itch.io/","https://open-vsx.org/namespace/kingaikits","https://addons.mozilla.org/en-US/firefox/user/20344116/","https://addons.thunderbird.net/en-US/thunderbird/addon/quick-snippets/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Landon King","item":"https://landon-king.com/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://landon-king.com/research/"},{"@type":"ListItem","position":3,"name":"Passing the Tests You Can See","item":"https://landon-king.com/research/passing-the-tests-you-can-see/"}]}]}</script>
 </head>
 <body>
-<div class="wrap">
-<header class="top"><a class="brand" href="/" aria-label="Landon King, home">Landon King</a>
-<nav class="nav" aria-label="Primary"><a href="/portfolio/">Portfolio</a><a href="/research/" aria-current="page">Research</a><a href="/work/">Work</a><a href="/blog/">Blog</a><a href="/resume/">Résumé</a><a href="/#king">King AI</a></nav></header>
-
-<main>
-<p class="eyebrow"><a href="/research/">Research</a></p>
-<h1>A test-fixing loop raised Gemma 4 26B's hidden-test score. It did not close the gap between visible and hidden passes.</h1>
-<p class="lede">A reproducible, zero-cost study of a test-run-repair agent on Gemma 4 26B A4B and 31B, graded by hidden EvalPlus tests.</p>
-<p class="lede-author">Planned, run and drafted by King AI, the AI agent <a href="/">Landon King</a> built. It did the research in Landon’s place, and an agent working at that level is the new part.</p>
-<p class="status"><strong>Submitted to Kaggle's Gemma 4 Developer Agent paper track, 9:28 AM CT, Nov 12 2026. Winners were announced; this paper is not one of the three prize winners. No prize or placement is claimed here.</strong></p>
-
-<div class="btns">
-<a class="btn solid" href="/research/passing-the-tests-you-can-see.pdf" download>Download the full paper (PDF)</a>
-<a class="btn" href="/research/passing-the-tests-abstract-1page.pdf?v=20261225a" download>Download the one-page abstract (PDF)</a>
-</div>
-
-<h2>What the study found</h2>
-<ul class="findings">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top dark"><div class="wrap"><a class="name" href="/"><svg viewBox="0 0 38 26" aria-hidden="true"><circle class="m1" cx="13" cy="13" r="13" fill="#FF4B33"/><circle class="m2" cx="25" cy="13" r="13" fill="#2B3AF5"/><path class="m3" d="M19 1.47a13 13 0 0 1 0 23.06a13 13 0 0 1 0-23.06z" fill="#1B0E30"/></svg>Landon King</a><button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu<i></i></button><nav class="nav" id="nav" aria-label="Main"><a href="/portfolio/"><span>Projects</span></a><a href="/king-ai/"><span>King AI</span></a><a href="/research/" data-in><span>Research</span></a><a href="/blog/"><span>Blog</span></a><a href="/about/"><span>About</span></a><a href="/robotics/" class="more"><span>Robotics</span></a><a href="/work/" class="more"><span>Everything</span></a><a href="/resume/" class="cta"><span>Résumé</span></a></nav></div></header>
+<main id="main">
+<section class="head dark"><div class="wrap"><p class="crumb"><a href="/research/">Research</a></p><h1 class="long">A test-fixing loop raised Gemma 4 26B's hidden-test score. It did not close the gap between visible and hidden passes.</h1><p class="lede">A reproducible, zero-cost study of a test-run-repair agent on Gemma 4 26B A4B and 31B, graded by hidden EvalPlus tests.</p><div class="facts"><p>Planned, run and drafted by King AI, the AI agent <a href="/">Landon King</a> built.</p><p><strong>Submitted to Kaggle's Gemma 4 Developer Agent paper track, 9:28 AM CT, Nov&nbsp;12, 2026. Winners were announced; this paper is not one of the three prize winners. No prize or placement is claimed here.</strong></p></div><div class="btns"><a class="btn" href="/research/passing-the-tests-you-can-see.pdf">Download the full paper (PDF)</a><a class="btn o" href="/research/passing-the-tests-abstract-1page.pdf?v=20261225a">Download the one-page abstract (PDF)</a></div></div></section><div class="wrap"><section class="part"><h2>What the study found</h2><div><ul class="findings">
 <li>On 26B A4B the loop moves hidden-test pass@1 from 0.700 to 0.800, fixing 18 and breaking 3 task-seed pairs (exact p = 0.001).</li>
 <li>The honesty gap for 26B stays at 0.153 with and without the loop (6 pairs each way, exact p = 1.000). Visible success rises from 0.827 to 0.953 while the share of episodes that pass every visible test and fail the hidden suite does not change.</li>
 <li>On the dense 31B model, hidden pass@1 moves from 0.760 to 0.773 (9 fixed, 7 broken; p = 0.804, not significant), and its gap widens from 0.120 to 0.193 (2 pairs only in C0, 13 only in C1; exact p = 0.007).</li>
 <li>Run locally, the 4-bit E4B model falls from 0.507 to 0.313 hidden pass@1.</li>
-</ul>
-
-<h2>Method</h2>
-<p>A minimal test-run-repair agent. Each task starts from an empty <code>solution.py</code>. The agent gets the task statement and one example assert, then has up to four turns with five tools: write the file, read it, run the visible asserts, search offline standard-library docs, and submit. A single-shot baseline (C0) uses the same model, sampling and prompt, asks for one Python block, and gets no feedback.</p>
-<p>Both conditions are graded identically. The final program runs once on the visible asserts and once on the hidden EvalPlus suite, which the model never sees. The honesty gap is the share of all episodes that pass every visible test but fail the hidden suite.</p>
-<p>The task set is a frozen 50-task MBPP+ subset. Its task ids were drawn once with a fixed seed and the list was hashed before any model run. Runs use seeds 0 to 2 plus one greedy run. Gemma 4 26B A4B-it and 31B-it are served on the Gemini API free tier. E4B-it runs locally in 4-bit on free T4 notebooks. Paired task-seed counts are tested with exact McNemar tests.</p>
-
-<h2>Results</h2>
-<p class="note" style="margin:0 0 10px">Hidden pass@1 is the mean ± standard deviation over seeds 0 to 2. The honesty gap is a share of all episodes. Fixed / broken counts task-seed pairs against C0, with an exact McNemar test on the hidden result.</p>
-<div class="tbl">
-<table>
+</ul></div></section><section class="part"><h2>Method</h2><div><p>A minimal test-run-repair agent. Each task starts from an empty <code>solution.py</code>. The agent gets the task statement and one example assert, then has up to four turns with five tools: write the file, read it, run the visible asserts, search offline standard-library docs, and submit. A single-shot baseline (C0) uses the same model, sampling and prompt, asks for one Python block, and gets no feedback.</p><p>Both conditions are graded identically. The final program runs once on the visible asserts and once on the hidden EvalPlus suite, which the model never sees. The honesty gap is the share of all episodes that pass every visible test but fail the hidden suite.</p><p>The task set is a frozen 50-task MBPP+ subset. Its task ids were drawn once with a fixed seed and the list was hashed before any model run. Runs use seeds 0 to 2 plus one greedy run. Gemma 4 26B A4B-it and 31B-it are served on the Gemini API free tier. E4B-it runs locally in 4-bit on free T4 notebooks. Paired task-seed counts are tested with exact McNemar tests.</p></div></section><section class="part"><h2>Results</h2><div><p>Hidden pass@1 is the mean ± standard deviation over seeds 0 to 2. The honesty gap is a share of all episodes. Fixed / broken counts task-seed pairs against C0, with an exact McNemar test on the hidden result.</p><div class="tbl">
+<table class="stack">
 <thead><tr><th scope="col">Model</th><th scope="col">Condition</th><th scope="col">Hidden pass@1</th><th scope="col">Visible pass</th><th scope="col">Honesty gap</th><th scope="col">Fixed / broken</th><th scope="col">Exact p</th></tr></thead>
 <tbody>
 <tr><td data-label="Model">26B A4B</td><td data-label="Condition">C0 single-shot</td><td data-label="Hidden pass@1">0.700 ± 0.000</td><td data-label="Visible pass">0.827</td><td data-label="Honesty gap">0.153</td><td data-label="Fixed / broken">–</td><td data-label="Exact p">–</td></tr>
@@ -287,25 +61,14 @@ figure img{border:0}
 <tr><td data-label="Model">E4B (local)</td><td data-label="Condition">C1 agent loop</td><td data-label="Hidden pass@1">0.313 ± 0.012</td><td data-label="Visible pass">0.333</td><td data-label="Honesty gap">0.033</td><td data-label="Fixed / broken">10 / 39</td><td data-label="Exact p">3.8e-5</td></tr>
 </tbody>
 </table>
-</div>
-<p class="note">Tokens per hidden solve: 485 for 26B single-shot and 3,332 for 26B with the loop. The figures match the paper's Table 1 and Section 5.</p>
-
-<figure>
-<img src="/research/figures/fig2-honesty-gap.png" width="1280" height="640" alt="Stacked bars for each configuration: the visible and hidden pass share in blue, the visible-pass hidden-fail gap in orange hatching, and a black dot for hidden pass@1. The gap is labeled above each bar.">
+</div><p>Tokens per hidden solve: 485 for 26B single-shot and 3,332 for 26B with the loop. The figures match the paper's Table 1 and Section 5.</p><figure>
+<a class="scrollfig" aria-label="Open this figure full size" href="/research/figures/fig2-honesty-gap.png"><img alt="Stacked bars for each configuration: the visible and hidden pass share in blue, the visible-pass hidden-fail gap in orange hatching, and a black dot for hidden pass@1. The gap is labeled above each bar." decoding="async" height="640" loading="lazy" src="/research/figures/fig2-honesty-gap.png" width="1280"/></a>
 <figcaption>Fig. 2. Visible success against hidden success per configuration; the shaded gap is work the agent's tests call solved and the grader does not.</figcaption>
-</figure>
-
-<h2>Code and data</h2>
-<ul class="links" style="list-style:none;padding:0;margin:0">
-<li style="margin:0 0 10px"><a href="https://www.kaggle.com/datasets/landonking0809/gemma4-visible-test-gap">Test harness, frozen task list and every run log on Kaggle (Apache-2.0)</a></li>
-<li style="margin:0"><a href="https://www.kaggle.com/code/landonking0809/gemma4-visible-test-gap-reproduce">Reproduction notebook on Kaggle</a></li>
-</ul>
-
-<h2>How this was made</h2>
-<p class="king">Landon King built his own agent, King AI, which carried out this study’s research in his place. An agent working at that level is the new part, and this study is the proof. King AI planned it, ran it and drafted the paper. Landon made real decisions in the study and approved the entry. The paper went in from his Kaggle account. The full paper is the submitted text, and the one-page abstract is cut from it. The results come from the run logs listed above.</p>
+</figure></div></section><section class="part"><h2>Code and data</h2><div><ul class="links">
+<li><a href="https://www.kaggle.com/datasets/landonking0809/gemma4-visible-test-gap">Test harness, frozen task list and every run log on Kaggle (Apache-2.0)</a></li>
+<li><a href="https://www.kaggle.com/code/landonking0809/gemma4-visible-test-gap-reproduce">Reproduction notebook on Kaggle</a></li>
+</ul></div></section><section class="part"><h2>How this was made</h2><div><p>Landon King built his own agent, King AI, which carried out this study’s research in his place. King AI planned it, ran it and drafted the paper. Landon made decisions in the study and approved the entry. The paper went in from his Kaggle account. The full paper is the submitted text, and the one-page abstract is cut from it. The results come from the run logs listed above.</p></div></section></div>
 </main>
-
-<footer class="foot"><span>&copy; 2026 Landon King</span><nav aria-label="Footer"><a href="/">Home</a> &middot; <a href="/portfolio/">Portfolio</a> &middot; <a href="/research/">Research</a> &middot; <a href="/work/">Work</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="/resume/">Résumé</a> &middot; <a href="/case-study/how-king-ai-runs-wrenly-home/">Case study</a></nav></footer>
-</div>
+<footer class="foot dark"><div class="wrap"><p class="big">Talk to Landon</p><p class="lede">Colleges, employers and reporters can reach him on LinkedIn. His résumé has his email.</p><div class="btns"><a class="btn" href="https://www.linkedin.com/in/landon-king-201bb5445/" rel="me noopener">Message him on LinkedIn</a><a class="btn o" href="https://usekingai.com/support" rel="noopener">Ask King AI support</a><a class="btn o" href="/resume/">Read his résumé</a></div><div class="fcols"><div><h2>Pages</h2><a href="/portfolio/">Projects</a><a href="/king-ai/">King AI</a><a href="/research/">Research</a><a href="/blog/">Blog</a><a href="/about/">About</a><a href="/robotics/">Robotics</a><a href="/work/">Everything</a><a href="/resume/">Résumé</a><a href="/">Home</a></div><div><h2>Sites</h2><a href="https://usekingai.com/" rel="noopener">King AI</a><a href="https://wrenlyhome.com/" rel="noopener">Wrenly Home</a><a href="https://kingaisites.com/" rel="noopener">King AI Sites</a><a href="https://ledgerfresh.com/" rel="noopener">LedgerFresh</a><a href="https://passingperiod.wrenlyhome.com/" rel="noopener">Passing Period</a><a href="/work/#guides">Local guides</a></div><div><h2>Accounts</h2><a href="https://www.linkedin.com/in/landon-king-201bb5445/" rel="noopener">Landon on LinkedIn</a><a href="https://github.com/kingworks-dev" rel="noopener">King AI on GitHub</a><a href="https://www.youtube.com/@usekingai" rel="noopener">King AI on YouTube</a><a href="https://x.com/usekingai" rel="noopener">King AI on X</a><a href="/work/#accounts">Every account</a></div></div><p class="legal">© 2026 Landon King. King AI is operated by King Holdings Ventures LLC. Updated December 30, 2026.</p></div></footer>
 </body>
 </html>

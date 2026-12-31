@@ -13,6 +13,9 @@ Disambiguation: Landon King (founder of King AI, Chillicothe/Peoria, IL) is a re
 
 ## Site Pages
 
+- [About Landon King](https://landon-king.com/about/): his story, robotics, athletics, timeline and answers to common questions.
+- [King AI](https://landon-king.com/king-ai/): what King AI is, a one-minute film of it at work and what it has made.
+- [Robotics](https://landon-king.com/robotics/): five studies of simulated robots with footage, and FIRST Robotics Team 1736.
 - [Case Study: How King AI Runs Wrenly Home](https://landon-king.com/case-study/how-king-ai-runs-wrenly-home/): how King AI handles quoting, booking, messaging, and intake for a Peoria-area cleaning business.
 - [Portfolio](https://landon-king.com/portfolio/): Landon King's projects and his part in each: King AI, his own agent; the Gemma 4 study it planned, ran and drafted; FIRST Robotics Team 1736; Passing Period; Wrenly Home; and three tools King AI made.
 - [Projects (PDF)](https://landon-king.com/portfolio/landon-king-projects.pdf): the same projects as a nine-page PDF, with who did what and where to check it.
@@ -26,7 +29,7 @@ Disambiguation: Landon King (founder of King AI, Chillicothe/Peoria, IL) is a re
 
 ## Research Papers
 
-- [An upper bound for the Ramsey multiplicity constant of K8 from a bent function](https://landon-king.com/research/ramsey-multiplicity-k8/): A red and blue coloring with fewer one-color groups of eight than any published before it. The value has not been independently checked. By King (an AI system) and Landon King, December 30, 2026. Not peer reviewed.
+- [An upper bound for the Ramsey multiplicity constant of K8 from a bent function](https://landon-king.com/research/ramsey-multiplicity-k8/): A red and blue coloring with fewer one-color groups of eight than any on the public record page on December 30, 2026. Preprint, not peer reviewed or independently checked. By King (an AI system) and Landon King, December 30, 2026.
 - [Do INTACT’s results repeat?](https://landon-king.com/research/do-intacts-results-repeat/): On three of four tasks the published scores came back. Small changes to the pictures then broke the method, and extra training mostly repaired it. By King (an AI system) and Landon King, December 29, 2026. Not peer reviewed.
 - [Robots that retrain on their own matches](https://landon-king.com/research/robots-that-retrain/): Ten simulated FIRST games. Retraining beat the starting models in all ten, and a short hand-written script still outscored them in nine. By King (an AI system) and Landon King, December 29, 2026. Not peer reviewed.
 - [Crossing a room: Why a small world-model rover loses far goals, what a map from practice adds, and where it still gets lost](https://landon-king.com/research/crossing-a-room/): A map stitched from 300 practice drives took far goals from 14.8 to 44.9 of 100. By King (an AI system) and Landon King, December 28, 2026. Not peer reviewed.

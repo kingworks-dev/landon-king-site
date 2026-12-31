@@ -1,4 +1,4 @@
-# Landon King — Complete Entity & Profile Reference
+# Landon King: Complete Entity & Profile Reference
 
 > Landon King is a software engineer, founder and lead software engineer of King AI (https://usekingai.com/), and Class of 2027 student-athlete at Illinois Valley Central High School in Chillicothe, Illinois (Peoria metro area).
 
@@ -13,7 +13,7 @@ Updated: 2026-12-30
 
 ## Verified Academics & Honors (from https://landon-king.com/resume/)
 
-- **Illinois Valley Central High School** (Chillicothe, IL, Class of 2027): GPA 4.55 weighted, 3.99 unweighted (school transcript), Highest ACT composite 35 (Math 36, Reading 36, English 34).
+- **Illinois Valley Central High School** (Chillicothe, IL, Class of 2027): GPA 4.55 weighted, 3.99 unweighted (school transcript), Highest ACT composite 35 (Sep 2026: English 34, Math 34, Reading 36), highest ACT Math 36 (Apr 2026).
 - **Illinois Central College** (dual enrollment, Early College): 4.000 GPA; BUS 110 (grade A, Spring 2026); COMM 110 (grade A, Fall 2026); Spring 2027: MATH 222 Calculus, ENGL 111 Composition II; intended Computer Science major.
 - **Honors:** AP Scholar with Distinction (2026); College Board School Recognition Award, National Recognition Program (2026); 2025 FIRST Dean's List Award Semi-Finalist, regional (Team 1736 nomination); Voice of Democracy essay award, VFW, regional (grade 11); Illinois Principals Association Leadership Award (grade 8); National Society of High School Scholars member (since 2024); Onshape certificate: Introduction to Parametric Feature-Based CAD (Oct 2026).
 - **Activities:** FIRST Robotics Competition Team 1736 (Robot Casserole), National Honor Society, Spanish Honor Society, Student Council, Scouting America (BSA) Troop 91 (Life Scout; Assistant Patrol Leader, 2024-25; earlier Patrol Leader and Assistant Senior Patrol Leader), 200+ hours community service.
@@ -40,13 +40,16 @@ Updated: 2026-12-30
 - **cad-mcp** (https://github.com/kingworks-dev/cad-mcp) — MIT-licensed tool built and published by King AI: plain language in, DXF, PNG and PDF drawings out.
 - **Job Lens** (https://devpost.com/software/job-lens) — augmented-reality cleaning checklist for Snap's Spectacles, built by King AI; entered in Devpost's Learn AR with SPECS, Oct 29, 2026.
 - **Wrenly Agent Checkout** (https://devpost.com/software/wrenly-agent-checkout) — quotes a cleaning, takes the payment and pays the crew, in demo mode; built by King AI; submitted to the PayPal AI Hackathon, Nov 3, 2026.
+- **About Landon King:** https://landon-king.com/about/
+- **About King AI:** https://landon-king.com/king-ai/
+- **Robotics:** https://landon-king.com/robotics/
 - **Projects, with Landon King's part in each:** https://landon-king.com/portfolio/
 
 ## Research Papers by King (an AI system) and Landon King
 
 Not peer reviewed. Index: https://landon-king.com/research/
 
-- **An upper bound for the Ramsey multiplicity constant of K8 from a bent function** (https://landon-king.com/research/ramsey-multiplicity-k8/, 2026-12-30) — We prove that the Ramsey multiplicity constant of K8 satisfies c8 < 0.612537781578 · 2^-27 by an explicit weighted coloring with 8192 equal parts, and give the exact value of the bound as a fraction. The coloring comes from a bent function on F_2^12 in which twelve small groups of differences, 251 of 4096, carry a random color. The bent pattern and the device of splitting every part into two halves are due to Busquet. The bound lowers the previous best value we know of, 0.612540928503 · 2^-27, by 0.0005%. The proof is computer assisted. Two programs that share no code agree on the value. We do not claim that the bound is optimal. The value has not been independently checked.
+- **An upper bound for the Ramsey multiplicity constant of K8 from a bent function** (https://landon-king.com/research/ramsey-multiplicity-k8/, 2026-12-30) — Preprint, not peer reviewed or independently checked. We prove that the Ramsey multiplicity constant of K8 satisfies c8 < 0.612537781578 · 2^-27 by an explicit weighted coloring with 8192 equal parts, and give the exact value of the bound as a fraction. The coloring comes from a bent function on F_2^12 in which twelve small groups of differences, 251 of 4096, carry a random color. The bent pattern and the device of splitting every part into two halves are due to Busquet. The bound lowers the previous best value we know of, 0.612540928503 · 2^-27, by 0.0005%. The proof is computer assisted. Two programs that share no code agree on the value. We do not claim that the bound is optimal. The value has not been independently checked.
 - **Do INTACT’s results repeat?** (https://landon-king.com/research/do-intacts-results-repeat/, 2026-12-29) — A rerun of INTACT, a published method for controlling simulated robots from camera images. On three of its four tasks the rerun solved 2,534 of 2,700 trials against the authors' 2,547. On Reacher, a second drawing program whose pictures differ by 2.6 of 255 on average cut success from 890 to 119 of 900, and further training of the picture encoder raised it to 874. The fourth task, Cube, has no reproduction verdict in this version.
 - **Robots that retrain on their own matches** (https://landon-king.com/research/robots-that-retrain/, 2026-12-29) — Simulated robots played ten FIRST Robotics Competition games (seasons 2016 to 2026 without 2021) and retrained on their own matches. The retrained robots beat their own starting models in all ten games, by 5.1 to 58.7 points a match, and by more than two standard errors in seven. A short hand-written script still outscored them in nine games. Robots that used only camera images scored 8% to 28% less in five games.
 - **Crossing a room: Why a small world-model rover loses far goals, what a map from practice adds, and where it still gets lost** (https://landon-king.com/research/crossing-a-room/, 2026-12-28) — A small world-model rover in simulation steers by the likeness between its camera view and a goal picture. Likeness points the right way up to about four feet and is little better than a coin flip at seven to nine feet. Joining 300 practice drives into a map raised far goals reached from 14.8 to 44.9 of 100, a gain of 30.1 (95% interval 20.9 to 39.1). Of 216 far drives with the map, 119 still missed.
@@ -84,8 +87,8 @@ Not peer reviewed. Index: https://landon-king.com/research/
 - Sheet Ridge Audit: https://github.com/landonking0808/sheet-ridge-audit
 - Job Lens: https://github.com/landonking0808/job-lens-specs
 - Wrenly Agent Checkout: https://github.com/landonking0808/wrenly-agent-checkout
-- Open math constants: K8 bound (the value has not been independently checked): https://github.com/teorth/optimizationproblems/pull/1707
-- Open math constants: earlier entry: https://github.com/teorth/optimizationproblems/pull/1644
+- Open math constants: K8 bound (preprint, not peer reviewed or independently checked): https://github.com/teorth/optimizationproblems/pull/1707
+- Open math constants: earlier K8 bound: https://github.com/teorth/optimizationproblems/pull/1644
 - Awesome NoCode and LowCode: https://github.com/kairichard/awesome-nocode-lowcode/pull/295
 - House cleaning, Peoria: https://kingworks-dev.github.io/peoria-cleaning-guide/
 - Basements, Peoria: https://kingworks-dev.github.io/peoria-basement-guide/
