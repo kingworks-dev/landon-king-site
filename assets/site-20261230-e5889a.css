@@ -12,11 +12,11 @@
 .white{--bg:#fff}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:24px}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.55 Archivo,"Archivo Fallback",Arial,sans-serif;font-kerning:normal;overflow-wrap:break-word}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.55 Archivo,"Archivo Fallback",Arial,sans-serif;font-kerning:normal;text-rendering:geometricPrecision;word-spacing:.05em;overflow-wrap:break-word}
 .paper,.blue,.red,.dark,.sky,.white{background:var(--bg);color:var(--fg)}
 .wrap{max-width:1560px;margin-inline:auto;padding-inline:var(--g)}
 .sec{padding-block:var(--pad)}
-h1,h2,h3{margin:0;font-stretch:125%;font-weight:800;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
+h1,h2,h3{margin:0;font-stretch:125%;font-weight:800;letter-spacing:-.03em;word-spacing:.05em;line-height:.98;text-wrap:balance}
 h1{font-size:clamp(38px,5.6vw,88px)}
 h2{font-size:clamp(34px,4.7vw,74px)}
 h3{font-size:clamp(22px,1.9vw,30px);line-height:1.08;letter-spacing:-.025em}
@@ -101,7 +101,7 @@ html:not(.js) .ctl,html:not(.js) .jsonly{display:none}
 .hero h1{font-size:min(20.8vw,170px);white-space:normal;line-height:.84}
 .intro .lede{font-size:clamp(19px,5.2vw,28px)}
 .intro .btns{margin-top:14px;gap:4px;flex-direction:column;align-items:flex-start}
-.face figcaption{font-size:14px}
+.face figcaption{font-size:15px}
 .game{grid-column:1/-1;margin-top:6px}
 .net{max-width:440px}
 }
@@ -315,7 +315,7 @@ p.after{max-width:62ch;padding-top:22px}
 .count{font-size:clamp(56px,5vw,80px)}
 .gtext #say{min-height:2.8em}
 .sizes{display:inline-flex;flex-wrap:wrap;gap:8px;align-items:center}.sizes[hidden]{display:none}
-.state{font-size:clamp(27px,3.7vw,60px);line-height:1.1;font-weight:700;letter-spacing:-.035em;max-width:none;margin:clamp(24px,2.6vw,40px) 0 0;text-wrap:pretty}
+.state{font-size:clamp(27px,3.7vw,60px);line-height:1.12;font-weight:700;letter-spacing:-.015em;max-width:none;margin:clamp(24px,2.6vw,40px) 0 0;text-wrap:pretty}
 .state.lead{max-width:24ch;margin-top:clamp(56px,7vw,112px)}
 .state.lead+.huge{margin-top:clamp(24px,2.6vw,40px)}
 .state2{margin-top:clamp(28px,3vw,52px)}
@@ -373,7 +373,7 @@ p.after{max-width:62ch;padding-top:22px}
 .pair .t{display:block;margin:18px 0 6px;font-size:clamp(24px,2.7vw,42px);line-height:1;font-weight:800;font-stretch:125%;letter-spacing:-.04em}
 .pair .d{display:block;font-size:18px;line-height:1.4;max-width:44ch}.pair .arr{display:none}
 .pair a:hover .t{color:var(--blue-t)}
-@media(min-width:861px){.intro{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;padding-top:62px}.intro .lede{font-size:clamp(26px,2.6vw,42px);line-height:1.1;letter-spacing:-.03em;font-weight:700}}
+@media(min-width:861px){.intro{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;padding-top:62px}.intro .lede{font-size:clamp(26px,2.6vw,42px);line-height:1.12;letter-spacing:-.012em;font-weight:700}}
 @media(max-width:860px){.pair{grid-template-columns:minmax(0,1fr)}}
 .curtain .plate{top:0;bottom:auto;padding-top:clamp(24px,2.6vw,40px)}
 @media(max-width:860px){.curtain .pane img{object-position:58% 50%}}
@@ -383,3 +383,5 @@ p.after{max-width:62ch;padding-top:22px}
 @media(min-width:861px){.wideh{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
 @media(max-width:640px){.head h1.long{font-size:31px}
 .scrollfig{display:block;overflow-x:auto}.scrollfig img,.lead-fig:not(.sq) .zoom img{width:680px;max-width:none}.lead-fig:not(.sq) .zoom{overflow-x:auto}}
+.hero h1,.m15,.huge{word-spacing:0}
+pre,code{word-spacing:0}
