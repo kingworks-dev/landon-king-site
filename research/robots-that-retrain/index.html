@@ -1,328 +1,73 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#FFFFFF" name="theme-color"/>
+<link href="/assets/mark-v2.svg" rel="icon" type="image/svg+xml"/>
+<link href="/assets/icon-96-v2.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="/assets/icon-180-v2.png" rel="apple-touch-icon"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<link as="font" crossorigin="" href="/assets/fonts/mona-v2.woff2" rel="preload" type="font/woff2"/>
+<link href="/assets/site.9d7f78a7.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add('js')</script>
+<script defer="" src="/assets/site.eeec1e1b.js"></script>
 <title>Robots That Retrain on Their Own Matches | Landon King</title>
-<meta name="description" content="Simulated robots in ten FIRST robotics games retrained on their own matches and beat their starting models. A short script still won nine. Not peer reviewed.">
-<meta name="author" content="King (an AI system) and Landon King">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#f3f0e8">
-<meta name="color-scheme" content="light dark">
-<link rel="canonical" href="https://landon-king.com/research/robots-that-retrain/">
-<link rel="icon" href="/assets/favicon.png" type="image/png" sizes="96x96">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/instrument-sans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/pages.css?v=20261230n">
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="Landon King">
-<meta property="og:locale" content="en_US">
-<meta property="og:title" content="Robots that retrain on their own matches">
-<meta property="og:description" content="Simulated robots in ten FIRST robotics games retrained on their own matches and beat their starting models. A short script still won nine. Not peer reviewed.">
-<meta property="og:url" content="https://landon-king.com/research/robots-that-retrain/">
-<meta property="og:image" content="https://landon-king.com/assets/social/robots-that-retrain.jpg">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A chart of ten robot games. For each game two marks show how far the starting models and the final models score below or above a hand-written script. The final models are closer to the script in every game and ahead of it only in 2017.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Robots that retrain on their own matches">
-<meta name="twitter:description" content="Simulated robots in ten FIRST robotics games retrained on their own matches and beat their starting models. A short script still won nine. Not peer reviewed.">
-<meta name="twitter:image" content="https://landon-king.com/assets/social/robots-that-retrain.jpg">
-<meta name="twitter:image:alt" content="A chart of ten robot games. For each game two marks show how far the starting models and the final models score below or above a hand-written script. The final models are closer to the script in every game and ahead of it only in 2017.">
-<meta name="citation_title" content="Robots that retrain on their own matches">
-<meta name="citation_author" content="King (an AI system)">
-<meta name="citation_author" content="Landon King">
-<meta name="citation_publication_date" content="2026/12/29">
-<meta name="citation_language" content="en">
-<meta name="citation_abstract_html_url" content="https://landon-king.com/research/robots-that-retrain/">
-<meta name="citation_pdf_url" content="https://landon-king.com/research/robots-that-retrain/robots-that-retrain.pdf?v=f47f97ea">
-<meta name="citation_public_url" content="https://landon-king.com/research/robots-that-retrain/">
-<script type="application/ld+json">{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "ScholarlyArticle",
-   "@id": "https://landon-king.com/research/robots-that-retrain/#paper",
-   "headline": "Robots that retrain on their own matches",
-   "name": "Robots that retrain on their own matches",
-   "description": "Simulated robots in ten FIRST robotics games retrained on their own matches and beat their starting models. A short script still won nine. Not peer reviewed.",
-   "abstract": "Simulated robots played ten FIRST Robotics Competition games (seasons 2016 to 2026 without 2021) and retrained on their own matches. The retrained robots beat their own starting models in all ten games, by 5.1 to 58.7 points a match, and by more than two standard errors in seven. A short hand-written script still outscored them in nine games. Robots that used only camera images scored 8% to 28% less in five games.",
-   "author": [
-    {
-     "@id": "https://usekingai.com/#organization"
-    },
-    {
-     "@id": "https://landon-king.com/#person"
-    }
-   ],
-   "publisher": {
-    "@id": "https://landon-king.com/#person"
-   },
-   "url": "https://landon-king.com/research/robots-that-retrain/",
-   "mainEntityOfPage": "https://landon-king.com/research/robots-that-retrain/",
-   "inLanguage": "en",
-   "isAccessibleForFree": true,
-   "creativeWorkStatus": "Preprint, not peer reviewed",
-   "keywords": [
-    "reinforcement learning",
-    "self-improvement",
-    "FIRST Robotics Competition",
-    "simulation"
-   ],
-   "pagination": "1-18",
-   "encoding": {
-    "@type": "MediaObject",
-    "name": "Full paper (PDF)",
-    "encodingFormat": "application/pdf",
-    "contentUrl": "https://landon-king.com/research/robots-that-retrain/robots-that-retrain.pdf?v=f47f97ea"
-   },
-   "isPartOf": {
-    "@id": "https://landon-king.com/#website"
-   },
-   "image": "https://landon-king.com/assets/social/robots-that-retrain.jpg",
-   "datePublished": "2026-12-29",
-   "dateModified": "2026-12-30"
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Landon King",
-     "item": "https://landon-king.com/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Research",
-     "item": "https://landon-king.com/research/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "Robots that retrain on their own matches",
-     "item": "https://landon-king.com/research/robots-that-retrain/"
-    }
-   ]
-  },
-  {
-   "@type": "WebSite",
-   "@id": "https://landon-king.com/#website",
-   "url": "https://landon-king.com/",
-   "name": "Landon King",
-   "publisher": {
-    "@id": "https://landon-king.com/#person"
-   }
-  },
-  {
-   "@type": "Person",
-   "@id": "https://landon-king.com/#person",
-   "name": "Landon King",
-   "givenName": "Landon",
-   "familyName": "King",
-   "url": "https://landon-king.com/",
-   "jobTitle": "Founder and Lead Software Engineer",
-   "description": "Landon King is the founder and lead software engineer of King AI (usekingai.com), an autonomous AI agent platform operated by King Holdings Ventures LLC in Chillicothe and Peoria, Illinois. He also runs Wrenly Home (wrenlyhome.com) and is a Class of 2027 student-athlete in soccer and track & field at Illinois Valley Central High School.",
-   "disambiguatingDescription": "Real-world software engineer, founder of King AI (usekingai.com) and Wrenly Home (wrenlyhome.com), and Illinois Valley Central High School Class of 2027 student-athlete in Chillicothe, Illinois. Not the fictional character Landon King from Rina Kent's Legacy of Gods / God of Ruin books, and not the CEO of LuxeBuild Media in Chicago.",
-   "homeLocation": {
-    "@type": "Place",
-    "name": "Chillicothe, Illinois, US",
-    "address": {
-     "@type": "PostalAddress",
-     "addressLocality": "Chillicothe",
-     "addressRegion": "IL",
-     "postalCode": "61523",
-     "addressCountry": "US"
-    }
-   },
-   "affiliation": {
-    "@type": "HighSchool",
-    "name": "Illinois Valley Central High School",
-    "address": {
-     "@type": "PostalAddress",
-     "addressLocality": "Chillicothe",
-     "addressRegion": "IL",
-     "addressCountry": "US"
-    }
-   },
-   "knowsAbout": [
-    "Artificial Intelligence",
-    "Autonomous AI Agents",
-    "Software Engineering",
-    "Computer-Use Agents",
-    "Small Business Automation",
-    "Track and Field",
-    "Soccer"
-   ],
-   "image": {
-    "@type": "ImageObject",
-    "contentUrl": "https://landon-king.com/assets/landon-king-headshot-2026.jpg",
-    "url": "https://landon-king.com/assets/landon-king-headshot-2026.jpg",
-    "width": 1200,
-    "height": 1200,
-    "caption": "Landon King, founder of King AI",
-    "creator": {
-     "@type": "Organization",
-     "name": "Jenna Kathleen Portraits",
-     "url": "https://jennakathleenportraits.com/"
-    },
-    "creditText": "Jenna Kathleen Portraits"
-   },
-   "worksFor": {
-    "@id": "https://usekingai.com/#organization"
-   },
-   "sameAs": [
-    "https://www.linkedin.com/in/landon-king-201bb5445/",
-    "https://github.com/landonking-gif",
-    "https://www.crunchbase.com/person/landon-king-2e59",
-    "https://www.ncsasports.org/mens-soccer-recruiting/illinois/chillicothe/illinois-valley-central-high-school/landon-king49",
-    "https://www.maxpreps.com/il/chillicothe/illinois-valley-central-grey-ghosts/athletes/landon-king/bio/?careerid=v815tguufg6m6",
-    "https://www.athletic.net/athlete/24600628/track-and-field/all",
-    "https://il.milesplit.com/athletes/15881761-landon-king",
-    "https://www.instagram.com/landon.king27/",
-    "https://www.facebook.com/profile.php?id=61593954653356",
-    "https://www.tiktok.com/@landonk9541",
-    "https://www.snapchat.com/add/landonk9541",
-    "https://www.kaggle.com/landonking0809",
-    "https://medium.com/@landonking",
-    "https://hashnode.com/@landon-king",
-    "https://www.producthunt.com/@landon_king2",
-    "https://landonking1.gumroad.com/",
-    "https://fan.hudl.com/usa/il/chillicothe/organization/17843/illinois-valley-cent-high-school/team/675025/boys-varsity-soccer/roster"
-   ]
-  },
-  {
-   "@type": "Organization",
-   "@id": "https://usekingai.com/#organization",
-   "name": "King AI",
-   "alternateName": "usekingai.com",
-   "legalName": "KING HOLDINGS VENTURES LLC",
-   "url": "https://usekingai.com/",
-   "logo": "https://usekingai.com/icons/icon-512.png",
-   "disambiguatingDescription": "King AI (usekingai.com) is an autonomous AI agent and AI-staffed services firm by Landon King in Illinois, not Kling AI (Kuaishou's video generation platform).",
-   "founder": {
-    "@id": "https://landon-king.com/#person"
-   },
-   "sameAs": [
-    "https://www.tiktok.com/@usekingai",
-    "https://x.com/usekingai",
-    "https://www.threads.com/@usekingai",
-    "https://www.youtube.com/@usekingai",
-    "https://medium.com/@hello_83279",
-    "https://dev.to/usekingai",
-    "https://hashnode.com/@usekingai",
-    "https://github.com/kingworks-dev",
-    "https://huggingface.co/usekingai",
-    "https://devpost.com/usekingai",
-    "https://www.crunchbase.com/organization/king-ai-3975",
-    "https://wellfound.com/company/king-ai",
-    "https://www.f6s.com/company/king-ai1",
-    "https://www.startupblink.com/startup/king-ai",
-    "https://sourceforge.net/software/product/King-AI/",
-    "https://www.goodfirms.co/software/king-ai",
-    "https://peerpush.com/p/king-ai",
-    "https://www.behance.net/kingai2",
-    "https://about.me/usekingai",
-    "https://kingaikits.gumroad.com/",
-    "https://kingaikits.itch.io/",
-    "https://open-vsx.org/namespace/kingaikits",
-    "https://addons.mozilla.org/en-US/firefox/user/20344116/",
-    "https://addons.thunderbird.net/en-US/thunderbird/addon/quick-snippets/"
-   ]
-  }
- ]
-}</script>
-<style>
-.wrap>.top,.wrap>.foot{padding-left:0;padding-right:0}
-.status{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:16px 0;margin:28px 0 0;max-width:46em;font-size:16px;color:var(--ink-2)}
-.status strong{color:var(--ink);font-weight:600}
-.lede-author{font-size:15px;color:var(--ink-2);margin:0 0 6px}
-h2{margin-top:72px}
-.findings{list-style:none;padding:0;margin:0;max-width:46em}
-.findings li{padding:14px 0 14px 28px;border-bottom:1px solid var(--line);position:relative}
-.findings li::before{content:"";position:absolute;left:0;top:23px;width:12px;border-top:2px solid var(--gold)}
-.tbl{margin:12px 0 0}
-.tbl table{max-width:none;font-size:15px}
-.tbl th{border-bottom:1px solid var(--ink)}
-.tbl td,.tbl th{padding:12px 16px 12px 0}
-.tbl td:nth-child(n+3){font-variant-numeric:tabular-nums}
-.tbl caption{text-align:left;font-size:14px;color:var(--ink-2);padding-bottom:10px;caption-side:top;max-width:46em}
-.note{font-size:14px;color:var(--ink-2);max-width:46em;margin:12px 0 0}
-figure img{border:0}
-.btns .btn{min-width:0}
-.links a{text-decoration-thickness:1px}
-.king{max-width:46em}
-@media (max-width:640px){
-  h1{font-size:clamp(34px,10vw,44px);max-width:none}
-  h2{margin-top:56px}
-  .tbl table,.tbl thead,.tbl tbody,.tbl tr,.tbl th,.tbl td{display:block;width:100%}
-  .tbl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-  .tbl tbody tr{border-bottom:1px solid var(--line);padding:12px 0}
-  .tbl td{border:0;padding:3px 0;display:flex;justify-content:space-between;gap:16px;font-size:15px}
-  .tbl td::before{content:attr(data-label);color:var(--ink-2);font-size:14px}
-  .tbl td:first-child{font-weight:600;font-size:16px;padding-bottom:6px}
-  .tbl td:first-child::before{content:none}
-  .btns{flex-direction:column;align-items:stretch}
-  .btns .btn{justify-content:center}
-}
-.crumb{font-size:14px;color:var(--ink-2);margin:40px 0 0}.crumb a{display:inline-block;padding:10px 0}
-.crumb+h1,.crumb+.eyebrow{margin-top:14px}
-h1{text-wrap:balance}
-.hp{font-size:clamp(34px,5.4vw,60px);line-height:1.05;max-width:20ch}
-.ptitle{font-size:16px;max-width:46em;margin:0 0 6px}
-.abs{border-left:0;font-size:16px;color:var(--ink-2)}
-.plist{list-style:none;margin:20px 0 0;padding:0;border-top:1px solid var(--ink)}
-.plist li{max-width:none;border-bottom:1px solid var(--line);padding:26px 0;display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr);gap:8px 48px}
-.plist h3{margin:0 0 8px;font-size:clamp(21px,2.2vw,26px);line-height:1.2;max-width:30em}
-.plist h3 a{text-decoration:none}.plist h3 a:hover{text-decoration:underline;text-decoration-thickness:1px}
-.plist p{margin:0}.plist .meta{margin:4px 0 0}
-.plist .go{margin-top:6px;display:flex;flex-wrap:wrap;gap:0 24px;font-size:15px}.plist .go a{padding:10px 0}
-.wl{list-style:none;margin:20px 0 0;padding:0;border-top:1px solid var(--ink)}
-.wl li{max-width:none;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:2px 48px;padding:14px 0}
-.wl li>a{font-weight:600}.wl span{color:var(--ink-2)}
-.ac{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 28px;border-top:1px solid var(--ink)}
-.ac li{border-bottom:1px solid var(--line)}.ac a{display:block;padding:12px 0;text-decoration:none}.ac a:hover{text-decoration:underline}
-.jump{display:flex;flex-wrap:wrap;gap:0 22px;font-size:15px;margin:0}.jump a{padding:10px 0}
-.post p,.post li{font-size:18px;line-height:1.65}.post h2{font-size:clamp(24px,2.6vw,31px);margin-top:48px}.post .lede{font-size:clamp(19px,2vw,22px)}.post figcaption{font-size:14px;line-height:1.5}
-.figp img{width:100%;border:1px solid var(--line);background:#fff}.figp.sq{max-width:620px}
-@media (max-width:640px){.plist li,.wl li{grid-template-columns:1fr}.hp{font-size:clamp(32px,9vw,42px)}.post p,.post li{font-size:17px}}
-</style>
-</head>
-<body>
-<div class="wrap">
-<header class="top"><a class="brand" href="/" aria-label="Landon King, home">Landon King</a>
-<nav class="nav" aria-label="Primary"><a href="/portfolio/">Portfolio</a><a href="/research/" aria-current="page">Research</a><a href="/work/">Work</a><a href="/blog/">Blog</a><a href="/resume/">Résumé</a><a href="/#king">King AI</a></nav></header>
+<meta content="Simulated robots in ten FIRST robotics games retrained on their own matches and beat their starting models. A short script still won nine. Not peer reviewed." name="description"/>
+<meta content="Landon King" name="author"/>
+<meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots"/>
+<link href="https://landon-king.com/research/robots-that-retrain/" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Landon King" property="og:site_name"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="Robots That Retrain on Their Own Matches | Landon King" property="og:title"/>
+<meta content="Simulated robots in ten FIRST robotics games retrained on their own matches and beat their starting models. A short script still won nine. Not peer reviewed." property="og:description"/>
+<meta content="https://landon-king.com/research/robots-that-retrain/" property="og:url"/>
+<meta content="https://landon-king.com/assets/og/retrain-v2.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Robots that retrain between matches: the title over a still of the scale model, the small red robot with blue bumpers on its wooden field." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Robots That Retrain on Their Own Matches | Landon King" name="twitter:title"/>
+<meta content="Simulated robots in ten FIRST robotics games retrained on their own matches and beat their starting models. A short script still won nine. Not peer reviewed." name="twitter:description"/>
+<meta content="https://landon-king.com/assets/og/retrain-v2.jpg" name="twitter:image"/>
+<meta content="Robots that retrain on their own matches" name="citation_title"/>
+<meta content="King (an AI system)" name="citation_author"/>
+<meta content="Landon King" name="citation_author"/>
+<meta content="2026/12/29" name="citation_publication_date"/>
+<meta content="en" name="citation_language"/>
+<meta content="https://landon-king.com/research/robots-that-retrain/" name="citation_abstract_html_url"/>
+<meta content="https://landon-king.com/research/robots-that-retrain/robots-that-retrain.pdf?v=f47f97ea" name="citation_pdf_url"/>
+<meta content="https://landon-king.com/research/robots-that-retrain/" name="citation_public_url"/>
 
-<main>
-<p class="crumb"><a href="/research/">Research</a> &middot; Robot learning</p>
-<h1 class="hp">Robots that retrain on their own matches</h1>
-<p class="lede">Simulated robots played ten FIRST Robotics Competition games, from the 2016 to 2026 seasons without 2021, and trained again on the matches they had just played.</p>
-<p class="ptitle"><cite>Robots that retrain on their own matches</cite></p>
-<p class="lede-author">By King (an AI system) and <a href="/">Landon King</a> &middot; December 29, 2026 &middot; 18 pages</p>
-<p class="status"><strong>Preprint. Not peer reviewed.</strong> All matches are simulated and were never compared with real ones.</p>
-<div class="btns"><a class="btn solid" href="/research/robots-that-retrain/robots-that-retrain.pdf?v=f47f97ea">Read the paper (PDF)</a></div>
-<figure class="figp"><img src="/research/figures/robot-games.webp?v=d4f036" width="1429" height="668" alt="A chart of ten robot games. For each game two marks show how far the starting models and the final models score below or above a hand-written script. The final models are closer to the script in every game and ahead of it only in 2017." decoding="async"><figcaption>Starting and final models in ten games against the script, in percent of the script’s points. The 2017 matches had a line-up fault.</figcaption></figure>
-<h2>What it found</h2>
-<ul class="findings">
+<meta content="Robots that retrain between matches: the title over a still of the scale model, the small red robot with blue bumpers on its wooden field." name="twitter:image:alt"/><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://landon-king.com/research/robots-that-retrain/#webpage","url":"https://landon-king.com/research/robots-that-retrain/","name":"Robots That Retrain on Their Own Matches | Landon King","description":"Simulated robots in ten FIRST robotics games retrained on their own matches and beat their starting models. A short script still won nine. Not peer reviewed.","inLanguage":"en-US","isPartOf":{"@id":"https://landon-king.com/#website"},"mainEntity":{"@id":"https://landon-king.com/research/robots-that-retrain/#paper"},"breadcrumb":{"@id":"https://landon-king.com/research/robots-that-retrain/#breadcrumb"},"dateModified":"2026-12-31"},{"@type":"ScholarlyArticle","@id":"https://landon-king.com/research/robots-that-retrain/#paper","headline":"Robots that retrain on their own matches","name":"Robots that retrain on their own matches","description":"Simulated robots in ten FIRST robotics games retrained on their own matches and beat their starting models. A short script still won nine. Not peer reviewed.","abstract":"Simulated robots played ten FIRST Robotics Competition games (seasons 2016 to 2026 without 2021) and retrained on their own matches. The retrained robots beat their own starting models in all ten games, by 5.1 to 58.7 points a match, and by more than two standard errors in seven. A short hand-written script still outscored them in nine games. Robots that used only camera images scored 8% to 28% less in five games.","author":[{"@id":"https://usekingai.com/#organization"},{"@id":"https://landon-king.com/#person"}],"publisher":{"@id":"https://landon-king.com/#person"},"url":"https://landon-king.com/research/robots-that-retrain/","mainEntityOfPage":{"@id":"https://landon-king.com/research/robots-that-retrain/#webpage"},"inLanguage":"en","isAccessibleForFree":true,"creativeWorkStatus":"Preprint, not peer reviewed","keywords":["reinforcement learning","self-improvement","FIRST Robotics Competition","simulation"],"pagination":"1-18","encoding":{"@type":"MediaObject","name":"Full paper (PDF)","encodingFormat":"application/pdf","contentUrl":"https://landon-king.com/research/robots-that-retrain/robots-that-retrain.pdf?v=f47f97ea"},"isPartOf":{"@id":"https://landon-king.com/#website"},"image":"https://landon-king.com/assets/og/retrain-v2.jpg","datePublished":"2026-12-29","dateModified":"2026-12-31"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Landon King","item":"https://landon-king.com/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://landon-king.com/research/"},{"@type":"ListItem","position":3,"name":"Robots that retrain on their own matches","item":"https://landon-king.com/research/robots-that-retrain/"}],"@id":"https://landon-king.com/research/robots-that-retrain/#breadcrumb"},{"@type":"WebSite","@id":"https://landon-king.com/#website","url":"https://landon-king.com/","name":"Landon King","description":"Personal site of Landon King, founder of King AI.","inLanguage":"en-US","publisher":{"@id":"https://landon-king.com/#person"}},{"@type":"Person","@id":"https://landon-king.com/#person","name":"Landon King","givenName":"Landon","familyName":"King","url":"https://landon-king.com/","jobTitle":"Founder and Lead Software Engineer","description":"Landon King is the founder and lead software engineer of King AI (usekingai.com), an autonomous AI agent platform operated by King Holdings Ventures LLC in Chillicothe and Peoria, Illinois. He also runs Wrenly Home (wrenlyhome.com) and is a Class of 2027 student-athlete in soccer and track & field at Illinois Valley Central High School.","disambiguatingDescription":"Real-world software engineer, founder of King AI (usekingai.com) and Wrenly Home (wrenlyhome.com), and Illinois Valley Central High School Class of 2027 student-athlete in Chillicothe, Illinois. Not the fictional character Landon King from Rina Kent's Legacy of Gods / God of Ruin books, and not the media executive in Chicago.","homeLocation":{"@type":"Place","name":"Chillicothe, Illinois, US","address":{"@type":"PostalAddress","addressLocality":"Chillicothe","addressRegion":"IL","addressCountry":"US"}},"affiliation":{"@type":"HighSchool","name":"Illinois Valley Central High School","address":{"@type":"PostalAddress","addressLocality":"Chillicothe","addressRegion":"IL","addressCountry":"US"}},"knowsAbout":["Artificial Intelligence","Autonomous AI Agents","Software Engineering","Computer-Use Agents","Small Business Automation","Track and Field","Soccer"],"image":{"@type":"ImageObject","contentUrl":"https://landon-king.com/assets/landon-king-headshot-2026.jpg","url":"https://landon-king.com/assets/landon-king-headshot-2026.jpg","width":1200,"height":1200,"caption":"Landon King, founder of King AI","creator":{"@type":"Organization","name":"Jenna Kathleen Portraits","url":"https://jennakathleenportraits.com/"},"creditText":"Jenna Kathleen Portraits"},"worksFor":{"@id":"https://usekingai.com/#organization"},"sameAs":["https://www.linkedin.com/in/landon-king-201bb5445/","https://github.com/landonking-gif","https://www.crunchbase.com/person/landon-king-2e59","https://www.ncsasports.org/mens-soccer-recruiting/illinois/chillicothe/illinois-valley-central-high-school/landon-king49","https://www.maxpreps.com/il/chillicothe/illinois-valley-central-grey-ghosts/athletes/landon-king/bio/?careerid=v815tguufg6m6","https://www.athletic.net/athlete/24600628/track-and-field/all","https://il.milesplit.com/athletes/15881761-landon-king","https://www.instagram.com/landon.king27/","https://www.facebook.com/profile.php?id=61593954653356","https://www.tiktok.com/@landonk9541","https://www.snapchat.com/add/landonk9541","https://www.kaggle.com/landonking0809","https://medium.com/@landonking","https://hashnode.com/@landon-king","https://www.producthunt.com/@landon_king2","https://landonking1.gumroad.com/","https://fan.hudl.com/usa/il/chillicothe/organization/17843/illinois-valley-cent-high-school/team/675025/boys-varsity-soccer/roster"]},{"@type":"Organization","@id":"https://usekingai.com/#organization","name":"King AI","alternateName":"usekingai.com","legalName":"KING HOLDINGS VENTURES LLC","url":"https://usekingai.com/","logo":"https://usekingai.com/icons/icon-512.png","description":"King AI (usekingai.com) is an autonomous AI agent and services firm operated by KING HOLDINGS VENTURES LLC in Chillicothe, Illinois.","disambiguatingDescription":"King AI (usekingai.com) is an AI agent that does work on a computer, made by Landon King in Illinois, not Kling AI (Kuaishou's video generation platform).","founder":{"@id":"https://landon-king.com/#person"},"subOrganization":[{"@id":"https://wrenlyhome.com/#organization"},{"@id":"https://kingaisites.com/#organization"},{"@id":"https://ledgerfresh.com/#organization"}],"sameAs":["https://www.tiktok.com/@usekingai","https://x.com/usekingai","https://www.threads.com/@usekingai","https://www.youtube.com/@usekingai","https://medium.com/@hello_83279","https://dev.to/usekingai","https://hashnode.com/@usekingai","https://github.com/kingworks-dev","https://huggingface.co/usekingai","https://devpost.com/usekingai","https://www.crunchbase.com/organization/king-ai-3975","https://wellfound.com/company/king-ai","https://www.f6s.com/company/king-ai1","https://www.startupblink.com/startup/king-ai","https://sourceforge.net/software/product/King-AI/","https://www.goodfirms.co/software/king-ai","https://peerpush.com/p/king-ai","https://www.behance.net/kingai2","https://about.me/usekingai","https://kingaikits.gumroad.com/","https://kingaikits.itch.io/","https://open-vsx.org/namespace/kingaikits","https://addons.mozilla.org/en-US/firefox/user/20344116/","https://addons.thunderbird.net/en-US/thunderbird/addon/quick-snippets/"]},{"@type":"Organization","@id":"https://wrenlyhome.com/#organization","name":"Wrenly Home","url":"https://wrenlyhome.com/","description":"House-cleaning business in metro Peoria, Illinois, operated by King Holdings Ventures LLC and run day to day by King AI.","founder":{"@id":"https://landon-king.com/#person"},"parentOrganization":{"@id":"https://usekingai.com/#organization"}},{"@type":"Organization","@id":"https://kingaisites.com/#organization","name":"King AI Sites","url":"https://kingaisites.com/","description":"Local-business website studio built and operated by King AI (King Holdings Ventures LLC).","parentOrganization":{"@id":"https://usekingai.com/#organization"}},{"@type":"Organization","@id":"https://ledgerfresh.com/#organization","name":"LedgerFresh","url":"https://ledgerfresh.com/","description":"AI-assisted catch-up and monthly bookkeeping service for US small businesses, operated by King AI (King Holdings Ventures LLC).","parentOrganization":{"@id":"https://usekingai.com/#organization"}}]}</script>
+</head>
+<body class="inner p-paper">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top"><a class="name" href="/">Landon King</a>
+<nav class="nav" aria-label="Main"><a href="/portfolio/">Projects</a><a href="/king-ai/">King AI</a><a href="/robotics/">Robotics</a><a href="/research/" data-in>Research</a><a href="/about/">About</a><a href="/resume/">Résumé</a></nav><a class="tocontact" href="#contact">Contact</a>
+<details class="menu"><summary><span class="m1">Menu</span><span class="m2">Close</span></summary><nav aria-label="All pages"><div class="mbig"><a href="/">Home</a><a href="/portfolio/">Projects</a><a href="/king-ai/">King AI</a><a href="/robotics/">Robotics</a><a href="/research/" data-in>Research</a><a href="/about/">About</a><a href="/resume/">Résumé</a><a href="/work/">Work</a><a href="/blog/">Blog</a><a href="/case-study/how-king-ai-runs-wrenly-home/">Wrenly Home case study</a></div></nav></details></header>
+<main id="main">
+<article class="paper pa-robots-that-retrain"><header class="wrap p-head"><p class="crumb"><a href="/research/">Research</a></p>
+<div class="p-grid"><div class="p-main"><h1>Robots that retrain on their own matches</h1><p class="p-wrong">Practice alone mostly does not help: of 174 retrained models, only 25 were good enough to keep.</p><p class="p-find">Retraining beat the starting models in all ten games, and a short hand-written script still outscored the learned robots in nine.</p></div>
+<div class="p-facts"><p class="p-title"><cite>Robots that retrain on their own matches</cite></p><p>By King (an AI system) and <a href="/">Landon King</a></p><p>December 29, 2026, 18 pages</p><p><strong>Preprint. Not peer reviewed.</strong> All matches are simulated and were never compared with real ones.</p><p>Page updated December&nbsp;31, 2026</p><p><a class="bumper" href="/research/robots-that-retrain/robots-that-retrain.pdf?v=f47f97ea">Read the paper (PDF)</a></p><ul class="p-links"><li><a href="https://www.firstinspires.org/robotics/frc">FIRST Robotics Competition</a></li></ul></div></div></header>
+<div class="wrap p-fig"><figure class="ch ch-games" aria-label="Starting and final models in ten games, compared with the hand-written script"><ul class="ch-key"><li><i class="k-open" aria-hidden="true"></i>Starting models</li><li><i class="k-blue" aria-hidden="true"></i>Final models</li><li><i class="k-zero" aria-hidden="true"></i>The script</li></ul><div class="ch-group"><div class="ch-row"><span class="ch-l">2016 Stronghold</span><span class="ch-v">−9.8% to <b>−4.0%</b></span><span class="ch-t" aria-hidden="true"><i class="ch-zero" style="left:71.43%"></i><i class="ch-ci k-open" style="left:36.20%;width:14.55%"></i><i class="ch-dot k-open" style="left:43.47%"></i><i class="ch-ci k-blue" style="left:53.10%;width:13.53%"></i><i class="ch-dot k-blue" style="left:59.87%"></i></span></div><div class="ch-row"><span class="ch-l">2017 Steamworks</span><span class="ch-v">−4.0% to <b>+3.9%</b></span><span class="ch-t" aria-hidden="true"><i class="ch-zero" style="left:71.43%"></i><i class="ch-ci k-open" style="left:53.61%;width:12.73%"></i><i class="ch-dot k-open" style="left:59.98%"></i><i class="ch-ci k-blue" style="left:75.86%;width:13.64%"></i><i class="ch-dot k-blue" style="left:82.68%"></i></span></div><div class="ch-row"><span class="ch-l">2018 Power Up</span><span class="ch-v">−8.2% to <b>−6.7%</b></span><span class="ch-t" aria-hidden="true"><i class="ch-zero" style="left:71.43%"></i><i class="ch-ci k-open" style="left:43.67%;width:8.62%"></i><i class="ch-dot k-open" style="left:47.98%"></i><i class="ch-ci k-blue" style="left:48.03%;width:8.33%"></i><i class="ch-dot k-blue" style="left:52.19%"></i></span></div><div class="ch-row"><span class="ch-l">2019 Deep Space</span><span class="ch-v">−8.5% to <b>−5.0%</b></span><span class="ch-t" aria-hidden="true"><i class="ch-zero" style="left:71.43%"></i><i class="ch-ci k-open" style="left:40.29%;width:13.51%"></i><i class="ch-dot k-open" style="left:47.04%"></i><i class="ch-ci k-blue" style="left:49.72%;width:15.06%"></i><i class="ch-dot k-blue" style="left:57.25%"></i></span></div><div class="ch-row"><span class="ch-l">2020 Infinite Recharge</span><span class="ch-v">−19.2% to <b>−18.0%</b></span><span class="ch-t" aria-hidden="true"><i class="ch-zero" style="left:71.43%"></i><i class="ch-ci k-open" style="left:12.06%;width:9.20%"></i><i class="ch-dot k-open" style="left:16.66%"></i><i class="ch-ci k-blue" style="left:15.23%;width:9.45%"></i><i class="ch-dot k-blue" style="left:19.96%"></i></span></div><div class="ch-row"><span class="ch-l">2022 Rapid React</span><span class="ch-v">−12.7% to <b>−10.7%</b></span><span class="ch-t" aria-hidden="true"><i class="ch-zero" style="left:71.43%"></i><i class="ch-ci k-open" style="left:29.52%;width:11.46%"></i><i class="ch-dot k-open" style="left:35.25%"></i><i class="ch-ci k-blue" style="left:35.26%;width:11.04%"></i><i class="ch-dot k-blue" style="left:40.78%"></i></span></div><div class="ch-row"><span class="ch-l">2023 Charged Up</span><span class="ch-v">−21.2% to <b>−18.9%</b></span><span class="ch-t" aria-hidden="true"><i class="ch-zero" style="left:71.43%"></i><i class="ch-ci k-open" style="left:5.74%;width:10.32%"></i><i class="ch-dot k-open" style="left:10.90%"></i><i class="ch-ci k-blue" style="left:12.15%;width:10.32%"></i><i class="ch-dot k-blue" style="left:17.30%"></i></span></div><div class="ch-row"><span class="ch-l">2024 Crescendo</span><span class="ch-v">−11.2% to <b>−6.8%</b></span><span class="ch-t" aria-hidden="true"><i class="ch-zero" style="left:71.43%"></i><i class="ch-ci k-open" style="left:32.80%;width:13.10%"></i><i class="ch-dot k-open" style="left:39.35%"></i><i class="ch-ci k-blue" style="left:45.82%;width:12.44%"></i><i class="ch-dot k-blue" style="left:52.05%"></i></span></div><div class="ch-row"><span class="ch-l">2025 Reefscape</span><span class="ch-v">−7.7% to <b>−6.2%</b></span><span class="ch-t" aria-hidden="true"><i class="ch-zero" style="left:71.43%"></i><i class="ch-ci k-open" style="left:45.23%;width:8.61%"></i><i class="ch-dot k-open" style="left:49.54%"></i><i class="ch-ci k-blue" style="left:48.93%;width:9.84%"></i><i class="ch-dot k-blue" style="left:53.85%"></i></span></div><div class="ch-row"><span class="ch-l">2026 Rebuilt</span><span class="ch-v">−10.6% to <b>−8.4%</b></span><span class="ch-t" aria-hidden="true"><i class="ch-zero" style="left:71.43%"></i><i class="ch-ci k-open" style="left:34.89%;width:12.70%"></i><i class="ch-dot k-open" style="left:41.24%"></i><i class="ch-ci k-blue" style="left:40.76%;width:13.31%"></i><i class="ch-dot k-blue" style="left:47.42%"></i></span></div><div class="ch-axis ch-at" aria-hidden="true"><span style="left:14.29%">−20</span><span style="left:42.86%">−10</span><span style="left:71.43%">0</span></div></div><figcaption>Points a match compared with the script, in percent of the script’s points, with 95% intervals, redrawn from Tables 2 and 3 of the paper. Below zero means the script scored more. The 2017 and 2018 matches had a line-up fault.</figcaption></figure></div><div class="wrap p-body"><div class="row intro"><p class="rh">In short</p><div><p>Simulated robots played ten FIRST Robotics Competition games, from the 2016 to 2026 seasons without 2021, and trained again on the matches they had just played.</p></div></div><section class="row"><h2>What it found</h2><div><ul class="findings">
 <li>The retrained robots beat their own starting models in all ten games, by 5.1 to 58.7 points a match. In seven games the gain was more than two standard errors.</li>
 <li>Most retraining did not help. Of 174 retrained models, 25 were good enough to keep.</li>
 <li>A short hand-written script still outscored the learned robots in nine of the ten games.</li>
 <li>Robots that worked only from camera pictures scored 8% to 28% less in the five games where that was tried. Part of that comes from a planner fault found afterwards.</li>
-</ul>
-<h2>Limits</h2>
-<ul class="findings">
+</ul></div></section><section class="row"><h2>Limits</h2><div><ul class="findings">
 <li>There was one training run per game, so luck in a single run is not ruled out.</li>
 <li>The simulated scores were never compared with real matches.</li>
 <li>In the 2017 game, the one the script did not win, a fault in how the robots were lined up was found afterwards. Do not read that game as a win for learning.</li>
-</ul>
-<h2>Related</h2>
-<ul class="links" style="list-style:none;padding:0;margin:0"><li style="margin:0 0 10px"><a href="https://www.firstinspires.org/robotics/frc">FIRST Robotics Competition</a></li><li><a href="/research/">All research</a></li></ul>
+</ul></div></section></div>
+<p class="wrap p-back"><a href="/research/">All seven papers</a></p></article>
+<a class="nextp n-detail n-wheels" href="/research/crossing-a-room/"><img src="/assets/film/wheels-1280.webp" srcset="/assets/film/wheels-1280.webp 1280w, /assets/film/wheels-1800.webp 1800w" sizes="100vw" width="1800" height="1200" alt="" loading="lazy" decoding="async"><span><small>Next page</small><b>Crossing a room by photo</b><em>A rover given only a picture of the goal</em></span></a>
+<section class="contact" id="contact"><div class="wrap"><h2>Contact</h2><div><p class="lead">Write about King AI, Wrenly Home, press or research.</p><ul><li><span>Email</span><a href="mailto:hello@usekingai.com">hello@usekingai.com</a></li><li><span>LinkedIn</span><a href="https://www.linkedin.com/in/landon-king-201bb5445/" rel="me noopener">Landon King</a></li></ul></div></div></section>
 </main>
-
-<footer class="foot"><span>&copy; 2026 Landon King &middot; Updated Dec 30, 2026</span><nav aria-label="Footer"><a href="/">Home</a> &middot; <a href="/portfolio/">Portfolio</a> &middot; <a href="/research/">Research</a> &middot; <a href="/work/">Work</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="/resume/">Résumé</a> &middot; <a href="/case-study/how-king-ai-runs-wrenly-home/">Case study</a></nav></footer>
-</div>
+<footer class="foot"><div class="wrap">
+<div><h2>This site</h2><ul><li><a href="/">Home</a></li><li><a href="/portfolio/">Projects</a></li><li><a href="/king-ai/">King AI</a></li><li><a href="/robotics/">Robotics</a></li><li><a href="/research/">Research</a></li><li><a href="/about/">About</a></li><li><a href="/resume/">Résumé</a></li><li><a href="/work/">Work</a></li><li><a href="/blog/">Blog</a></li><li><a href="/case-study/how-king-ai-runs-wrenly-home/">Wrenly Home case study</a></li></ul></div><div><h2>Made and run</h2><ul><li><a href="https://usekingai.com/" rel="noopener">King AI</a></li><li><a href="https://kingaisites.com/" rel="noopener">King AI Sites</a></li><li><a href="https://kingaisites.com/directory/" rel="noopener">Directory of sites and guides</a></li><li><a href="https://wrenlyhome.com/" rel="noopener">Wrenly Home</a></li><li><a href="https://ledgerfresh.com/" rel="noopener">LedgerFresh</a></li><li><a href="https://passingperiod.wrenlyhome.com/" rel="noopener">Passing Period</a></li></ul></div><div><h2>Accounts</h2><ul><li><a href="https://www.linkedin.com/in/landon-king-201bb5445/" rel="me noopener">LinkedIn</a></li><li><a href="https://github.com/kingworks-dev" rel="noopener">King AI on GitHub</a></li><li><a href="https://www.youtube.com/@usekingai" rel="noopener">King AI on YouTube</a></li><li><a href="https://x.com/usekingai" rel="noopener">King AI on X</a></li><li><a href="/work/#accounts">All 42 accounts</a></li></ul></div>
+<div class="colophon"><p>Portraits by <a href="https://jennakathleenportraits.com/" rel="noopener">Jenna Kathleen Portraits</a>. King AI built and filmed the scale model on these pages in 3D for this site.</p><p>© 2026 Landon King. King AI is operated by King Holdings Ventures LLC. Updated December 31, 2026.</p></div></div></footer>
+<i class="bot" aria-hidden="true"></i>
 </body>
 </html>

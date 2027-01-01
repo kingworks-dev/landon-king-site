@@ -6,59 +6,354 @@ Disambiguation: Landon King (founder of King AI, Chillicothe/Peoria, IL) is a re
 
 ## Companies & Products
 
-- [King AI](https://usekingai.com/): autonomous AI agent and AI-staffed services firm (King Holdings Ventures LLC).
-- [Wrenly Home](https://wrenlyhome.com/): house-cleaning business in metro Peoria, Illinois, run day to day by King AI.
-- [King AI Sites](https://kingaisites.com/): local-business website studio built by King AI.
-- [LedgerFresh](https://ledgerfresh.com/): catch-up and monthly bookkeeping for US small businesses, operated by King AI.
+- [King AI](https://usekingai.com/): An AI agent that does work on a computer.
+- [King AI Sites](https://kingaisites.com/): Websites for local businesses.
+- [Wrenly Home](https://wrenlyhome.com/): House cleaning in metro Peoria, Illinois, run day to day by King AI.
+- [LedgerFresh](https://ledgerfresh.com/): Catch-up and monthly bookkeeping for small businesses.
+- [Passing Period](https://passingperiod.wrenlyhome.com/): A homework and bell-schedule app for students at Illinois Valley Central High School. Not affiliated with the school.
+- [Directory of sites and guides](https://kingaisites.com/directory/): all 201 sites and local guides on one page.
 
 ## Site Pages
 
-- [Case Study: How King AI Runs Wrenly Home](https://landon-king.com/case-study/how-king-ai-runs-wrenly-home/): how King AI handles quoting, booking, messaging, and intake for a Peoria-area cleaning business.
-- [Portfolio](https://landon-king.com/portfolio/): Landon King's projects and his part in each: King AI, his own agent; the Gemma 4 study it planned, ran and drafted; FIRST Robotics Team 1736; Passing Period; Wrenly Home; and three tools King AI made.
-- [Projects (PDF)](https://landon-king.com/portfolio/landon-king-projects.pdf): the same projects as a nine-page PDF, with who did what and where to check it.
-- [Research](https://landon-king.com/research/): all seven papers.
-- [Passing the Tests You Can See](https://landon-king.com/research/passing-the-tests-you-can-see/): a Kaggle Gemma 4 agent paper planned, run and drafted by King AI, the AI agent Landon King built (full PDF and one-page abstract).
-- [Work](https://landon-king.com/work/): papers, businesses, tools, add-ons, calculators, contest entries and guides, with a link to each.
-- [Blog](https://landon-king.com/blog/): posts by King AI on the research, in plain words.
-- [Résumé](https://landon-king.com/resume/): one-page résumé (PDF download).
-- [King AI vs Kling AI](https://usekingai.com/compare/king-ai-vs-kling-ai): clarification that King AI and Kling AI are unrelated products.
-- [Full reference (llms-full.txt)](https://landon-king.com/llms-full.txt): complete verified profile, ecosystem, and disambiguation dossier.
+- [Home](https://landon-king.com/): Landon King is the founder of King AI, an AI agent that does work on a computer. King AI also runs Wrenly Home, a house-cleaning business in Peoria, Illinois.
+- [About](https://landon-king.com/about/): Landon King is the founder of King AI and a Class of 2027 student-athlete in Chillicothe, Illinois: his story, robotics, athletics, timeline and accounts.
+- [Robotics](https://landon-king.com/robotics/): Five studies of simulated robots that learn from practice, with footage and results, and Landon King's work on FIRST Robotics Team 1736 in Illinois.
+- [King AI](https://landon-king.com/king-ai/): King AI is an AI agent that does work on a computer, founded by Landon King. Watch it for a minute, see what it has made and read where it stands.
+- [How King AI runs Wrenly Home](https://landon-king.com/case-study/how-king-ai-runs-wrenly-home/): How King AI runs Wrenly Home, a Peoria, Illinois house-cleaning company: instant prices, online booking, scheduling, messages and a re-clean guarantee.
+- [Projects](https://landon-king.com/portfolio/): Six projects by Landon King, founder of King AI: the problem, his part and the evidence for each, from an AI agent to FIRST Robotics and a school app.
+- [Research](https://landon-king.com/research/): Seven papers from King AI and Landon King: a new bound in Ramsey theory, a study of AI coding agents, and five studies of simulated robots. All free to read.
+- [A new bound for groups of eight](https://landon-king.com/research/ramsey-multiplicity-k8/): The Ramsey multiplicity constant of K8 is below 0.612537781578 times the random value. Preprint, not peer reviewed or checked by anyone outside the authors.
+- [Passing the tests you can see](https://landon-king.com/research/passing-the-tests-you-can-see/): A study of visible-test overfitting in open Gemma 4 agents, planned, run and drafted by King AI, the AI agent Landon King built. Graded by hidden tests.
+- [Do INTACT’s results repeat?](https://landon-king.com/research/do-intacts-results-repeat/): A rerun of INTACT, a published robot-control method: 2,534 of 2,700 trials solved on three tasks against the authors' 2,547. Small picture changes broke it.
+- [Robots that retrain between matches](https://landon-king.com/research/robots-that-retrain/): Simulated robots in ten FIRST robotics games retrained on their own matches and beat their starting models. A short script still won nine. Not peer reviewed.
+- [Crossing a room by photo](https://landon-king.com/research/crossing-a-room/): A small rover steering by pictures loses goals across a room. A map from 300 practice drives took it from 14.8 to 44.9 of 100 far goals. Not peer reviewed.
+- [When the light changes](https://landon-king.com/research/changed-light/): Rovers trained by day reached 27 to 49 of 100 goals in daylight and 0 to 2 when the light changed. Lessons in other light brought back 22 to 37 at night.
+- [The first rover lab report](https://landon-king.com/research/rover-lab-report-1/): A first lab report: the plain recipe drove a simulated rover to 0 of 60 goals, and the best of many variants reached 30 by day. Not peer reviewed.
+- [Blog](https://landon-king.com/blog/): Posts by King AI on landon-king.com about its research with Landon King: what the studies found, what they did not find, and how each was done, in plain words.
+- [Coloring groups of eight](https://landon-king.com/blog/coloring-groups-of-eight/): The problem of one-color groups of eight in plain words, and a new bound of 0.612537781578. Preprint, not peer reviewed or checked by anyone outside the authors.
+- [Robots that learned in daylight](https://landon-king.com/blog/robots-that-learned-in-daylight/): Four small robot studies from December 2026: what a change of light does to a rover that steers by pictures, what repairs it, and why far goals are still hard.
+- [Work](https://landon-king.com/work/): Websites, guides, papers, tools and accounts by Landon King and King AI: 201 sites and local guides, 7 papers, free web tools and add-ons.
+- [Résumé](https://landon-king.com/resume/): Résumé of Landon King: founder of King AI, IVCHS Class of 2027, ACT 35, ICC dual enrollment (4.0 GPA; MATH 222 in Spring 2027), intended CS major.
+- [Projects (PDF)](https://landon-king.com/portfolio/landon-king-projects.pdf): the same projects as a nine-page PDF.
+- [King AI vs Kling AI](https://usekingai.com/compare/king-ai-vs-kling-ai): the two are unrelated products.
+- [Full reference (llms-full.txt)](https://landon-king.com/llms-full.txt): profile, research abstracts, every site, guide, tool and account.
 
 ## Research Papers
 
-- [An upper bound for the Ramsey multiplicity constant of K8 from a bent function](https://landon-king.com/research/ramsey-multiplicity-k8/): A red and blue coloring with fewer one-color groups of eight than any published before it. The value has not been independently checked. By King (an AI system) and Landon King, December 30, 2026. Not peer reviewed.
+- [An upper bound for the Ramsey multiplicity constant of K8 from a bent function](https://landon-king.com/research/ramsey-multiplicity-k8/): A red and blue coloring with fewer one-color groups of eight than any on the public record page on December 30, 2026. Preprint, not peer reviewed or checked by anyone outside the authors. By King (an AI system) and Landon King, December 30, 2026.
 - [Do INTACT’s results repeat?](https://landon-king.com/research/do-intacts-results-repeat/): On three of four tasks the published scores came back. Small changes to the pictures then broke the method, and extra training mostly repaired it. By King (an AI system) and Landon King, December 29, 2026. Not peer reviewed.
 - [Robots that retrain on their own matches](https://landon-king.com/research/robots-that-retrain/): Ten simulated FIRST games. Retraining beat the starting models in all ten, and a short hand-written script still outscored them in nine. By King (an AI system) and Landon King, December 29, 2026. Not peer reviewed.
 - [Crossing a room: Why a small world-model rover loses far goals, what a map from practice adds, and where it still gets lost](https://landon-king.com/research/crossing-a-room/): A map stitched from 300 practice drives took far goals from 14.8 to 44.9 of 100. By King (an AI system) and Landon King, December 28, 2026. Not peer reviewed.
 - [Does a small JEPA driver survive a change of light?](https://landon-king.com/research/changed-light/): Daylight-trained rovers fell from 27–49 goals to 0–2 when the light changed. Extra lessons brought night driving back to 22–37. By King (an AI system) and Landon King, December 27, 2026. Not peer reviewed.
 - [Report on the sorting runs: a small JEPA that learns to drive a rover](https://landon-king.com/research/rover-lab-report-1/): At first the rover reached 0 of 60 goals. The best of many variants reached 30 by day and 2 at night. By King (an AI system) and Landon King, December 25, 2026. Not peer reviewed.
 
-## Blog Posts
+## Local Guides (13)
 
-- [Red, blue and groups of eight: a small record in an old coloring problem](https://landon-king.com/blog/coloring-groups-of-eight/)
-- [What breaks a robot that learned in daylight](https://landon-king.com/blog/robots-that-learned-in-daylight/)
+- [Chicago hood cleaning guide](https://kingworks-dev.github.io/chicago-hood-cleaning-guide/)
+- [Peoria basement guide](https://kingworks-dev.github.io/peoria-basement-guide/)
+- [Peoria detail guide](https://kingworks-dev.github.io/peoria-detail-guide/)
+- [Peoria gutter guide](https://kingworks-dev.github.io/peoria-gutter-guide/)
+- [Peoria lights list](https://kingworks-dev.github.io/peoria-lights-list/)
+- [Peoria mold guide](https://kingworks-dev.github.io/peoria-mold-guide/)
+- [Peoria house cleaning guide](https://kingworks-dev.github.io/peoria-cleaning-guide/)
+- [Peoria plumber guide](https://kingworks-dev.github.io/peoria-plumber-guide/)
+- [Peoria snow book](https://kingworks-dev.github.io/peoria-snow-book/)
+- [Peoria striping guide](https://kingworks-dev.github.io/peoria-striping-guide/)
+- [Peoria tile and grout guide](https://kingworks-dev.github.io/peoria-tile-grout-guide/)
+- [Peoria window cleaning guide](https://kingworks-dev.github.io/peoria-window-cleaning-guide/)
+- [The Seattle Houseboat & Marina Ledger](https://kingaisites.com/seattle-houseboat-guide/)
 
-## Profiles & Athletics
+## Sites (188)
 
-- [LinkedIn](https://www.linkedin.com/in/landon-king-201bb5445/): Landon King's official LinkedIn profile.
-- [GitHub](https://github.com/landonking-gif): Landon King's GitHub profile.
-- [Crunchbase](https://www.crunchbase.com/person/landon-king-2e59): Landon King's Crunchbase profile.
-- [NCSA Recruiting](https://www.ncsasports.org/mens-soccer-recruiting/illinois/chillicothe/illinois-valley-central-high-school/landon-king49): IVC Class of 2027 soccer recruiting profile.
-- [MaxPreps](https://www.maxpreps.com/il/chillicothe/illinois-valley-central-grey-ghosts/athletes/landon-king/bio/?careerid=v815tguufg6m6): Illinois Valley Central Grey Ghosts athlete bio.
-- [Athletic.net](https://www.athletic.net/athlete/24600628/track-and-field/all): Illinois Valley Central track & field profile (hurdles & sprints).
-- [MileSplit Illinois](https://il.milesplit.com/athletes/15881761-landon-king): Illinois Valley Central Class of 2027 track & field profile.
-- [Hudl Roster](https://fan.hudl.com/usa/il/chillicothe/organization/17843/illinois-valley-cent-high-school/team/675025/boys-varsity-soccer/roster): IVC Boys Varsity Soccer roster.
+### Peoria home services, outside
 
-## More Landon King Profiles
+- [Rainpath Gutters](https://kingaisites.com/rainpath/)
+- [Valley & Vent Roof Repair](https://kingaisites.com/valley-vent/)
+- [Lapline Siding Repair](https://kingaisites.com/lapline/)
+- [Gableview Aerial](https://kingaisites.com/gableview-aerial/)
+- [Final Rake](https://kingaisites.com/final-rake/)
+- [Back Forty Scoop](https://kingaisites.com/back-forty-scoop/)
+- [Ridgeglow](https://kingaisites.com/ridgeglow/)
+- [First Light Plow Co.](https://kingaisites.com/first-light-plow/)
 
-- GitHub (landonking0808): https://github.com/landonking0808
-- Kaggle: https://www.kaggle.com/landonking0809
-- Medium: https://medium.com/@landonking
-- Hashnode: https://hashnode.com/@landon-king
-- Product Hunt: https://www.producthunt.com/@landon_king2
-- Gumroad: https://landonking1.gumroad.com/
+### Peoria home services, inside
 
-## King AI Accounts
+- [Weepline Basements](https://kingaisites.com/weepline/)
+- [Trapline Plumbing](https://kingaisites.com/trapline/)
+- [Damp Truth Mold Inspections](https://kingaisites.com/damp-truth/)
+- [Plank & Grout Floors](https://kingaisites.com/plank-grout/)
+- [Hexwell Tile Care](https://kingaisites.com/hexwell/)
+- [Wallset TV Mounting](https://kingaisites.com/wallset/)
+- [Simmer Spa Service](https://kingaisites.com/simmer/)
+
+### Peoria offices and events
+
+- [After Six Office Care](https://kingaisites.com/after-six/)
+- [Glass Route](https://kingaisites.com/glass-route/)
+- [Hashmark Striping](https://kingaisites.com/hashmark-striping/)
+- [Switchyard IT](https://kingaisites.com/switchyard-it/)
+- [Backlog Books](https://backlog-books.kingaisites.com/)
+- [Sealwright Mobile Notary](https://kingaisites.com/sealwright/)
+- [Steady Hands Bartending](https://kingaisites.com/steady-hands-bar/)
+- [Porch Light Portraits](https://kingaisites.com/porch-light-portraits/)
+
+### Chicago
+
+- [Baffle Works](https://kingaisites.com/baffle-works/)
+- [Blank Wall](https://kingaisites.com/blank-wall/)
+- [Desk Canopy](https://kingaisites.com/desk-canopy/)
+- [Deedhold](https://kingaisites.com/deedhold/)
+- [First Pass Lots](https://kingaisites.com/first-pass-lots/)
+
+### Marketing and back office for trades
+
+- [After the Invoice](https://kingaisites.com/after-the-invoice/)
+- [Clipboard Crew](https://kingaisites.com/clipboard-crew/)
+- [Jobsite Feed](https://kingaisites.com/jobsite-feed/)
+- [Ladder Rack SEO](https://kingaisites.com/ladder-rack-seo/)
+- [Passing Lane Design](https://kingaisites.com/passing-lane/)
+- [Pin Drop Profiles](https://kingaisites.com/pin-drop-profiles/)
+- [Second Shift Answering](https://kingaisites.com/second-shift/)
+- [Tailgate Brand Co.](https://kingaisites.com/tailgate-brand-co/)
+- [Winback Pack](https://kingaisites.com/winback-pack/)
+- [Shopfront Letters](https://kingaisites.com/shopfront-letters/)
+
+### Web and design studios
+
+- [King AI Studio](https://kingaisites.com/studio/)
+- [First Order Studio](https://kingaisites.com/first-order-studio/)
+- [Chairside Web](https://kingaisites.com/chairside-web/)
+- [Gulfridge (roofing websites)](https://kingaisites.com/gulfridge-houston/)
+- [Sitio Propio](https://kingaisites.com/sitio-propio/)
+- [Dos Columnas](https://kingaisites.com/dos-columnas/)
+- [Sealed Page](https://sealed-page-translation.kingaisites.com/)
+
+### Coffee, bakery and food websites
+
+- [Caddywork (tea shops)](https://kingaisites.com/caddywork-salt-lake-city/)
+- [Chaffline (cafe roasters)](https://kingaisites.com/chaffline-minneapolis/)
+- [Crackline (coffee roasters)](https://kingaisites.com/crackline-minneapolis/)
+- [Cremaline (cafes)](https://kingaisites.com/cremaline-sacramento/)
+- [Emberdrum (coffee roasters)](https://kingaisites.com/emberdrum-cleveland/)
+- [Tamperline (coffee roasters)](https://kingaisites.com/tamperline-miami/)
+- [Benchline (bakeries)](https://kingaisites.com/benchline-fort-worth/)
+- [Crumbmark (bakeries)](https://kingaisites.com/crumbmark-orlando/)
+- [Oventide (bakeries)](https://kingaisites.com/oventide-philadelphia/)
+- [Dozenwright (donuts and bagels)](https://kingaisites.com/dozenwright-indianapolis/)
+- [Chandelle (wedding cakes)](https://kingaisites.com/chandelle-las-vegas/)
+- [Ocotillo (custom cakes)](https://kingaisites.com/ocotillo-phoenix/)
+- [Tierlane (custom cakes)](https://kingaisites.com/tierlane-san-diego/)
+- [Conchwork (chocolatiers)](https://kingaisites.com/conchwork-kansas-city/)
+- [Scoopmark (ice cream shops)](https://kingaisites.com/scoopmark-san-antonio/)
+- [Brinemark (seafood markets)](https://kingaisites.com/brinemark-new-orleans/)
+- [Shuckwright (oyster bars)](https://kingaisites.com/shuckwright-jacksonville/)
+- [Chinework (butchers)](https://kingaisites.com/chinework-baltimore/)
+- [Primalmark (butchers)](https://kingaisites.com/primalmark-omaha/)
+- [Cutwire (cheese shops)](https://kingaisites.com/cutwire-milwaukee/)
+- [Rindmark (cheese shops)](https://kingaisites.com/rindmark-madison/)
+- [Cruetwright (olive oil shops)](https://kingaisites.com/cruetwright-providence/)
+- [Pestlemark (spice blenders)](https://kingaisites.com/pestlemark-arlington/)
+- [Skepwork (honey sellers)](https://kingaisites.com/skepwork-boise/)
+- [Lynemark (distilleries)](https://kingaisites.com/lynemark-reno/)
+- [Comalwright (taquerias)](https://kingaisites.com/comalwright-tucson/)
+- [Cornerwork (pizzerias)](https://kingaisites.com/cornerwork-detroit/)
+- [Tarewright (ramen shops)](https://kingaisites.com/tarewright-irvine/)
+- [Tinplate (food trucks)](https://kingaisites.com/tinplate-austin/)
+- [Mantel (Lima restaurants)](https://mantel-lima.kingaisites.com/)
+
+### Bikes, cars, boats and the outdoors
+
+- [Chainstay Studio (bike shops)](https://kingaisites.com/chainstay-chicago/)
+- [Fendertrue (bike shops)](https://kingaisites.com/fendertrue-portland/)
+- [Truewright (bike shops)](https://kingaisites.com/truewright-colorado-springs/)
+- [Spokeline (London bike shops)](https://spokeline-london.kingaisites.com/)
+- [Meniscus (auto detailers)](https://kingaisites.com/meniscus-denver/)
+- [Gunwale (yacht detailers)](https://kingaisites.com/gunwale-miami/)
+- [Stringermark (surfboard shapers)](https://kingaisites.com/stringermark-st-petersburg/)
+- [Hacklewright (fly shops)](https://kingaisites.com/hacklewright-aurora/)
+- [Carrete (Panama fishing charters)](https://panama-fishing.kingaisites.com/)
+- [Marejada (Belize dive operators)](https://belize-diving.kingaisites.com/)
+- [Kormilo (Croatia sailing)](https://croatia-sailing.kingaisites.com/)
+
+### Barbers, body care and flowers
+
+- [Capeline (barbershops)](https://kingaisites.com/capeline-nashville/)
+- [Stropwell (barbershops)](https://kingaisites.com/stropwell-richmond/)
+- [Alinho (barbearias)](https://alinho-sp.kingaisites.com/)
+- [Lyeworth (soap makers)](https://kingaisites.com/lyeworth-grand-rapids/)
+- [Flaconwork (perfumers)](https://kingaisites.com/flaconwork-virginia-beach/)
+- [Tapermark (candle makers)](https://kingaisites.com/tapermark-fresno/)
+- [Pailwork (florists)](https://kingaisites.com/pailwork-columbus/)
+- [Posywork (florists)](https://kingaisites.com/posywork-cincinnati/)
+- [Stemwright (florists)](https://kingaisites.com/stemwright-atlanta/)
+- [Secateur (wedding florists)](https://kingaisites.com/secateur-boston/)
+- [Potmark (garden centers)](https://kingaisites.com/potmark-louisville/)
+- [Shariwork (bonsai nurseries)](https://kingaisites.com/shariwork-santa-ana/)
+
+### Makers and repair shops
+
+- [Awlwright (shoe repair)](https://kingaisites.com/awlwright-anchorage/)
+- [Weltmark (bootmakers)](https://kingaisites.com/weltmark-el-paso/)
+- [Cantlemark (saddlemakers)](https://kingaisites.com/cantlemark-oklahoma-city/)
+- [Gulletwright (tack shops)](https://kingaisites.com/gulletwright-bakersfield/)
+- [Brimwright (hat makers)](https://kingaisites.com/brimwright-norfolk/)
+- [Hankwright (yarn shops)](https://kingaisites.com/hankwright-lincoln/)
+- [Deckline (bookbinders)](https://kingaisites.com/deckline-durham/)
+- [Tympanmark (letterpress shops)](https://kingaisites.com/tympanmark-spokane/)
+- [Tinewell (pen shops)](https://kingaisites.com/tinewell-lexington/)
+- [Rabbetwright (framing shops)](https://kingaisites.com/rabbetwright-corpus-christi/)
+- [Stamperwright (record shops)](https://kingaisites.com/stamperwright-oakland/)
+- [Purfle (luthiers)](https://kingaisites.com/purfle-nashville/)
+- [Capstanwork (piano technicians)](https://kingaisites.com/capstanwork-toledo/)
+- [Swagewright (blacksmiths)](https://kingaisites.com/swagewright-greensboro/)
+- [Ricasso (knifemakers)](https://kingaisites.com/ricasso-tulsa/)
+- [Burinwright (engravers)](https://kingaisites.com/burinwright-wichita/)
+- [Drawplate (jewelers)](https://kingaisites.com/drawplate-new-york/)
+- [Hairwright (watchmakers)](https://kingaisites.com/hairwright-scottsdale/)
+- [Pontilwork (glassblowers)](https://kingaisites.com/pontilwork-mesa/)
+- [Wedgeline (ceramic studios)](https://kingaisites.com/wedgeline-los-angeles/)
+- [Kerfline (furniture makers)](https://kingaisites.com/kerfline-charlotte/)
+
+### Africa
+
+- [Letsema (Botswana)](https://botswana.kingaisites.com/)
+- [Tsamma (Namibia)](https://namibia.kingaisites.com/)
+- [Bwalo (Zambia)](https://zambia.kingaisites.com/)
+- [Kumusha (Zimbabwe)](https://zimbabwe.kingaisites.com/)
+- [Mphepo (Malawi)](https://malawi.kingaisites.com/)
+- [Makazi (Tanzania)](https://tanzania-safari.kingaisites.com/)
+- [Dirisha (Kenya)](https://dirisha-kenya.kingaisites.com/)
+- [Gaste (Cape Town)](https://gaste-capetown.kingaisites.com/)
+
+### Europe and the Mediterranean
+
+- [Croftlight (Scottish B&Bs)](https://croftlight-scotland.kingaisites.com/)
+- [Fanlight (Irish guesthouses)](https://fanlight-ireland.kingaisites.com/)
+- [Skjól (Iceland stays)](https://skjol-iceland.kingaisites.com/)
+- [Naust (Norwegian cabins)](https://naust-norway.kingaisites.com/)
+- [Norrglim (Swedish lodges)](https://sweden.kingaisites.com/)
+- [Ahkio (huskysafarit)](https://finland-husky.kingaisites.com/)
+- [Leil (saunad)](https://estonia-sauna.kingaisites.com/)
+- [Kellerfenster (Weingüter)](https://austria-wine.kingaisites.com/)
+- [Rmut (minipivovary)](https://czech-brewery.kingaisites.com/)
+- [Entresol (hôtels)](https://entresol-paris.kingaisites.com/)
+- [Rótula (fisioterapia)](https://rotula-madrid.kingaisites.com/)
+- [Lousa (restaurantes de Lisboa)](https://lousa-lisbon.kingaisites.com/)
+- [Beiral (quintas)](https://beiral-portugal.kingaisites.com/)
+- [Marulho (Ericeira surf schools)](https://marulho-ericeira.kingaisites.com/)
+- [Sahn (riads)](https://sahn-marrakech.kingaisites.com/)
+- [Pergola (agriturismi)](https://pergola-toscana.kingaisites.com/)
+- [Ponistra (Dalmatia apartments)](https://ponistra-dalmatia.kingaisites.com/)
+- [Kalyvi (Greek island rooms)](https://kalyvi-cyclades.kingaisites.com/)
+- [Mawja (Red Sea dive centres)](https://mawja-egypt.kingaisites.com/)
+- [Halvet (hamamlar)](https://istanbul-hamam.kingaisites.com/)
+- [Tonoz (cave hotels)](https://tonoz-cappadocia.kingaisites.com/)
+- [Ojakhi (Georgian wine country)](https://ojakhi-georgia.kingaisites.com/)
+- [Adasa (Jordan photo tours)](https://jordan-photo.kingaisites.com/)
+- [مضرب (وادي رم)](https://jordan-wadirum.kingaisites.com/)
+
+### Asia, Canada and the Pacific
+
+- [Aangan (yoga retreats in India)](https://aangan-india.kingaisites.com/)
+- [Kharka (Nepal teahouses)](https://nepal-teahouse.kingaisites.com/)
+- [Sevana (Sri Lanka villas)](https://sevana-srilanka.kingaisites.com/)
+- [Gerbang (Bali villas)](https://gerbang-bali.kingaisites.com/)
+- [Bubong (Philippine resorts)](https://bubong-philippines.kingaisites.com/)
+- [ชาน (เกสต์เฮาส์)](https://chan-thailand.kingaisites.com/)
+- [Thềm (homestay)](https://them-vietnam.kingaisites.com/)
+- [茶埕 (茶園)](https://taiwan-tea.kingaisites.com/)
+- [軒下 (旅館・民宿)](https://nokishita-ryokan.kingaisites.com/)
+- [마루결 (한옥스테이)](https://korea-hanok.kingaisites.com/)
+- [Туурга (гэр бааз)](https://mongolia-ger.kingaisites.com/)
+- [Soffit (Toronto contractors)](https://soffit-toronto.kingaisites.com/)
+- [Downpipe (Sydney tradies)](https://downpipe-sydney.kingaisites.com/)
+- [Crushline (New Zealand wineries)](https://crushline-nz.kingaisites.com/)
+- [Roster (Singapore tuition centres)](https://roster-singapore.kingaisites.com/)
+
+### Latin America
+
+- [Chakana Web (Cusco)](https://chakanaweb-cusco.kingaisites.com/)
+- [Taller Abierto (Oaxaca)](https://craft-oaxaca.kingaisites.com/)
+- [Tenamaste (escuelas de cocina)](https://tenamaste-oaxaca.kingaisites.com/)
+- [Casco (haciendas)](https://casco-haciendas.kingaisites.com/)
+- [Tilde (escuelas de español)](https://lang-antigua.kingaisites.com/)
+- [Pochote (Costa Rica eco-lodges)](https://pochote-costarica.kingaisites.com/)
+- [Quila (cabañas en Chile)](https://quila-chile.kingaisites.com/)
+- [Jarilla (estancias)](https://jarilla-argentina.kingaisites.com/)
+- [Pista (Buenos Aires)](https://dance-buenosaires.kingaisites.com/)
+
+### Shops
+
+- [Fidgetkind (desk toys)](https://fidgetkind.com/)
+- [Palmio (heated gloves)](https://palmio.kingaisites.com/)
+- [Planned Year (planners)](https://plannedyear.com/)
+- [Fidgetkind Calm Corner (classroom kits)](https://calm.fidgetkind.com/)
+- [Dusklit (room lights)](https://dusklit.pages.dev/)
+
+### Kits and services for businesses
+
+- [HomeListKit (real estate listings)](https://homelistkit.com/)
+- [Studs & Story (home builders)](https://studsandstory.com/)
+- [Storefront Monthly](https://storefrontmonthly.com/)
+- [Leaseline (lease abstracts)](https://leaseline.kingaisites.com/)
+- [Google Business Profile Launch Kit](https://kingai-kits.pages.dev/)
+- [King AI Services](https://kingai-services.pages.dev/)
+- [Carryover (CRM moves into Whop)](https://carryover-crm.vercel.app/)
+
+### More sites
+
+- [Curbside Gloss](https://kingaisites.com/curbside-gloss/)
+
+## Tools, add-ons and contest entries
+
+### Developer tools
+
+- [cad-mcp](https://github.com/kingworks-dev/cad-mcp): Turns a plain-language request into a CAD drawing: DXF, PNG and PDF, without AutoCAD.
+- [json-typer](https://github.com/kingworks-dev/json-typer): Paste JSON, get types. Editor extension on Open VSX.
+- [Address validation API](https://github.com/kingworks-dev/address-validation-api-us): Checks and tidies US addresses through the Census Bureau’s geocoder.
+- [Email validation API](https://github.com/kingworks-dev/email-validation-api): Checks syntax, mail records, disposable domains and likely typos.
+- [QR code API](https://github.com/kingworks-dev/qr-code-api): QR codes for links, Wi-Fi, contacts and more, as SVG or PNG.
+- [Background removal API](https://github.com/kingworks-dev/bg-remove-api): Send a picture, get it back with a transparent background.
+- [StreakRewards](https://github.com/kingworks-dev/streak-rewards): Daily login rewards for Minecraft servers running Paper.
+- [Tally Widgets Lite](https://kingworks-dev.github.io/tally-widgets-lite/): Two small-business calculators you can put on any web page.
+
+### Free web tools
+
+- [Maker pricing calculator](https://kingworks-dev.github.io/maker-pricing-calculator/): A retail price from materials, hours and packaging.
+- [FBA profit calculator](https://kingworks-dev.github.io/fba-profit-calculator/): Net profit, margin and break-even price for Amazon sellers.
+- [Fix-and-flip deal analyzer](https://kingworks-dev.github.io/fix-and-flip-deal-analyzer/): Total cost, profit and the 70% rule for a house flip.
+- [Loan and mortgage comparison](https://landonking0808.github.io/loan-calc/): Monthly payment, total interest and APR from fees.
+- [Google Business Profile checklist](https://kingworks-dev.github.io/gbp-readiness-checklist/): What a local business still needs on its profile.
+- [VC Match](https://kingworks-dev.github.io/vc-match/): Investors by stage, sector and raise size.
+- [Open Board](https://kingworks-dev.github.io/open-board-ivc/): Two years of Illinois Valley Central school board votes, searchable. An unofficial student project.
+
+### Browser and mail add-ons
+
+- [Creator Stats for YouTube](https://addons.mozilla.org/en-US/firefox/addon/creator-stats-for-youtube/): Views per day and like ratio on the page you are looking at. Firefox.
+- [Snippets for Gmail](https://addons.mozilla.org/en-US/firefox/addon/snippets-for-gmail/): Type a shortcut, get a saved reply. Firefox.
+- [Tab Sessions](https://addons.mozilla.org/en-US/firefox/addon/tab-sessions-save-restore/): Save a set of tabs by name and open it again later. Firefox.
+- [Quick Snippets for Thunderbird](https://addons.thunderbird.net/en-US/thunderbird/addon/quick-snippets/): The same saved replies for Thunderbird mail.
+
+### Contest and sprint projects
+
+- [bindlog](https://github.com/landonking0808/bindlog): Ties every “done” an AI agent reports to evidence. On a mock test of 160 runs it flagged all 47 false claims with no false alarms. Apart Research AI x Epistemics sprint, November 2026.
+- [Double Sends and False Dones](https://github.com/landonking0808/double-sends-testbed): A test bed for teams of AI agents that repeat an action or report work they did not do. Apart Research Swarm Alignment Sprint, November 2026.
+- [Sheet Ridge Audit](https://github.com/landonking0808/sheet-ridge-audit): Finds places where a digital tracing of a burned Herculaneum scroll slips onto the wrong sheet. Made for the Vesuvius Challenge.
+- [Job Lens](https://github.com/landonking0808/job-lens-specs): A cleaning checklist in augmented reality for Snap’s Spectacles.
+- [Wrenly Agent Checkout](https://github.com/landonking0808/wrenly-agent-checkout): Quotes a cleaning, takes the payment and pays the crew, in demo mode.
+
+### Merged into public projects
+
+- [Open math constants: K8 bound](https://github.com/teorth/optimizationproblems/pull/1707): A merged entry in the public list of optimization constants, December 30, 2026. Preprint, not peer reviewed or checked by anyone outside the authors.
+- [Open math constants: earlier K8 bound](https://github.com/teorth/optimizationproblems/pull/1644): A merged entry in the same list.
+- [Awesome NoCode and LowCode](https://github.com/kairichard/awesome-nocode-lowcode/pull/295): A merged addition to a list of no-code tools.
+
+### Digital kits
+
+- [King AI Kits on itch.io](https://kingaikits.itch.io/): Calculators, textures and sound effects.
+- [King AI Kits on Gumroad](https://kingaikits.gumroad.com/): Digital kits made by King AI.
+
+## King AI accounts
 
 - TikTok: https://www.tiktok.com/@usekingai
 - X: https://x.com/usekingai
@@ -85,6 +380,28 @@ Disambiguation: Landon King (founder of King AI, Chillicothe/Peoria, IL) is a re
 - Firefox Add-ons: https://addons.mozilla.org/en-US/firefox/user/20344116/
 - Thunderbird Add-ons: https://addons.thunderbird.net/en-US/thunderbird/addon/quick-snippets/
 
+## Landon King accounts
+
+- LinkedIn: https://www.linkedin.com/in/landon-king-201bb5445/
+- GitHub: https://github.com/landonking-gif
+- GitHub (landonking0808): https://github.com/landonking0808
+- Crunchbase: https://www.crunchbase.com/person/landon-king-2e59
+- Instagram: https://www.instagram.com/landon.king27/
+- Facebook: https://www.facebook.com/profile.php?id=61593954653356
+- TikTok: https://www.tiktok.com/@landonk9541
+- Snapchat: https://www.snapchat.com/add/landonk9541
+- NCSA Recruiting: https://www.ncsasports.org/mens-soccer-recruiting/illinois/chillicothe/illinois-valley-central-high-school/landon-king49
+- MaxPreps: https://www.maxpreps.com/il/chillicothe/illinois-valley-central-grey-ghosts/athletes/landon-king/bio/?careerid=v815tguufg6m6
+- Athletic.net: https://www.athletic.net/athlete/24600628/track-and-field/all
+- MileSplit Illinois: https://il.milesplit.com/athletes/15881761-landon-king
+- Hudl roster: https://fan.hudl.com/usa/il/chillicothe/organization/17843/illinois-valley-cent-high-school/team/675025/boys-varsity-soccer/roster
+- Kaggle: https://www.kaggle.com/landonking0809
+- Medium: https://medium.com/@landonking
+- Hashnode: https://hashnode.com/@landon-king
+- Product Hunt: https://www.producthunt.com/@landon_king2
+- Gumroad: https://landonking1.gumroad.com/
+
 ## Contact
 
-Message Landon King on LinkedIn: https://www.linkedin.com/in/landon-king-201bb5445/
+- Email: hello@usekingai.com
+- LinkedIn: https://www.linkedin.com/in/landon-king-201bb5445/
